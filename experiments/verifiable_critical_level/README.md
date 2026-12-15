@@ -12,10 +12,9 @@ Python 3.11 + NumPy reference implementation of the Phase 1 theory note
 | `tests/test_vcl.py` | 2,880 oracle-checked certificates over 4 modes + 7 mutation tests |
 | `bench_sizes.py` | Indicative size benchmark on synthetic fields (not paper evidence) |
 
-Run from the repository root (Python 3 with NumPy and SciPy):
+Run from this folder with Python 3 and NumPy:
 
-```powershell
-Set-Location experiments/verifiable_critical_level
+```
 python -m unittest discover -s tests -v
 python bench_sizes.py 128 16 20
 ```
