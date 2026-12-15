@@ -20,3 +20,5 @@ All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04) and SRTM terrain t
 Source code is released under the Apache License 2.0 (`LICENSE`, `NOTICE`). The per-query results, figures and
 pre-registration documents are released under CC BY 4.0 (`LICENSE-DATA.md`). The input datasets are not
 redistributed here and remain under their providers' terms. Please cite the article (see `CITATION.cff`).
+
+Archived release: https://doi.org/10.5281/zenodo.25245663 (all versions: https://doi.org/10.5281/zenodo.25245662).
