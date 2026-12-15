@@ -1,18 +1,5 @@
 # Block-certificate feasibility probes (15 Dec 2026, development only)
 
-## Real data, exact bytes: `real_bytes_probe.cpp` (current evidence)
-Run from the repo root (needs VS 2019+ C++ tools and `netCDF4` in `.venv`):
-`.venv\Scripts\python.exe experiments\verifiable_critical_level\probes\run_real_bytes.py 20 4,8,16,32 --packed`, then `compare_best.py` on the saved output.
-Full tables: `real_bytes_raw_tiles.txt`, `real_bytes_packed_tiles.txt`.
-
-- Block certificate vs the best compressed tile certificate: ratio 0.26–0.93, median of 16 cases 0.54. Rugged Dolomites at 256² gains least.
-- **G-ring-2 (≤ 0.2× cell-level) failed.** The "≈50×" below counts units, not bytes; do not quote it.
-- Block size grows 1.09–1.59× per resolution doubling, tile size 1.33–2.02× (queries differ per resolution).
-- 83–97% of random pairs are decided by an endpoint's own value and need no ring.
-- The ring search is capped at 48 sources (heuristic). The client check never failed.
-
-## Earlier synthetic probes (unit counts only)
-
 Synthetic 1/f² fields (`hierarchical_probe.field`). Pairs are far apart, and B is the widest-path level. These are **not paper evidence**: there is no real data yet and the pairs are few. They decide whether plan v2 is worth building.
 `ring_probe.py` and `ring_multi_probe.py` need SciPy (`csgraph`). Add `scipy` to the project venv before running them.
 
