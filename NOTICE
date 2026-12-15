@@ -1,0 +1,8 @@
+Verifiable Connectivity Queries over Query-Time Fields: code and data
+Copyright 2026 Maddumage Nisith Mandivu Dharmawardane, Achala Aponso, Maninda Edirisooriya
+
+The source code in this archive is licensed under the Apache License, Version 2.0 (see LICENSE).
+The per-query results, figures, tables and pre-registration documents are licensed under the
+Creative Commons Attribution 4.0 International licence (see LICENSE-DATA.md).
+The input datasets (MUR SST v4.1, SRTM terrain tiles) are not redistributed here and remain
+under their providers' terms.

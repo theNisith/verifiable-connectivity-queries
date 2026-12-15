@@ -1,0 +1,28 @@
+{
+  "title": "Verifiable Connectivity Queries over Query-Time Fields: code and data",
+  "upload_type": "software",
+  "description": "C++ prover and verifier for certified critical levels over query-time fields, the precomputed-ordering baseline with serialized proofs and an independent checker, tests, data-preparation and analysis scripts, per-query results behind every table and figure, the pre-registration of the held-out run with its commit history, and the succinct-proof micro-benchmark.",
+  "creators": [
+    {
+      "name": "Dharmawardane, Maddumage Nisith Mandivu",
+      "affiliation": "Informatics Institute of Technology"
+    },
+    {
+      "name": "Aponso, Achala",
+      "affiliation": "Curtin University"
+    },
+    {
+      "name": "Edirisooriya, Maninda",
+      "affiliation": "Informatics Institute of Technology"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "authenticated data structures",
+    "verifiable queries",
+    "connectivity",
+    "Merkle trees",
+    "raster data"
+  ],
+  "notes": "Source code: Apache-2.0. Per-query results, figures and pre-registration: CC BY 4.0 (see LICENSE-DATA.md)."
+}

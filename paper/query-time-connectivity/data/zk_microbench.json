@@ -1,0 +1,10 @@
+{"tool": "gnark v0.12.0, Groth16 over BN254, one run each, same 4-core VM as all other timings",
+ "runs": [
+  {"circuit": "sha256_x1", "compressions": 1, "constraints": 158922, "prove_s": 1.037},
+  {"circuit": "sha256_x4", "compressions": 4, "constraints": 241805, "prove_s": 1.413},
+  {"circuit": "sha256_x16", "compressions": 16, "constraints": 573334, "prove_s": 4.369},
+  {"circuit": "sha256_x64", "compressions": 64, "constraints": 1899451, "prove_s": 11.513},
+  {"circuit": "mimc_x16", "elements": 16, "constraints": 5281, "prove_s": 0.055},
+  {"circuit": "mimc_x256", "elements": 256, "constraints": 84592, "prove_s": 0.841},
+  {"circuit": "mimc_x4096", "elements": 4096, "constraints": 1354704, "prove_s": 12.547, "peak_rss_kb_setup_and_prove": 6775256}
+ ]}

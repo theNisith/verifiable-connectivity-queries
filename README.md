@@ -1,0 +1,22 @@
+# Verifiable Connectivity Queries over Query-Time Fields: code and data
+
+Code and data behind the article "Verifiable Connectivity Queries over Query-Time Fields" (IEEE Access, under review).
+
+- `experiments/verifiable_critical_level/native/`: the dependency-free C++17 prover and verifier (`vcl_native.cpp`) and the
+  owner-precomputed ordering baseline with serialized proofs (`krt_baseline.cpp`); build commands in its README.
+- `experiments/verifiable_critical_level/tests/`: exhaustive and tamper tests (`python -m unittest discover -s tests`).
+- `experiments/verifiable_critical_level/tools/`: experiment runners, data preparation (`tools/data/`, with sources),
+  the independent ordering-proof checker (`verify_krt_proofs.py`).
+- `experiments/verifiable_critical_level/zk_microbench/`: the succinct-proof micro-benchmark (gnark).
+- `experiments/verifiable_critical_level/preregistration/` and `preregistration_history.txt`: the held-out
+  pre-registration and the commit history showing it predates the held-out results.
+- `paper/query-time-connectivity/data/`: per-query results behind every table and figure; `gen_numbers.py`
+  regenerates every number in the article from them.
+
+All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04) and SRTM terrain tiles (Registry of Open Data on AWS).
+
+## Licence
+
+Source code is released under the Apache License 2.0 (`LICENSE`, `NOTICE`). The per-query results, figures and
+pre-registration documents are released under CC BY 4.0 (`LICENSE-DATA.md`). The input datasets are not
+redistributed here and remain under their providers' terms. Please cite the article (see `CITATION.cff`).

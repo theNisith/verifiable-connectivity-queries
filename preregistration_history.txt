@@ -1,0 +1,2 @@
+0eda1b6 2026-12-15 05:01:12 +0000 Held-out run passes all five pre-registered rules; paper filled and tidied
+603ed76 2026-12-15 04:43:56 +0000 Query-time fields in the native engine, precomputed-ordering baseline, paper draft start, held-out pre-registration

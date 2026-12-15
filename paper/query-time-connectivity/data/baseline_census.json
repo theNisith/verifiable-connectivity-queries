@@ -1,0 +1,16 @@
+{
+ "valid_cells": 62324,
+ "median_shift_degC": 0.19,
+ "shift_p5_degC": -0.02,
+ "shift_p95_degC": 0.5,
+ "active_fixed": 21089,
+ "active_trailing": 14123,
+ "active_both": 13956,
+ "connected_pairs_fixed": 64558876,
+ "connected_pairs_trailing": 37929380,
+ "fixed_connected_common": 40663535,
+ "lost": 3698674,
+ "gained": 0,
+ "lost_with_enclosed_trailing_component": 3623167,
+ "lost_pct": 9.095800451190483
+}

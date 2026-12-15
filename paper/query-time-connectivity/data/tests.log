@@ -1,0 +1,25 @@
+test_certificate_for_one_field_does_not_verify_another (tests.test_native.NativeDerivedFieldTests.test_certificate_for_one_field_does_not_verify_another) ... ok
+test_derived_fields_match_oracle (tests.test_native.NativeDerivedFieldTests.test_derived_fields_match_oracle) ... 
+[derived] 4608 query-time-field certificates
+ok
+test_field_outside_supported_range_is_rejected (tests.test_native.NativeDerivedFieldTests.test_field_outside_supported_range_is_rejected) ... ok
+test_every_pair_every_threshold (tests.test_native.NativeExhaustiveTinyTests.test_every_pair_every_threshold) ... 
+[exhaustive] 10473 pair certificates, 74211 threshold checks
+ok
+test_matches_oracle_all_formats (tests.test_native.NativeOracleTests.test_matches_oracle_all_formats) ... 
+[oracle] 3600 single-layer certificates
+ok
+test_ring_queries_on_smooth_field (tests.test_native.NativeOracleTests.test_ring_queries_on_smooth_field) ... ok
+test_byte_flips_never_change_the_answer (tests.test_native.NativeTamperTests.test_byte_flips_never_change_the_answer) ... 
+[tamper] 720 byte flips, 706 rejected, 0 wrong answers
+ok
+test_malformed_input_is_rejected_cleanly (tests.test_native.NativeTamperTests.test_malformed_input_is_rejected_cleanly)
+Truncations and oversized counts end in a REJECT line, never a crash or a large allocation. ... 
+[malformed] 72 malformed certificates rejected cleanly
+ok
+test_serialized_ordering_proofs_verify (tests.test_native.TestOrderingBaselineProofs.test_serialized_ordering_proofs_verify) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 9.213s
+
+OK

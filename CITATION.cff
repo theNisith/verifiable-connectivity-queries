@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article."
+title: "Verifiable Connectivity Queries over Query-Time Fields: code and data"
+type: software
+authors:
+  - family-names: Dharmawardane
+    given-names: Maddumage Nisith Mandivu
+  - family-names: Aponso
+    given-names: Achala
+  - family-names: Edirisooriya
+    given-names: Maninda
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/theNisith/verifiable-connectivity-queries"

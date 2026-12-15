@@ -1,0 +1,2044 @@
+{
+ "summary": {
+  "all_ok": true,
+  "n_agree": 200,
+  "n": 200,
+  "ring_share": 0.08,
+  "adhoc_median": 5899.0,
+  "adhoc_ring": 38431.0,
+  "adhoc_end": 5711.0,
+  "adhoc_p95": 17790.199999999986,
+  "exact_median": 5899.0,
+  "exact_ring": 38431.0,
+  "exact_end": 5711.0,
+  "krt_median": 2924.0,
+  "adhoc_over_exact": 1.0,
+  "adhoc_over_exact_ring": 1.0,
+  "adhoc_over_exact_end": 1.0,
+  "adhoc_over_krt": 2.021227020594794,
+  "adhoc_over_krt_ring": 13.233815426997245,
+  "adhoc_over_krt_end": 1.956133143544356,
+  "download_lz4": 2910759,
+  "download_zlib": 1359571,
+  "bbox_zlib_median": 197142.0,
+  "download_over_adhoc": 493.4422014496721,
+  "bbox_over_adhoc": 29.883544516823246,
+  "prove_p50": 861.685,
+  "prove_p95": 1054.3345,
+  "verify_p50": 0.1035,
+  "verify_p95": 0.3021499999999999,
+  "owner_tree_ms": {
+   "3": 462.2
+  },
+  "owner_storage_frac": {
+   "3": 0.4854513888888889
+  },
+  "krt_build_ms": 4060.5,
+  "krt_storage_x": 9.50178487654321,
+  "krt_storage_bytes": 246286264,
+  "mean_extra_bytes_per_query": 5164.94,
+  "breakeven_queries": 47684.244928305074
+ },
+ "queries": [
+  {
+   "kind": 1,
+   "adhoc": 2723,
+   "exact": 2723,
+   "krt": 2932,
+   "bbox_zlib": 499493,
+   "prove": 938.1,
+   "verify": 0.049,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4778,
+   "exact": 4778,
+   "krt": 2956,
+   "bbox_zlib": 112625,
+   "prove": 910.66,
+   "verify": 0.076,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5803,
+   "exact": 5803,
+   "krt": 2936,
+   "bbox_zlib": 385153,
+   "prove": 878.19,
+   "verify": 0.095,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8897,
+   "exact": 8897,
+   "krt": 2936,
+   "bbox_zlib": 384489,
+   "prove": 783.9,
+   "verify": 0.142,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4521,
+   "exact": 4521,
+   "krt": 2916,
+   "bbox_zlib": 82165,
+   "prove": 840.27,
+   "verify": 0.141,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3501,
+   "exact": 3501,
+   "krt": 2924,
+   "bbox_zlib": 83891,
+   "prove": 877.64,
+   "verify": 0.056,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10338,
+   "exact": 10338,
+   "krt": 2940,
+   "bbox_zlib": 17072,
+   "prove": 908.83,
+   "verify": 0.165,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4215,
+   "exact": 4215,
+   "krt": 2940,
+   "bbox_zlib": 58563,
+   "prove": 883.96,
+   "verify": 0.07,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4461,
+   "exact": 4461,
+   "krt": 2940,
+   "bbox_zlib": 571520,
+   "prove": 900.34,
+   "verify": 0.071,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8210,
+   "exact": 8210,
+   "krt": 2936,
+   "bbox_zlib": 11060,
+   "prove": 808.81,
+   "verify": 0.133,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 9499,
+   "exact": 9499,
+   "krt": 2924,
+   "bbox_zlib": 570627,
+   "prove": 745.64,
+   "verify": 0.156,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6290,
+   "exact": 6290,
+   "krt": 2948,
+   "bbox_zlib": 160283,
+   "prove": 679.37,
+   "verify": 0.106,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3946,
+   "exact": 3946,
+   "krt": 2896,
+   "bbox_zlib": 165319,
+   "prove": 776.63,
+   "verify": 0.065,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3534,
+   "exact": 3534,
+   "krt": 2936,
+   "bbox_zlib": 769390,
+   "prove": 884.82,
+   "verify": 0.059,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2416,
+   "exact": 2416,
+   "krt": 2928,
+   "bbox_zlib": 37760,
+   "prove": 738.51,
+   "verify": 0.039,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4928,
+   "exact": 4928,
+   "krt": 2912,
+   "bbox_zlib": 514833,
+   "prove": 834.38,
+   "verify": 0.079,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5036,
+   "exact": 5036,
+   "krt": 2932,
+   "bbox_zlib": 468829,
+   "prove": 778.14,
+   "verify": 0.082,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 13187,
+   "exact": 13187,
+   "krt": 2916,
+   "bbox_zlib": 973228,
+   "prove": 864.85,
+   "verify": 0.252,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4134,
+   "exact": 4134,
+   "krt": 2920,
+   "bbox_zlib": 76281,
+   "prove": 931.01,
+   "verify": 0.066,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5705,
+   "exact": 5705,
+   "krt": 2932,
+   "bbox_zlib": 478135,
+   "prove": 782.99,
+   "verify": 0.092,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3574,
+   "exact": 3574,
+   "krt": 2892,
+   "bbox_zlib": 135749,
+   "prove": 840.53,
+   "verify": 0.058,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 39616,
+   "exact": 39616,
+   "krt": 2888,
+   "bbox_zlib": 421565,
+   "prove": 1007.51,
+   "verify": 0.606,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 39038,
+   "exact": 39038,
+   "krt": 2904,
+   "bbox_zlib": 181914,
+   "prove": 1001.02,
+   "verify": 0.58,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5033,
+   "exact": 5033,
+   "krt": 2928,
+   "bbox_zlib": 82568,
+   "prove": 754.94,
+   "verify": 0.091,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7428,
+   "exact": 7428,
+   "krt": 2940,
+   "bbox_zlib": 54681,
+   "prove": 726.67,
+   "verify": 0.12,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7704,
+   "exact": 7704,
+   "krt": 2908,
+   "bbox_zlib": 112495,
+   "prove": 765.41,
+   "verify": 0.125,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 4713,
+   "exact": 4713,
+   "krt": 2964,
+   "bbox_zlib": 231827,
+   "prove": 891.04,
+   "verify": 0.073,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3339,
+   "exact": 3339,
+   "krt": 2892,
+   "bbox_zlib": 138600,
+   "prove": 702.61,
+   "verify": 0.055,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 9188,
+   "exact": 9188,
+   "krt": 2948,
+   "bbox_zlib": 963842,
+   "prove": 945.69,
+   "verify": 0.161,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6831,
+   "exact": 6831,
+   "krt": 2928,
+   "bbox_zlib": 130929,
+   "prove": 648.08,
+   "verify": 0.11,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12716,
+   "exact": 12716,
+   "krt": 2936,
+   "bbox_zlib": 636164,
+   "prove": 817.74,
+   "verify": 0.201,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6478,
+   "exact": 6478,
+   "krt": 2920,
+   "bbox_zlib": 91394,
+   "prove": 712.7,
+   "verify": 0.105,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12544,
+   "exact": 12544,
+   "krt": 2936,
+   "bbox_zlib": 963524,
+   "prove": 910.88,
+   "verify": 0.199,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 1749,
+   "exact": 1749,
+   "krt": 2848,
+   "bbox_zlib": 2358,
+   "prove": 700.08,
+   "verify": 0.029,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2528,
+   "exact": 2528,
+   "krt": 2924,
+   "bbox_zlib": 381767,
+   "prove": 952.66,
+   "verify": 0.041,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 13309,
+   "exact": 13309,
+   "krt": 2916,
+   "bbox_zlib": 360480,
+   "prove": 1053.46,
+   "verify": 0.227,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4543,
+   "exact": 4543,
+   "krt": 2908,
+   "bbox_zlib": 5178,
+   "prove": 690.42,
+   "verify": 0.077,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4448,
+   "exact": 4448,
+   "krt": 2932,
+   "bbox_zlib": 489574,
+   "prove": 946.71,
+   "verify": 0.074,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7302,
+   "exact": 7302,
+   "krt": 2928,
+   "bbox_zlib": 145805,
+   "prove": 789.74,
+   "verify": 0.143,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 39759,
+   "exact": 39759,
+   "krt": 2888,
+   "bbox_zlib": 17667,
+   "prove": 976.52,
+   "verify": 0.653,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6978,
+   "exact": 6978,
+   "krt": 2928,
+   "bbox_zlib": 828848,
+   "prove": 818.93,
+   "verify": 0.113,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12427,
+   "exact": 12427,
+   "krt": 2916,
+   "bbox_zlib": 643923,
+   "prove": 754.56,
+   "verify": 0.198,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5217,
+   "exact": 5217,
+   "krt": 2924,
+   "bbox_zlib": 280293,
+   "prove": 691.81,
+   "verify": 0.084,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 9512,
+   "exact": 9512,
+   "krt": 2888,
+   "bbox_zlib": 601858,
+   "prove": 810.52,
+   "verify": 0.153,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3406,
+   "exact": 3406,
+   "krt": 2920,
+   "bbox_zlib": 118934,
+   "prove": 849.08,
+   "verify": 0.053,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4094,
+   "exact": 4094,
+   "krt": 2868,
+   "bbox_zlib": 18998,
+   "prove": 794.01,
+   "verify": 0.068,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5699,
+   "exact": 5699,
+   "krt": 2916,
+   "bbox_zlib": 275358,
+   "prove": 664.13,
+   "verify": 0.093,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8324,
+   "exact": 8324,
+   "krt": 2912,
+   "bbox_zlib": 924722,
+   "prove": 798.05,
+   "verify": 0.177,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5687,
+   "exact": 5687,
+   "krt": 2940,
+   "bbox_zlib": 150874,
+   "prove": 816.82,
+   "verify": 0.122,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4329,
+   "exact": 4329,
+   "krt": 2828,
+   "bbox_zlib": 24823,
+   "prove": 804.64,
+   "verify": 0.067,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6227,
+   "exact": 6227,
+   "krt": 2928,
+   "bbox_zlib": 582066,
+   "prove": 790.0,
+   "verify": 0.146,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5640,
+   "exact": 5640,
+   "krt": 2920,
+   "bbox_zlib": 512600,
+   "prove": 795.73,
+   "verify": 0.106,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3218,
+   "exact": 3218,
+   "krt": 2928,
+   "bbox_zlib": 448812,
+   "prove": 947.38,
+   "verify": 0.053,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7323,
+   "exact": 7323,
+   "krt": 2928,
+   "bbox_zlib": 76797,
+   "prove": 837.13,
+   "verify": 0.117,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 14848,
+   "exact": 14848,
+   "krt": 2912,
+   "bbox_zlib": 1023417,
+   "prove": 814.51,
+   "verify": 0.235,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4602,
+   "exact": 4602,
+   "krt": 2936,
+   "bbox_zlib": 287282,
+   "prove": 690.77,
+   "verify": 0.075,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3447,
+   "exact": 3447,
+   "krt": 2892,
+   "bbox_zlib": 116971,
+   "prove": 622.88,
+   "verify": 0.056,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2991,
+   "exact": 2991,
+   "krt": 2924,
+   "bbox_zlib": 8492,
+   "prove": 599.21,
+   "verify": 0.05,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8411,
+   "exact": 8411,
+   "krt": 2932,
+   "bbox_zlib": 20986,
+   "prove": 814.98,
+   "verify": 0.134,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 9478,
+   "exact": 9478,
+   "krt": 2932,
+   "bbox_zlib": 629571,
+   "prove": 834.35,
+   "verify": 0.18,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2656,
+   "exact": 2656,
+   "krt": 2932,
+   "bbox_zlib": 104667,
+   "prove": 685.59,
+   "verify": 0.044,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3069,
+   "exact": 3069,
+   "krt": 2904,
+   "bbox_zlib": 330963,
+   "prove": 906.11,
+   "verify": 0.052,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 9864,
+   "exact": 9864,
+   "krt": 2920,
+   "bbox_zlib": 98704,
+   "prove": 785.85,
+   "verify": 0.19,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3970,
+   "exact": 3970,
+   "krt": 2924,
+   "bbox_zlib": 66234,
+   "prove": 834.76,
+   "verify": 0.065,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5982,
+   "exact": 5982,
+   "krt": 2920,
+   "bbox_zlib": 73409,
+   "prove": 740.58,
+   "verify": 0.137,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8151,
+   "exact": 8151,
+   "krt": 2912,
+   "bbox_zlib": 407678,
+   "prove": 800.75,
+   "verify": 0.161,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3073,
+   "exact": 3073,
+   "krt": 2944,
+   "bbox_zlib": 56937,
+   "prove": 654.98,
+   "verify": 0.055,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6092,
+   "exact": 6092,
+   "krt": 2924,
+   "bbox_zlib": 128050,
+   "prove": 758.61,
+   "verify": 0.101,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5785,
+   "exact": 5785,
+   "krt": 2928,
+   "bbox_zlib": 60803,
+   "prove": 886.19,
+   "verify": 0.093,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4544,
+   "exact": 4544,
+   "krt": 2920,
+   "bbox_zlib": 42719,
+   "prove": 997.0,
+   "verify": 0.073,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 38266,
+   "exact": 38266,
+   "krt": 2904,
+   "bbox_zlib": 475990,
+   "prove": 1078.07,
+   "verify": 0.611,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 14930,
+   "exact": 14930,
+   "krt": 2920,
+   "bbox_zlib": 80167,
+   "prove": 895.44,
+   "verify": 0.244,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8105,
+   "exact": 8105,
+   "krt": 2916,
+   "bbox_zlib": 246419,
+   "prove": 729.9,
+   "verify": 0.134,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10778,
+   "exact": 10778,
+   "krt": 2936,
+   "bbox_zlib": 358238,
+   "prove": 931.58,
+   "verify": 0.217,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3877,
+   "exact": 3877,
+   "krt": 2916,
+   "bbox_zlib": 348597,
+   "prove": 924.92,
+   "verify": 0.065,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8947,
+   "exact": 8947,
+   "krt": 2952,
+   "bbox_zlib": 89995,
+   "prove": 820.68,
+   "verify": 0.168,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3993,
+   "exact": 3993,
+   "krt": 2912,
+   "bbox_zlib": 463030,
+   "prove": 955.23,
+   "verify": 0.071,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6472,
+   "exact": 6472,
+   "krt": 2932,
+   "bbox_zlib": 328017,
+   "prove": 818.7,
+   "verify": 0.113,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6235,
+   "exact": 6235,
+   "krt": 2952,
+   "bbox_zlib": 875919,
+   "prove": 986.23,
+   "verify": 0.103,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5381,
+   "exact": 5381,
+   "krt": 2908,
+   "bbox_zlib": 126655,
+   "prove": 742.95,
+   "verify": 0.088,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4689,
+   "exact": 4689,
+   "krt": 2944,
+   "bbox_zlib": 76333,
+   "prove": 980.5,
+   "verify": 0.075,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 13436,
+   "exact": 13436,
+   "krt": 2884,
+   "bbox_zlib": 533483,
+   "prove": 922.67,
+   "verify": 0.219,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 17562,
+   "exact": 17562,
+   "krt": 2952,
+   "bbox_zlib": 33302,
+   "prove": 1053.35,
+   "verify": 0.305,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2406,
+   "exact": 2406,
+   "krt": 2928,
+   "bbox_zlib": 315476,
+   "prove": 971.44,
+   "verify": 0.045,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4346,
+   "exact": 4346,
+   "krt": 2900,
+   "bbox_zlib": 87897,
+   "prove": 811.05,
+   "verify": 0.073,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6326,
+   "exact": 6326,
+   "krt": 2908,
+   "bbox_zlib": 1114900,
+   "prove": 992.33,
+   "verify": 0.104,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6062,
+   "exact": 6062,
+   "krt": 2944,
+   "bbox_zlib": 132750,
+   "prove": 691.16,
+   "verify": 0.102,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3963,
+   "exact": 3963,
+   "krt": 2912,
+   "bbox_zlib": 537263,
+   "prove": 986.23,
+   "verify": 0.064,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 9327,
+   "exact": 9327,
+   "krt": 2900,
+   "bbox_zlib": 14487,
+   "prove": 727.62,
+   "verify": 0.148,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4141,
+   "exact": 4141,
+   "krt": 2916,
+   "bbox_zlib": 28282,
+   "prove": 700.64,
+   "verify": 0.066,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3902,
+   "exact": 3902,
+   "krt": 2924,
+   "bbox_zlib": 140214,
+   "prove": 626.38,
+   "verify": 0.089,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7964,
+   "exact": 7964,
+   "krt": 2916,
+   "bbox_zlib": 347390,
+   "prove": 700.2,
+   "verify": 0.126,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5873,
+   "exact": 5873,
+   "krt": 2924,
+   "bbox_zlib": 35616,
+   "prove": 746.88,
+   "verify": 0.095,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5248,
+   "exact": 5248,
+   "krt": 2940,
+   "bbox_zlib": 61191,
+   "prove": 724.11,
+   "verify": 0.085,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5345,
+   "exact": 5345,
+   "krt": 2932,
+   "bbox_zlib": 58880,
+   "prove": 643.33,
+   "verify": 0.087,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5784,
+   "exact": 5784,
+   "krt": 2932,
+   "bbox_zlib": 595120,
+   "prove": 879.61,
+   "verify": 0.095,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5842,
+   "exact": 5842,
+   "krt": 2932,
+   "bbox_zlib": 257253,
+   "prove": 718.09,
+   "verify": 0.095,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12389,
+   "exact": 12389,
+   "krt": 2888,
+   "bbox_zlib": 497576,
+   "prove": 809.31,
+   "verify": 0.231,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 13029,
+   "exact": 13029,
+   "krt": 2940,
+   "bbox_zlib": 196597,
+   "prove": 934.32,
+   "verify": 0.215,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 13752,
+   "exact": 13752,
+   "krt": 2924,
+   "bbox_zlib": 332463,
+   "prove": 791.9,
+   "verify": 0.221,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10418,
+   "exact": 10418,
+   "krt": 2940,
+   "bbox_zlib": 211353,
+   "prove": 743.61,
+   "verify": 0.165,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6073,
+   "exact": 6073,
+   "krt": 2928,
+   "bbox_zlib": 205343,
+   "prove": 791.96,
+   "verify": 0.1,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7672,
+   "exact": 7672,
+   "krt": 2940,
+   "bbox_zlib": 19698,
+   "prove": 733.32,
+   "verify": 0.122,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4151,
+   "exact": 4151,
+   "krt": 2920,
+   "bbox_zlib": 441494,
+   "prove": 982.12,
+   "verify": 0.069,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 17750,
+   "exact": 17750,
+   "krt": 2956,
+   "bbox_zlib": 197957,
+   "prove": 1628.24,
+   "verify": 0.289,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5951,
+   "exact": 5951,
+   "krt": 2920,
+   "bbox_zlib": 105415,
+   "prove": 686.77,
+   "verify": 0.113,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3662,
+   "exact": 3662,
+   "krt": 2936,
+   "bbox_zlib": 128608,
+   "prove": 776.62,
+   "verify": 0.061,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2842,
+   "exact": 2842,
+   "krt": 2932,
+   "bbox_zlib": 351623,
+   "prove": 902.77,
+   "verify": 0.048,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 13214,
+   "exact": 13214,
+   "krt": 2916,
+   "bbox_zlib": 212608,
+   "prove": 761.25,
+   "verify": 0.213,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5116,
+   "exact": 5116,
+   "krt": 2944,
+   "bbox_zlib": 80653,
+   "prove": 656.93,
+   "verify": 0.084,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 39596,
+   "exact": 39596,
+   "krt": 2892,
+   "bbox_zlib": 991188,
+   "prove": 1054.3,
+   "verify": 0.595,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3870,
+   "exact": 3870,
+   "krt": 2932,
+   "bbox_zlib": 18787,
+   "prove": 918.32,
+   "verify": 0.063,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12278,
+   "exact": 12278,
+   "krt": 2892,
+   "bbox_zlib": 479613,
+   "prove": 824.86,
+   "verify": 0.198,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4570,
+   "exact": 4570,
+   "krt": 2932,
+   "bbox_zlib": 71016,
+   "prove": 767.07,
+   "verify": 0.073,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4683,
+   "exact": 4683,
+   "krt": 2924,
+   "bbox_zlib": 115859,
+   "prove": 804.63,
+   "verify": 0.074,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7906,
+   "exact": 7906,
+   "krt": 2892,
+   "bbox_zlib": 30841,
+   "prove": 758.52,
+   "verify": 0.175,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10468,
+   "exact": 10468,
+   "krt": 2908,
+   "bbox_zlib": 347533,
+   "prove": 806.34,
+   "verify": 0.173,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10511,
+   "exact": 10511,
+   "krt": 2900,
+   "bbox_zlib": 580295,
+   "prove": 987.97,
+   "verify": 0.171,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3436,
+   "exact": 3436,
+   "krt": 2916,
+   "bbox_zlib": 134668,
+   "prove": 893.87,
+   "verify": 0.129,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 7322,
+   "exact": 7322,
+   "krt": 2928,
+   "bbox_zlib": 948955,
+   "prove": 1254.67,
+   "verify": 0.116,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2536,
+   "exact": 2536,
+   "krt": 2908,
+   "bbox_zlib": 48449,
+   "prove": 628.3,
+   "verify": 0.048,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6642,
+   "exact": 6642,
+   "krt": 2912,
+   "bbox_zlib": 113863,
+   "prove": 757.38,
+   "verify": 0.109,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3350,
+   "exact": 3350,
+   "krt": 2888,
+   "bbox_zlib": 155682,
+   "prove": 702.97,
+   "verify": 0.062,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 1407,
+   "exact": 1407,
+   "krt": 2944,
+   "bbox_zlib": 95092,
+   "prove": 1033.23,
+   "verify": 0.025,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 38706,
+   "exact": 38706,
+   "krt": 2896,
+   "bbox_zlib": 690602,
+   "prove": 1069.28,
+   "verify": 0.594,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 39034,
+   "exact": 39034,
+   "krt": 2900,
+   "bbox_zlib": 141238,
+   "prove": 1087.27,
+   "verify": 0.58,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6171,
+   "exact": 6171,
+   "krt": 2956,
+   "bbox_zlib": 240508,
+   "prove": 964.73,
+   "verify": 0.104,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12731,
+   "exact": 12731,
+   "krt": 2924,
+   "bbox_zlib": 373830,
+   "prove": 878.02,
+   "verify": 0.211,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2863,
+   "exact": 2863,
+   "krt": 2836,
+   "bbox_zlib": 31799,
+   "prove": 928.48,
+   "verify": 0.051,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5175,
+   "exact": 5175,
+   "krt": 2916,
+   "bbox_zlib": 122680,
+   "prove": 876.77,
+   "verify": 0.085,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4574,
+   "exact": 4574,
+   "krt": 2932,
+   "bbox_zlib": 398414,
+   "prove": 945.04,
+   "verify": 0.11,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6807,
+   "exact": 6807,
+   "krt": 2928,
+   "bbox_zlib": 197687,
+   "prove": 1012.31,
+   "verify": 0.113,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 38596,
+   "exact": 38596,
+   "krt": 2904,
+   "bbox_zlib": 896206,
+   "prove": 1031.29,
+   "verify": 0.651,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4663,
+   "exact": 4663,
+   "krt": 2920,
+   "bbox_zlib": 227223,
+   "prove": 883.75,
+   "verify": 0.077,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6909,
+   "exact": 6909,
+   "krt": 2892,
+   "bbox_zlib": 424053,
+   "prove": 874.79,
+   "verify": 0.121,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 11241,
+   "exact": 11241,
+   "krt": 2948,
+   "bbox_zlib": 274429,
+   "prove": 3158.94,
+   "verify": 0.176,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 13226,
+   "exact": 13226,
+   "krt": 2912,
+   "bbox_zlib": 9722,
+   "prove": 887.05,
+   "verify": 0.248,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 39295,
+   "exact": 39295,
+   "krt": 2888,
+   "bbox_zlib": 1072577,
+   "prove": 1151.7,
+   "verify": 0.618,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6502,
+   "exact": 6502,
+   "krt": 2908,
+   "bbox_zlib": 49394,
+   "prove": 764.63,
+   "verify": 0.104,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8535,
+   "exact": 8535,
+   "krt": 2916,
+   "bbox_zlib": 5189,
+   "prove": 895.79,
+   "verify": 0.141,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6691,
+   "exact": 6691,
+   "krt": 2924,
+   "bbox_zlib": 289362,
+   "prove": 932.53,
+   "verify": 0.172,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 1630,
+   "exact": 1630,
+   "krt": 2928,
+   "bbox_zlib": 205290,
+   "prove": 1054.99,
+   "verify": 0.031,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7850,
+   "exact": 7850,
+   "krt": 2920,
+   "bbox_zlib": 379267,
+   "prove": 882.07,
+   "verify": 0.131,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 18554,
+   "exact": 18554,
+   "krt": 2924,
+   "bbox_zlib": 493556,
+   "prove": 1819.76,
+   "verify": 0.302,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4599,
+   "exact": 4599,
+   "krt": 2928,
+   "bbox_zlib": 189606,
+   "prove": 805.16,
+   "verify": 0.074,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2210,
+   "exact": 2210,
+   "krt": 2776,
+   "bbox_zlib": 3696,
+   "prove": 868.73,
+   "verify": 0.038,
+   "b": null
+  },
+  {
+   "kind": 0,
+   "adhoc": 5925,
+   "exact": 5925,
+   "krt": 2908,
+   "bbox_zlib": 677056,
+   "prove": 1080.58,
+   "verify": 0.101,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8247,
+   "exact": 8247,
+   "krt": 2936,
+   "bbox_zlib": 359301,
+   "prove": 981.49,
+   "verify": 0.172,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3382,
+   "exact": 3382,
+   "krt": 2932,
+   "bbox_zlib": 428880,
+   "prove": 996.89,
+   "verify": 0.06,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6422,
+   "exact": 6422,
+   "krt": 2912,
+   "bbox_zlib": 104506,
+   "prove": 869.25,
+   "verify": 0.112,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2960,
+   "exact": 2960,
+   "krt": 2908,
+   "bbox_zlib": 485487,
+   "prove": 950.06,
+   "verify": 0.049,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3548,
+   "exact": 3548,
+   "krt": 2916,
+   "bbox_zlib": 434041,
+   "prove": 953.66,
+   "verify": 0.058,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12017,
+   "exact": 12017,
+   "krt": 2868,
+   "bbox_zlib": 821926,
+   "prove": 875.87,
+   "verify": 0.193,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5586,
+   "exact": 5586,
+   "krt": 2932,
+   "bbox_zlib": 215683,
+   "prove": 810.76,
+   "verify": 0.092,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7484,
+   "exact": 7484,
+   "krt": 2932,
+   "bbox_zlib": 9802,
+   "prove": 848.01,
+   "verify": 0.118,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4331,
+   "exact": 4331,
+   "krt": 2932,
+   "bbox_zlib": 173215,
+   "prove": 797.32,
+   "verify": 0.079,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5147,
+   "exact": 5147,
+   "krt": 2912,
+   "bbox_zlib": 437878,
+   "prove": 759.41,
+   "verify": 0.084,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4839,
+   "exact": 4839,
+   "krt": 2920,
+   "bbox_zlib": 308545,
+   "prove": 764.14,
+   "verify": 0.079,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6591,
+   "exact": 6591,
+   "krt": 2920,
+   "bbox_zlib": 5258,
+   "prove": 869.66,
+   "verify": 0.11,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4113,
+   "exact": 4113,
+   "krt": 2900,
+   "bbox_zlib": 340760,
+   "prove": 1006.39,
+   "verify": 0.067,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2757,
+   "exact": 2757,
+   "krt": 2924,
+   "bbox_zlib": 67379,
+   "prove": 850.48,
+   "verify": 0.045,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5939,
+   "exact": 5939,
+   "krt": 2920,
+   "bbox_zlib": 262528,
+   "prove": 668.42,
+   "verify": 0.096,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3790,
+   "exact": 3790,
+   "krt": 2872,
+   "bbox_zlib": 79730,
+   "prove": 879.36,
+   "verify": 0.063,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6915,
+   "exact": 6915,
+   "krt": 2884,
+   "bbox_zlib": 308603,
+   "prove": 817.92,
+   "verify": 0.113,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7520,
+   "exact": 7520,
+   "krt": 2924,
+   "bbox_zlib": 586266,
+   "prove": 895.79,
+   "verify": 0.125,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5349,
+   "exact": 5349,
+   "krt": 2920,
+   "bbox_zlib": 226253,
+   "prove": 905.66,
+   "verify": 0.087,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5755,
+   "exact": 5755,
+   "krt": 2928,
+   "bbox_zlib": 186443,
+   "prove": 713.61,
+   "verify": 0.093,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7077,
+   "exact": 7077,
+   "krt": 2944,
+   "bbox_zlib": 410452,
+   "prove": 1050.16,
+   "verify": 0.121,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4137,
+   "exact": 4137,
+   "krt": 2908,
+   "bbox_zlib": 285515,
+   "prove": 993.03,
+   "verify": 0.101,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8396,
+   "exact": 8396,
+   "krt": 2936,
+   "bbox_zlib": 154236,
+   "prove": 938.92,
+   "verify": 0.165,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7603,
+   "exact": 7603,
+   "krt": 2920,
+   "bbox_zlib": 6289,
+   "prove": 850.87,
+   "verify": 0.12,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12891,
+   "exact": 12891,
+   "krt": 2940,
+   "bbox_zlib": 54541,
+   "prove": 888.6,
+   "verify": 0.289,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4569,
+   "exact": 4569,
+   "krt": 2948,
+   "bbox_zlib": 99035,
+   "prove": 1027.12,
+   "verify": 0.075,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3878,
+   "exact": 3878,
+   "krt": 2936,
+   "bbox_zlib": 213370,
+   "prove": 774.15,
+   "verify": 0.063,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2650,
+   "exact": 2650,
+   "krt": 2912,
+   "bbox_zlib": 65951,
+   "prove": 876.67,
+   "verify": 0.047,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12007,
+   "exact": 12007,
+   "krt": 2920,
+   "bbox_zlib": 242965,
+   "prove": 1016.05,
+   "verify": 0.198,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 9083,
+   "exact": 9083,
+   "krt": 2920,
+   "bbox_zlib": 38562,
+   "prove": 852.45,
+   "verify": 0.156,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5201,
+   "exact": 5201,
+   "krt": 2936,
+   "bbox_zlib": 284596,
+   "prove": 722.73,
+   "verify": 0.09,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10375,
+   "exact": 10375,
+   "krt": 2928,
+   "bbox_zlib": 190782,
+   "prove": 858.86,
+   "verify": 0.171,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4025,
+   "exact": 4025,
+   "krt": 2920,
+   "bbox_zlib": 48039,
+   "prove": 879.02,
+   "verify": 0.07,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 7976,
+   "exact": 7976,
+   "krt": 2924,
+   "bbox_zlib": 52978,
+   "prove": 740.81,
+   "verify": 0.133,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8722,
+   "exact": 8722,
+   "krt": 2916,
+   "bbox_zlib": 134831,
+   "prove": 864.51,
+   "verify": 0.152,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6269,
+   "exact": 6269,
+   "krt": 2924,
+   "bbox_zlib": 75194,
+   "prove": 960.29,
+   "verify": 0.102,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 3682,
+   "exact": 3682,
+   "krt": 2860,
+   "bbox_zlib": 140010,
+   "prove": 713.88,
+   "verify": 0.061,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4688,
+   "exact": 4688,
+   "krt": 2924,
+   "bbox_zlib": 161590,
+   "prove": 905.23,
+   "verify": 0.08,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4393,
+   "exact": 4393,
+   "krt": 2912,
+   "bbox_zlib": 5053,
+   "prove": 966.61,
+   "verify": 0.071,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 8292,
+   "exact": 8292,
+   "krt": 2924,
+   "bbox_zlib": 54391,
+   "prove": 940.74,
+   "verify": 0.138,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4941,
+   "exact": 4941,
+   "krt": 2916,
+   "bbox_zlib": 530410,
+   "prove": 913.94,
+   "verify": 0.088,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5373,
+   "exact": 5373,
+   "krt": 2948,
+   "bbox_zlib": 370332,
+   "prove": 791.58,
+   "verify": 0.089,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2941,
+   "exact": 2941,
+   "krt": 2920,
+   "bbox_zlib": 895378,
+   "prove": 1009.72,
+   "verify": 0.054,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5717,
+   "exact": 5717,
+   "krt": 2920,
+   "bbox_zlib": 23623,
+   "prove": 784.5,
+   "verify": 0.136,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4704,
+   "exact": 4704,
+   "krt": 2936,
+   "bbox_zlib": 111765,
+   "prove": 885.92,
+   "verify": 0.082,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 2683,
+   "exact": 2683,
+   "krt": 2920,
+   "bbox_zlib": 1152756,
+   "prove": 998.01,
+   "verify": 0.05,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 4972,
+   "exact": 4972,
+   "krt": 2924,
+   "bbox_zlib": 113885,
+   "prove": 910.64,
+   "verify": 0.108,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12137,
+   "exact": 12137,
+   "krt": 2888,
+   "bbox_zlib": 969937,
+   "prove": 977.04,
+   "verify": 0.201,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 6648,
+   "exact": 6648,
+   "krt": 2908,
+   "bbox_zlib": 134866,
+   "prove": 771.63,
+   "verify": 0.114,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 12701,
+   "exact": 12701,
+   "krt": 2924,
+   "bbox_zlib": 909861,
+   "prove": 864.88,
+   "verify": 0.206,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 5132,
+   "exact": 5132,
+   "krt": 2936,
+   "bbox_zlib": 165273,
+   "prove": 894.51,
+   "verify": 0.084,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10772,
+   "exact": 10772,
+   "krt": 2916,
+   "bbox_zlib": 252402,
+   "prove": 843.43,
+   "verify": 0.175,
+   "b": null
+  },
+  {
+   "kind": 1,
+   "adhoc": 10190,
+   "exact": 10190,
+   "krt": 2916,
+   "bbox_zlib": 931516,
+   "prove": 909.34,
+   "verify": 0.168,
+   "b": null
+  }
+ ]
+}
