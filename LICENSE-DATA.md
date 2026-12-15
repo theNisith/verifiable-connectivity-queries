@@ -1,6 +1,6 @@
 # Licence for data, figures and documents
 
-Copyright 2026 Maddumage Nisith Mandivu Dharmawardane, Achala Aponso, Maninda Edirisooriya.
+Copyright 2026 Maddumage Nisith Mandivu Dharmawardane, Maninda Edirisooriya, Achala Aponso.
 
 The following parts of this archive are licensed under the Creative Commons Attribution 4.0
 International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode:

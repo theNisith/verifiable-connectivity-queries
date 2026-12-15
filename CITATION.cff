@@ -5,10 +5,10 @@ type: software
 authors:
   - family-names: Dharmawardane
     given-names: Maddumage Nisith Mandivu
-  - family-names: Aponso
-    given-names: Achala
   - family-names: Edirisooriya
     given-names: Maninda
+  - family-names: Aponso
+    given-names: Achala
 license:
   - Apache-2.0
   - CC-BY-4.0
