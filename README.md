@@ -10,10 +10,12 @@ Code and data behind the article "Verifiable Connectivity Queries over Query-Tim
 - `experiments/verifiable_critical_level/zk_microbench/`: the succinct-proof micro-benchmark (gnark).
 - `experiments/verifiable_critical_level/preregistration/` and `preregistration_history.txt`: the held-out
   pre-registration and the commit history showing it predates the held-out results.
-- `paper/query-time-connectivity/data/`: per-query results behind every table and figure; `gen_numbers.py`
-  regenerates every number in the article from them.
+- `paper/query-time-connectivity/data/`: per-query results behind every table and figure except the larger-window
+  test; `gen_numbers.py` regenerates the matching numbers. The larger-window test, the latest edge-case tests and the
+  final number script are in the article's supplementary material.
 
-All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04) and SRTM terrain tiles (Registry of Open Data on AWS).
+All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04), NOAA OISST v2.1 (doi:10.25921/RE9P-PT57) and SRTM
+terrain tiles (Registry of Open Data on AWS).
 
 ## Licence
 
