@@ -6,7 +6,7 @@ The following parts of this archive are licensed under the Creative Commons Attr
 International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode:
 
 - `paper/query-time-connectivity/data/` (per-query results and derived tables),
-- the figures and their generated sources under `paper/query-time-connectivity/figures/`,
+- the figures and their sources that the scripts generate under `paper/query-time-connectivity/figures/`,
 - `experiments/verifiable_critical_level/preregistration/` and `preregistration_history.txt`.
 
 All source code (C++, Python, Go and shell scripts) is licensed under the Apache License 2.0 (`LICENSE`).

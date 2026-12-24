@@ -22,7 +22,7 @@ The climatology uses the chunk holding the same calendar day in each year 2003-2
     python tools/data/mur_fetch.py  work12 7 3 2012-07-15
     python tools/data/mur_layers.py work12 7 3 2012-07-15 layers p90             # sst_20120715, p90_0715
 
-We checked that these scripts reproduce the layers used in the paper byte for byte.
+With NumPy 2.4.6 these scripts reproduce the layers used in the paper byte for byte (see `REPRODUCE_LAYERS.md`).
 
 ## SRTM terrain (scaling and coastal workloads)
 
@@ -36,11 +36,12 @@ N46E012 (Dolomites) and N29W091 (south-east Louisiana).
 
 | Paper | Command |
 |---|---|
-| Table 1 | `python -m pytest tests/test_native.py -s` |
-| Tables 2-3, 5 (heatwave, held out) | `tools/run_native_bench.py` then `tools/analyse_heatwave.py` |
+| Table 1 | `python -m unittest tests.test_native -v` (the edge-case tests are in the article's supplementary material) |
+| Tables 2, 3 and 6 (heatwave, coastal, held out) | `tools/run_native_bench.py` then `tools/analyse_heatwave.py` |
 | Table 4, Fig. 3 (scaling) | `tools/run_scaling.py` |
-| Table 6 (multilayer) | `tools/run_multilayer.py 1799 3600 out.json 60 2015 sst_minus_p90="1,-1,0,0" sst_minus_p50="1,0,-1,0" two_climatologies="2,-1,-1,0" offshore_sst_minus_p90="1,-1,0,0;0;3" offshore_two_climatologies="2,-1,-1,0;0;3" -- sst_20150815.i16 p90_0815.i16 p50_0815.i16 offshore50.i16` and `... 60 2016 day_to_day="1,-1" -- sst_20150815.i16 sst_20150814.i16` |
-| Table 7 (adversarial) | `tools/run_worstcase.py out.json 256 512 1024 2048` |
+| Table 5 (larger windows) | in the article's supplementary material |
+| Table 7 (multilayer) | `tools/run_multilayer.py 1799 3600 out.json 60 2015 sst_minus_p90="1,-1,0,0" sst_minus_p50="1,0,-1,0" two_climatologies="2,-1,-1,0" offshore_sst_minus_p90="1,-1,0,0;0;3" offshore_two_climatologies="2,-1,-1,0;0;3" -- sst_20150815.i16 p90_0815.i16 p50_0815.i16 offshore50.i16` and `... 60 2016 day_to_day="1,-1" -- sst_20150815.i16 sst_20150814.i16` |
+| Table 8 (adversarial) | `tools/run_worstcase.py out.json 256 512 1024 2048` |
 
 The per-query results behind every table are in `paper/query-time-connectivity/data/`, and
 `paper/query-time-connectivity/gen_numbers.py` turns them into every number, table and figure in the paper.

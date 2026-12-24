@@ -1,3 +1,6 @@
+Summary printed by the first scaling run (bucket level b = 4 trees, EARLIER prover with hash maps). Proving times here are superseded:
+Table 4 of the paper uses the current array-indexed prover, from the s*.json files in this folder.
+
 stride 8 n=450: block median 4540 B (p95 14395), ring share 12/20, krt median 2020 B, block/krt 2.26, tile/block 1.83, prove p50 25 ms p95 287 ms, verify p50 0.09 ms, krt build 66 ms storage 9.5x, block tree b=4 3 ms storage 12.1%
 stride 4 n=900: block median 6384 B (p95 19390), ring share 13/20, krt median 2310 B, block/krt 2.71, tile/block 2.33, prove p50 94 ms p95 1524 ms, verify p50 0.12 ms, krt build 274 ms storage 9.5x, block tree b=4 13 ms storage 12.1%
 stride 2 n=1800: block median 7214 B (p95 22497), ring share 13/20, krt median 2576 B, block/krt 2.77, tile/block 3.24, prove p50 404 ms p95 5148 ms, verify p50 0.13 ms, krt build 1240 ms storage 9.5x, block tree b=4 51 ms storage 12.1%

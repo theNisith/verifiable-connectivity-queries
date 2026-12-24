@@ -1,7 +1,7 @@
-# Verifiable critical-level connectivity (re-scoped Q1 paper): reference prototype
+# Verifiable critical-level connectivity: Python reference prototype
 
-Python 3.11 + NumPy reference implementation of the Phase 1 theory note
-(`docs/research/q1_rescope/Phase1_Theory_Note.md`).
+Python 3.11 + NumPy reference implementation, written before the C++ engine. The results in the paper come from the
+C++17 prover and verifier in `native/` (see `native/README.md`).
 
 | File | Role |
 |---|---|
@@ -19,4 +19,4 @@ python -m unittest discover -s tests -v
 python bench_sizes.py 128 16 20
 ```
 
-Status: development prototype. Pure-Python max-flow and Dijkstra are for correctness only; scale experiments need the C++ port (Phase 2b).
+Status: development prototype. Pure-Python max-flow and Dijkstra are for correctness only; all scale experiments use the C++ engine.

@@ -1,6 +1,7 @@
 # Verifiable Connectivity Queries over Query-Time Fields: code and data
 
-Code and data behind the article "Verifiable Connectivity Queries over Query-Time Fields".
+Code and data behind the article "Verifiable Connectivity Queries over Query-Time Fields on Untrusted Cloud-Hosted
+Rasters".
 
 - `experiments/verifiable_critical_level/native/`: the dependency-free C++17 prover and verifier (`vcl_native.cpp`) and the
   owner-precomputed ordering baseline with serialized proofs (`krt_baseline.cpp`); build commands in its README.

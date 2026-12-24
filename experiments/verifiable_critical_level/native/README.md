@@ -1,6 +1,6 @@
 # Native engine (C++17, no dependencies)
 
-`vcl_native.cpp` commits up to four raster layers as an authenticated min/max Merkle quadtree (SHA-256 in `sha256.h`). For a field that the client defines at query time, it proves the critical level B of two cells with a block corridor plus a disconnection witness (an endpoint block or a minimum parity ring), serialises the certificate, and verifies it from the manifest alone. `krt_baseline.cpp` is the owner-precomputed rival: a Kruskal merge-tree ordering with Merkle-authenticated range-minimum proofs for one field.
+`vcl_native.cpp` commits up to four raster layers as an authenticated min/max Merkle quadtree (SHA-256 in `sha256.h`). For a field that the client defines at query time, it proves the critical level B of two cells with a block corridor plus a separation witness (an endpoint block or a minimum parity ring), serializes the certificate, and verifies it from the manifest alone. `krt_baseline.cpp` is the owner-precomputed rival: a Kruskal merge-tree ordering with Merkle-authenticated range-minimum proofs for one field.
 
 ## Build
 

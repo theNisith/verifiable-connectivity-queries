@@ -1,5 +1,8 @@
 # Block-certificate feasibility probes (15 Dec 2026, development only)
 
+**Status:** early working notes, kept for the record. No result here is used in the paper. Plans written here, including the
+gates and what the paper would report, were replaced before the final experiments.
+
 Synthetic 1/f² fields (`hierarchical_probe.field`). Pairs are far apart, and B is the widest-path level. These are **not paper evidence**: there is no real data yet and the pairs are few. They decide whether plan v2 is worth building.
 `ring_probe.py` and `ring_multi_probe.py` need SciPy (`csgraph`). Add `scipy` to the project venv before running them.
 
@@ -22,7 +25,7 @@ Sanity check: at level B−1, where the pair is connected, no ring was ever foun
 - **Block ring size stays flat (about 14–22 blocks) from 256² to 512².** That is the resolution-independence effect. The cell-ratio gate is a weak metric when the cell ring is already tiny.
 - In 52 of 62 random pairs on one field, B equalled an endpoint value. Those use a blocked-endpoint witness (one cell), so no ring is needed.
 
-## Gate G-ring: supervisor decision
+## Gate G-ring: decision
 - As written (median ratio ≤ 0.2): **passed at 256², failed at 512² (0.285)**. Reported as is.
 - The gate is replaced, *before* any real-data run, by end-to-end gates on what matters to the client. Both the old and new gates will be reported in the paper's development section.
   - **G-ring-2:** median total certificate bytes (corridor + ring + Merkle paths) ≤ 0.2× the cell-level certificate bytes.

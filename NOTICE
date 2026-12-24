@@ -4,5 +4,5 @@ Copyright 2026 Nisith Dharmawardane, Maninda Edirisooriya, Lakshika Chandradeva,
 The source code in this archive is licensed under the Apache License, Version 2.0 (see LICENSE).
 The per-query results, figures, tables and pre-registration documents are licensed under the
 Creative Commons Attribution 4.0 International licence (see LICENSE-DATA.md).
-The input datasets (MUR SST v4.1, SRTM terrain tiles) are not redistributed here and remain
+The input datasets (MUR SST v4.1, NOAA OISST v2.1, SRTM terrain tiles) are not redistributed here and remain
 under their providers' terms.
