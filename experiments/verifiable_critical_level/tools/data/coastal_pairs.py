@@ -2,7 +2,8 @@
 
   python tools/data/coastal_pairs.py <nola.i16> <out.pairs.txt> [n=30] [seed=2026]
 
-The raster is SRTM 1-arc-second tile N29W091 (https://s3.amazonaws.com/elevation-tiles-prod/skadi/N29/N29W091.hgt.gz),
+The raster is the 1-arc-second tile N29W091 of the Terrain Tiles dataset
+(https://s3.amazonaws.com/elevation-tiles-prod/skadi/N29/N29W091.hgt.gz),
 converted with  python tools/to_i16.py N29W091.hgt.gz nola.i16 0 0 3600 3600 1.
 """
 import sys

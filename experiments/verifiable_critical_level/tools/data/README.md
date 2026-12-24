@@ -24,10 +24,17 @@ The climatology uses the chunk holding the same calendar day in each year 2003-2
 
 With NumPy 2.4.6 these scripts reproduce the layers used in the paper byte for byte (see `REPRODUCE_LAYERS.md`).
 
-## SRTM terrain (scaling and coastal workloads)
+## Terrain (scaling and coastal workloads)
 
-Tiles from the Terrain Tiles dataset (`https://s3.amazonaws.com/elevation-tiles-prod/skadi/<N..>/<tile>.hgt.gz`):
-N46E012 (Dolomites) and N29W091 (south-east Louisiana).
+Two 1-arc-second tiles of the Terrain Tiles dataset (`https://s3.amazonaws.com/elevation-tiles-prod/skadi/<N..>/<tile>.hgt.gz`):
+N46E012 (Dolomites) and N29W091 (south-east Louisiana). The dataset merges several public sources
+(https://github.com/tilezen/joerd/blob/master/docs/data-sources.md), among them SRTM, U.S. Geological Survey elevation
+models in the United States, and ETOPO1 for sea depths. N29W091 holds negative depths offshore, so it is not a pure SRTM tile.
+
+SHA-256 of the files (fetched on 24 December 2026; they reproduce the commitment roots of the stored results):
+
+    e7b756c2026e98a80c2d1caf405869f7a91be333defeeb49dfa2a1e2b0eac523  N46E012.hgt.gz
+    c309f0918ab6b43b72f5e671c885da3e29a9b26b107ce3a24ab82c2b0057c957  N29W091.hgt.gz
 
     python tools/to_i16.py N29W091.hgt.gz nola.i16 0 0 3600 3600 1
     python tools/data/coastal_pairs.py nola.i16 nola.pairs.txt 30 2026
@@ -43,8 +50,9 @@ N46E012 (Dolomites) and N29W091 (south-east Louisiana).
 | Table 7 (multilayer) | `tools/run_multilayer.py 1799 3600 out.json 60 2015 sst_minus_p90="1,-1,0,0" sst_minus_p50="1,0,-1,0" two_climatologies="2,-1,-1,0" offshore_sst_minus_p90="1,-1,0,0;0;3" offshore_two_climatologies="2,-1,-1,0;0;3" -- sst_20150815.i16 p90_0815.i16 p50_0815.i16 offshore50.i16` and `... 60 2016 day_to_day="1,-1" -- sst_20150815.i16 sst_20150814.i16` |
 | Table 8 (adversarial) | `tools/run_worstcase.py out.json 256 512 1024 2048` |
 
-The per-query results behind every table are in `paper/query-time-connectivity/data/`, and
-`paper/query-time-connectivity/gen_numbers.py` turns them into every number, table and figure in the paper.
+The per-query results behind every table except Table 5 are in `paper/query-time-connectivity/data/`, and
+`paper/query-time-connectivity/gen_numbers.py` turns them into the matching numbers, tables and figures. The final number
+script is in the article's supplementary material.
 
 ## NOAA OISST v2.1 (choosing a climatology, Q8)
 

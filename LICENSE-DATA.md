@@ -1,9 +1,9 @@
-# Licence for data, figures and documents
+# License for data, figures and documents
 
 Copyright 2026 Nisith Dharmawardane, Maninda Edirisooriya, Lakshika Chandradeva, Achala Aponso.
 
 The following parts of this archive are licensed under the Creative Commons Attribution 4.0
-International licence (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode:
+International license (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/legalcode:
 
 - `paper/query-time-connectivity/data/` (per-query results and derived tables),
 - the figures and their sources that the scripts generate under `paper/query-time-connectivity/figures/`,

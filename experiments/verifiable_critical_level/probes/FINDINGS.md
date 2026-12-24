@@ -34,7 +34,7 @@ Sanity check: at level B−1, where the pair is connected, no ring was ever foun
 
 ## Real-data probe: `real_probe.py` (15 Dec 2026, development data only)
 
-Same corridor and ring code on real int16 rasters. Data: SRTM-derived 1 arc-second HGT tiles from the public AWS terrain tiles (N36W113 Grand Canyon, N46E012 Dolomites; crop at rows/cols 1288) and NOAA OISST v2.1 daily SST (15 Jan 2025 Gulf Stream crop, 15 Sep 2025 Benguela crop). Land/void cells are masked (never active, always usable in a ring). Pairs: 8 random far-apart valid cells per grid whose B is not an endpoint value (seed 1). None of these grids or dates may be used in the sealed held-out set.
+Same corridor and ring code on real int16 rasters. Data: 1 arc-second HGT tiles from the public AWS terrain tiles (N36W113 Grand Canyon, N46E012 Dolomites; crop at rows/cols 1288) and NOAA OISST v2.1 daily SST (15 Jan 2025 Gulf Stream crop, 15 Sep 2025 Benguela crop). Land/void cells are masked (never active, always usable in a ring). Pairs: 8 random far-apart valid cells per grid whose B is not an endpoint value (seed 1). None of these grids or dates may be used in the sealed held-out set.
 
 ### Correction: the first byte model flattered us
 The first run (`merkle_bytes`) gave the cell certificate a Merkle tree with **one cell per leaf**, so every revealed cell paid for 32-byte sibling hashes. No sensible engineer would ship that, so it was a weak baseline. Those ratios (0.06–0.15) are **withdrawn**; they are kept in the script output as `old` for the record.
@@ -51,7 +51,7 @@ The first run (`merkle_bytes`) gave the cell certificate a Merkle tree with **on
 | Grand Canyon | 512², stride 2 | 17,888 → 3,677 | **0.21** (0.12–0.48) |
 | Dolomites | 256², stride 4 | 9,920 → 4,202 | **0.33** (0.24–0.43) |
 | Dolomites | 512², stride 2 | 17,696 → 3,935 | **0.19** (0.15–0.26) |
-| Dolomites | 1024², stride 1 (full SRTM resolution) | 36,128 → 4,805 | **0.13** (0.09–0.15) |
+| Dolomites | 1024², stride 1 (full tile resolution) | 36,128 → 4,805 | **0.13** (0.09–0.15) |
 | Gulf Stream SST | 256², native 0.25° | 4,832 → 1,856 | **0.40** (0.29–0.60) |
 | Benguela SST | 256², native 0.25° | 5,744 → 2,519 | **0.40** (0.30–0.67) |
 

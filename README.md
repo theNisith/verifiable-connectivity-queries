@@ -15,10 +15,10 @@ Rasters".
   test; `gen_numbers.py` regenerates the matching numbers. The larger-window test, the latest edge-case tests and the
   final number script are in the article's supplementary material.
 
-All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04), NOAA OISST v2.1 (doi:10.25921/RE9P-PT57) and SRTM
-terrain tiles (Registry of Open Data on AWS).
+All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04), NOAA OISST v2.1 (doi:10.25921/RE9P-PT57) and two elevation
+tiles of the Terrain Tiles dataset (Registry of Open Data on AWS), which merges SRTM with other sources.
 
-## Licence
+## License
 
 Source code is released under the Apache License 2.0 (`LICENSE`, `NOTICE`). The per-query results, figures and
 pre-registration documents are released under CC BY 4.0 (`LICENSE-DATA.md`). The input datasets are not
