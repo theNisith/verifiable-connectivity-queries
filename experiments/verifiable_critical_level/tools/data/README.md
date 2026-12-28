@@ -45,12 +45,13 @@ SHA-256 of the files (fetched on 24 December 2026; they reproduce the commitment
 |---|---|
 | Table 1 | `python -m unittest tests.test_native -v` (the edge-case tests are in the article's supplementary material) |
 | Tables 2, 3 and 6 (heatwave, coastal, held out) | `tools/run_native_bench.py` then `tools/analyse_heatwave.py` |
-| Table 4, Fig. 3 (scaling) | `tools/run_scaling.py` |
+| Table 4 (scaling) | `tools/run_scaling.py` |
 | Table 5 (larger windows) | in the article's supplementary material |
 | Table 7 (multilayer) | `tools/run_multilayer.py 1799 3600 out.json 60 2015 sst_minus_p90="1,-1,0,0" sst_minus_p50="1,0,-1,0" two_climatologies="2,-1,-1,0" offshore_sst_minus_p90="1,-1,0,0;0;3" offshore_two_climatologies="2,-1,-1,0;0;3" -- sst_20150815.i16 p90_0815.i16 p50_0815.i16 offshore50.i16` and `... 60 2016 day_to_day="1,-1" -- sst_20150815.i16 sst_20150814.i16` |
 | Table 8 (adversarial) | `tools/run_worstcase.py out.json 256 512 1024 2048` |
+| Table 9 (proof systems) and Fig. 5 (published claim) | in the article's supplementary material |
 
-The per-query results behind every table except Table 5 are in `paper/query-time-connectivity/data/`, and
+The per-query results behind every table except Tables 5 and 9 are in `paper/query-time-connectivity/data/`, and
 `paper/query-time-connectivity/gen_numbers.py` turns them into the matching numbers, tables and figures. The final number
 script is in the article's supplementary material.
 
