@@ -1,0 +1,132 @@
+another raster     refused     388   accepted with the true level       0
+broken ring        refused   17093   accepted with the true level      27
+changed evidence   refused   17107   accepted with the true level      13
+cold block elsewhere refused     329   accepted with the true level       0
+corner contact     refused     155   accepted with the true level       0
+corridor elsewhere refused     480   accepted with the true level       0
+corridor with a gap refused      11   accepted with the true level       0
+endpoint           refused    5398   accepted with the true level     362
+false child        refused     388   accepted with the true level       0
+false corridor     refused    4928   accepted with the true level       0
+forged bounds      refused   17117   accepted with the true level       3
+no witness         refused    2880   accepted with the true level       0
+ring               refused   17064   accepted with the true level      56
+ring over warm cells refused     804   accepted with the true level       0
+reasons given by the native verifier:
+    32160  corridor block below B
+    13434  revealed node inconsistent with its children
+    12147  ring does not separate s and u
+     5784  root mismatch
+     5765  ring step invalid or degenerate
+     2647  unused sibling hashes
+     2166  endpoint block active above B
+     1927  duplicate summary
+     1822  too few sibling hashes
+     1663  corridor does not join s and u
+     1355  duplicate bucket
+     1264  no-witness claim but values above B exist
+      951  ring block active above B
+      521  corridor blocks not edge-adjacent
+      329  endpoint block contains neither endpoint
+      139  nothing revealed
+       68  ring too short
+certificates 84603  wrong level accepted: 0  verifiers disagree: 0
+another raster     refused     403   accepted with the true level       0
+broken ring        refused   17101   accepted with the true level      11
+changed evidence   refused   17105   accepted with the true level       7
+cold block elsewhere refused     323   accepted with the true level       0
+corner contact     refused      99   accepted with the true level       0
+corridor elsewhere refused     471   accepted with the true level       0
+corridor with a gap refused      10   accepted with the true level       0
+endpoint           refused    5356   accepted with the true level     404
+false child        refused     403   accepted with the true level       0
+false corridor     refused    4720   accepted with the true level       0
+forged bounds      refused   17110   accepted with the true level       2
+no witness         refused    2872   accepted with the true level       8
+ring               refused   17067   accepted with the true level      45
+ring over warm cells refused     649   accepted with the true level       0
+reasons given by the native verifier:
+    30559  corridor block below B
+    13468  ring does not separate s and u
+    11820  revealed node inconsistent with its children
+     6422  ring step invalid or degenerate
+     6253  root mismatch
+     2542  unused sibling hashes
+     2322  endpoint block active above B
+     2290  too few sibling hashes
+     1811  duplicate summary
+     1619  duplicate bucket
+     1556  corridor does not join s and u
+     1355  no-witness claim but values above B exist
+      770  ring block active above B
+      356  corridor blocks not edge-adjacent
+      323  endpoint block contains neither endpoint
+      129  nothing revealed
+       94  ring too short
+certificates 84166  wrong level accepted: 0  verifiers disagree: 0
+another raster     refused     366   accepted with the true level       0
+broken ring        refused   17091   accepted with the true level      20
+changed evidence   refused   17092   accepted with the true level      19
+cold block elsewhere refused     364   accepted with the true level       0
+corner contact     refused     116   accepted with the true level       0
+corridor elsewhere refused     480   accepted with the true level       0
+corridor with a gap refused      16   accepted with the true level       0
+endpoint           refused    5392   accepted with the true level     368
+false child        refused     366   accepted with the true level       0
+false corridor     refused    4820   accepted with the true level       0
+forged bounds      refused   17107   accepted with the true level       4
+no witness         refused    2880   accepted with the true level       0
+ring               refused   17050   accepted with the true level      61
+ring over warm cells refused     821   accepted with the true level       0
+reasons given by the native verifier:
+    29615  corridor block below B
+    13809  ring does not separate s and u
+    10736  revealed node inconsistent with its children
+     7121  ring step invalid or degenerate
+     6546  root mismatch
+     2786  unused sibling hashes
+     2594  too few sibling hashes
+     2498  endpoint block active above B
+     1869  duplicate summary
+     1582  corridor does not join s and u
+     1433  no-witness claim but values above B exist
+     1304  duplicate bucket
+     1031  ring block active above B
+      411  corridor blocks not edge-adjacent
+      364  endpoint block contains neither endpoint
+      179  nothing revealed
+       83  ring too short
+certificates 84433  wrong level accepted: 0  verifiers disagree: 0
+another raster     refused     381   accepted with the true level       0
+broken ring        refused   17185   accepted with the true level      18
+changed evidence   refused   17187   accepted with the true level      16
+cold block elsewhere refused     318   accepted with the true level       0
+corner contact     refused     129   accepted with the true level       0
+corridor elsewhere refused     468   accepted with the true level       0
+corridor with a gap refused       3   accepted with the true level       0
+endpoint           refused    5353   accepted with the true level     407
+false child        refused     381   accepted with the true level       0
+false corridor     refused    4544   accepted with the true level       0
+forged bounds      refused   17202   accepted with the true level       1
+no witness         refused    2868   accepted with the true level      12
+ring               refused   17154   accepted with the true level      49
+ring over warm cells refused     646   accepted with the true level       0
+reasons given by the native verifier:
+    30821  corridor block below B
+    13445  ring does not separate s and u
+    12033  revealed node inconsistent with its children
+     6510  ring step invalid or degenerate
+     6017  root mismatch
+     2468  unused sibling hashes
+     2349  too few sibling hashes
+     2283  endpoint block active above B
+     1696  duplicate bucket
+     1665  duplicate summary
+     1538  corridor does not join s and u
+     1333  no-witness claim but values above B exist
+      752  ring block active above B
+      385  corridor blocks not edge-adjacent
+      318  endpoint block contains neither endpoint
+      108  nothing revealed
+       98  ring too short
+certificates 84322  wrong level accepted: 0  verifiers disagree: 0

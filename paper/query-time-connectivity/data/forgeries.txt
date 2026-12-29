@@ -1,0 +1,30 @@
+answer of another map under this root                      tried   5718  accepted 0  other check 0
+block that is not shown                                    tried   1180  accepted 0  other check 0
+bounds of a hidden block changed                           tried   5434  accepted 0  other check 0
+certificate of another map under this root                 tried   5976  accepted 0  other check 0
+certificate of one field for another                       tried   5160  accepted 0  other check 0
+certificate of one pair for another                        tried   3777  accepted 0  other check 0
+hash left out                                              tried   5434  accepted 0  other check 0
+joined at no level, corridor across voids                  tried    510  accepted 0  other check 0
+level too high, honest evidence                            tried   5466  accepted 0  other check 0
+level too high, low cells of the path left out             tried   1490  accepted 0  other check 0
+level too high, path stops before the gap                  tried   3473  accepted 0  other check 0
+level too high, path with diagonal steps                   tried   1288  accepted 0  other check 0
+level too high, values raised                              tried   5466  accepted 0  other check 0
+level too low, 'nothing is above B'                        tried   5466  accepted 0  other check 0
+level too low, a closed walk that separates nothing        tried   5442  accepted 0  other check 0
+level too low, another cold block as witness               tried   5464  accepted 0  other check 0
+level too low, any odd ring of low blocks                  tried   5466  accepted 0  other check 0
+level too low, cell of s as witness                        tried   5466  accepted 0  other check 0
+level too low, honest evidence                             tried   5466  accepted 0  other check 0
+level too low, outside entered from an inner block         tried   4627  accepted 0  other check 0
+level too low, ring of one block                           tried   5464  accepted 0  other check 0
+level too low, ring of the outside only                    tried   5464  accepted 0  other check 0
+level too low, values lowered                              tried   1490  accepted 0  other check 0
+level too low, warm blocks of the ring left out            tried   1450  accepted 0  other check 0
+place outside the map                                      tried   5976  accepted 0  other check 0
+ring with one block missing                                tried   4479  accepted 0  other check 0
+shown block moved to another place                         tried   3632  accepted 0  other check 0
+the two layers of a block swapped                          tried   3240  accepted 0  other check 0
+unused hash added                                          tried   5434  accepted 0  other check 0
+{"honest":5976,"kinds":29,"forgeries":124398,"accepted":0,"false_accepted":0,"other_check":0}

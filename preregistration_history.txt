@@ -5,6 +5,9 @@ repository and in the archived release. The other tests were added later, each w
 The commits of 28 December at 15:03 and 18:50 UTC were copied from a work copy in one step, so their times do not show the
 order of the work. For the design tests, 4c46465 is the original commit of the plan.
 
+da50198 2026-12-29 09:48:32 +0000 A second verifier without shared code, exact wording on forgeries and the faster search
+789763c 2026-12-29 09:29:03 +0000 Version 80, after a further review: the 2014 date on a larger map, deliberate forgeries, the circuit's history and security level, both proving times
+38c339e 2026-12-29 09:16:14 +0000 Plan: the Oregon question on a wider map (post hoc)
 fd25b88 2026-12-29 07:34:43 +0000 Version 80, final: one certificate can prove two warm places that were not joined (endpoint_bounds.py)
 195cc3c 2026-12-29 07:18:45 +0000 Version 80, second build: repeated runs of the fixed circuit, corrections from the check
 be4bd07 2026-12-29 06:27:32 +0000 Range-check the packed bounds in the Groth16 circuit, with a test that replays the attack

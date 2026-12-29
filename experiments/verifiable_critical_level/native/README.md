@@ -37,6 +37,7 @@ per_layer_trees   <rows> <cols> <b> <field> <pairs.txt> <flips> <layer.i16>...
 
 ## Tests and benchmarks
 
+- `python -m unittest tests.test_native_forgeries -v`: builds `forgeries.cpp`, which includes `vcl_native.cpp` unchanged and shows its verifier deliberate forgeries, and offers real certificates for the wrong day and level. `forgeries 1000 1` writes `paper/query-time-connectivity/data/forgeries.txt`. The test also shows forged certificates to a second verifier in Python (`tools/independent_verifier.py`, `tools/forge_native.py`), which shares no code with `vcl_native.cpp`; `forge_native.py <vcl_native> <seed> 40` with seeds 1 to 4 gives `second_verifier.txt`.
 - `python -m unittest tests.test_native -v` (from `experiments/verifiable_critical_level`): oracle agreement for all formats and query-time fields, every pair and threshold on tiny grids, byte flips, B±1 claims and replayed certificates. `VCL_EXE=<binary>` tests a prebuilt binary, for example an MSVC build.
 - `python tools/run_native_bench.py rows cols n_pairs out.jsonl seed min_dist|auto field layers...` (env `VCL_BUCKETS`, `VCL_FORMATS`, `VCL_PAIRS`).
 - `python tools/run_scaling.py <tile.hgt.gz> <out_dir> n_pairs seed [strides]` and `python tools/analyse_heatwave.py ...` produce the paper's data in `paper/query-time-connectivity/data/`.

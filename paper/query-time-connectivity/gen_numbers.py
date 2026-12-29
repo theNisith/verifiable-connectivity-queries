@@ -192,6 +192,8 @@ m("RootsBytesLo", fmt(-100 * min(rel), 1)); m("RootsBytesHi", fmt(100 * max(rel)
 m("RootsSame", str(sum(x["bytes"] == y["bytes"] for x, y in rr)))
 m("RootsBaseRingPP", fmt(np.percentile([x["prove_ms"] for x, _ in rr], 95) / 1000, 2))
 m("RootsPathRingPP", fmt(np.percentile([y["prove_ms"] for _, y in rr], 95) / 1000, 2))
+end_ = [(x, y) for x, y in zip(rb_, rp_) if x["kind"] != 0]
+m("RootsBaseEndP", fint(np.median([x["prove_ms"] for x, _ in end_]))); m("RootsPathEndP", fint(np.median([y["prove_ms"] for _, y in end_])))
 m("RootsBaseAllPfifty", fint(np.median([x["prove_ms"] for x in rb_]))); m("RootsPathAllPfifty", fint(np.median([y["prove_ms"] for y in rp_])))
 rules = [
     ("H1", "agreement", "all", None, None),
@@ -488,6 +490,12 @@ lines.append(rf"\addplot[black, thick, dotted] coordinates {{{dl}}};")
 lines.append(r"\legend{$D-A$, $D+A$, Both layers}")
 lines += [r"\end{loglogaxis}", r"\end{tikzpicture}"]
 (OUT / "fig_switch.tex").write_text("\n".join(lines) + "\n")
+fo = json.loads((D / "forgeries.txt").read_text().splitlines()[-1])
+assert fo["accepted"] == fo["false_accepted"] == fo["other_check"] == 0
+m("FoN", fint(fo["forgeries"])); m("FoKinds", str(fo["kinds"]))
+sv = re.findall(r"^certificates (\d+)  wrong level accepted: (\d+)  verifiers disagree: (\d+)$", (D / "second_verifier.txt").read_text(), re.M)
+assert len(sv) == 4 and all(x[1:] == ("0", "0") for x in sv)
+m("SvfN", fint(sum(int(x[0]) for x in sv)))
 m("NMalformed", fint(g(r"\[malformed\] (\d+)")))
 
 # ---- added larger-window test (plan in experiments/.../preregistration/larger_window_2015.md) ----
@@ -617,6 +625,10 @@ claim = rf"""\begin{{tikzpicture}}
 # ---- added tests on design choices and on the robustness of the Oregon test (plan: preregistration/design_tests_2026.md) ----
 DT = D / "design_tests"
 dt, sh, oi, ws = (json.load(open(DT / f"{k}.json")) for k in ("design_tests", "threshold_shift", "oisst", "wrong_servers"))
+wm = json.load(open(D / "wider_map" / "summary.json"))  # post hoc: the days that decide the date on a larger map
+assert wm["levels"] == wm["levels_unchanged"] == wm["enclosed"] == wm["oisst"]["enclosed"] == 84 and wm["arrivals"] == ["20140918"]
+assert wm["max_level"] < 1 and wm["oisst"]["max_level"] < 1 and all(wm["oisst"]["main_unchanged"])
+m("WmTimes", {4: "four"}[round(wm["times_larger"])])
 tr, lc, od, ou, pc_ = dt["trees"], dt["layer_count"], dt["ordering"], dt["ours"], dt["proving_the_check"]
 assert all(v["all_ok"] and v["flips"][2] == 0 for v in tr.values())  # every certificate verified, no flipped one gave a wrong level
 t2 = tr["dev200"]
@@ -731,7 +743,7 @@ def su_stats(k):
 s1, s4, b1, b4 = (su_stats(k) for k in ("dev200_t1", "dev200_t4", "stations_t1", "stations_t4"))
 m("SuBytes", "196"); m("SuTotalP", fmt(s1["total"][0], 1)); m("SuTotalPP", fmt(s1["total"][1], 1)); m("SuTotalLo", fmt(s1["total_ci"][0], 1)); m("SuTotalHi", fmt(s1["total_ci"][1], 1))
 m("SuWrapP", fmt(s1["wrap"][0], 1)); m("SuFourP", fmt(s4["total"][0], 1)); m("SuFourPP", fmt(s4["total"][1], 1)); m("SuVerify", fmt(s1["verify"][0], 1))
-m("SuPeakGB", fmt(max(s1["peak"], s4["peak"]) / 1e3, 1)); m("SuStTotalP", fmt(b1["total"][0], 1)); m("SuStFit", str(b1["fit"])); m("SuStMiss", str(b1["n"] - b1["fit"]))
+m("SuPeakGB", fmt(max(s1["peak"], s4["peak"]) / 1e3, 1)); m("SuStTotalP", fmt(b1["total"][0], 1)); m("SuStTotalPP", fmt(b1["total"][1], 1)); m("SuStFourP", fmt(b4["total"][0], 1)); m("SuStFit", str(b1["fit"])); m("SuStMiss", str(b1["n"] - b1["fit"]))
 none = {k: sum("not covered" in x.get("error", "") for x in su[k]["q"]) for k in su}
 assert s1["fit"] == s4["fit"] == 200 - none["dev200_t1"] and b1["fit"] == b4["fit"] and none["stations_t1"] == none["stations_t4"]
 m("SuDevFit", str(s1["fit"])); m("SuDevNone", str(none["dev200_t1"])); m("SuStNone", str(none["stations_t1"])); m("SuStBig", str(b1["n"] - b1["fit"] - none["stations_t1"]))

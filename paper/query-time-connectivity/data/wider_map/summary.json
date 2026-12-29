@@ -1,0 +1,37 @@
+{
+ "cells": [
+  3598,
+  7200
+ ],
+ "times_larger": 4.0,
+ "levels": 84,
+ "levels_unchanged": 84,
+ "arrivals": [
+  "20140918"
+ ],
+ "max_level": -94,
+ "main_ring_leaves_map": {
+  "20140915": false,
+  "20140916": false,
+  "20140917": false
+ },
+ "enclosed": 84,
+ "oisst": {
+  "cells": [
+   144,
+   288
+  ],
+  "main_unchanged": [
+   true,
+   true,
+   true
+  ],
+  "max_level": -4,
+  "enclosed": 84,
+  "main_ring_leaves_map": {
+   "20140915": false,
+   "20140916": false,
+   "20140917": false
+  }
+ }
+}
