@@ -25,9 +25,6 @@ questions between real buoys, the test of a published claim (one manifest and 15
 raster by `python tools/verify_published_claim.py`), the comparison with general-purpose proof systems, the Groth16 proof of a
 certificate, and the design tests with the sensitivity checks. Each has its plan in `preregistration/` or next to its code.
 
-The article was written before these parts were added here, so it says that they are only in its supplementary material. They
-are the same files.
-
 All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04), NOAA OISST v2.1 (doi:10.25921/RE9P-PT57) and two elevation
 tiles of the Terrain Tiles dataset (Registry of Open Data on AWS), which merges SRTM with other sources.
 
