@@ -1,2 +1,27 @@
+Commits that wrote a plan, changed it, or added its results, newest first (short hash, time, message).
+
+The two oldest commits (15 December) are the pre-registration of the held-out run and its results. They are in the public
+repository and in the archived release. The other tests were added later, each with its own plan.
+The commits of 28 December at 15:03 and 18:50 UTC were copied from a work copy in one step, so their times do not show the
+order of the work. For the design tests, 4c46465 is the original commit of the plan.
+
+fd25b88 2026-12-29 07:34:43 +0000 Version 80, final: one certificate can prove two warm places that were not joined (endpoint_bounds.py)
+195cc3c 2026-12-29 07:18:45 +0000 Version 80, second build: repeated runs of the fixed circuit, corrections from the check
+be4bd07 2026-12-29 06:27:32 +0000 Range-check the packed bounds in the Groth16 circuit, with a test that replays the attack
+6e7226a 2026-12-29 06:14:36 +0000 Version 80: final numbers of the buoy and succinct runs, two-place comparison and error bound for the 2014 case, incomplete days stop the check
+8fb5f6d 2026-12-29 04:48:35 +0000 Count pairs without a level as not covered; proofs in paragraphs
+ea5c46f 2026-12-29 04:40:20 +0000 Version 80 draft: buoy section, cover letter, checklist
+c3ca1cb 2026-12-29 04:30:16 +0000 Version 80 draft: motivation first, shorter evaluation, supplementary results, new figures
+a90c3ff 2026-12-29 04:24:19 +0000 Record two changes to the run order of the added tests
+43523ab 2026-12-29 04:11:41 +0000 Circuit, tests and plan for Groth16 proofs of certificates
+5e9dda9 2026-12-29 03:57:20 +0000 Plan and script of the station-query test, fixed before any run
+d1aed2e 2026-12-28 18:50:22 +0000 Added tests: design alternatives, threshold shift, second product, wrong servers
+b9a8298 2026-12-28 18:50:22 +0000 Plan for the added design and robustness tests (committed in the work copy at 16:39 UTC on 28 December 2026, before the runs)
+4c46465 2026-12-28 16:39:48 +0000 Plan for the added design and robustness tests
+e60b8cb 2026-12-28 15:03:38 +0000 Published-claim test: results, certificates, scripts, and the plan's notes on the run
+8ac3f07 2026-12-28 15:03:38 +0000 Checksums of the two scripts of the published-claim test (recorded before any result was read)
+9359931 2026-12-28 15:03:37 +0000 Plan for an added test: a published claim about the 2014 warm anomaly off Oregon
+12f81fe 2026-12-23 13:23:51 +0000 Added larger-window test: results for windows A to D and the fixed pairs
+bbc1f5b 2026-12-23 11:01:24 +0000 Plan and tools for an added larger-window test (before any run on the new windows)
 0eda1b6 2026-12-15 05:01:12 +0000 Held-out run passes all five pre-registered rules; paper filled and tidied
 603ed76 2026-12-15 04:43:56 +0000 Query-time fields in the native engine, precomputed-ordering baseline, paper draft start, held-out pre-registration

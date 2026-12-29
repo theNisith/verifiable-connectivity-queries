@@ -1,0 +1,16 @@
+go version go1.27.5 linux/amd64
+--- PASS: TestRightAndWrongLevels (5.94s)
+    circuit_test.go:191: 86016 witnesses tried
+--- PASS: TestNoWitnessForWrongLevel (3.65s)
+--- PASS: TestGroth16RejectsAlteredInputs (0.68s)
+PASS
+ok  	zkgrid	10.270s
+
+rustc 1.97.0 (2d8144b78 2026-07-07)
+cargo test --release (tests/soundness.rs), 24 December 2026:
+test altered_proofs_queries_and_rasters_rejected ... ok
+test right_levels_accepted_wrong_levels_rejected ... ok
+test no_witness_for_a_wrong_level has been running for over 60 seconds
+45056 witnesses tried
+test no_witness_for_a_wrong_level ... ok
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 143.46s

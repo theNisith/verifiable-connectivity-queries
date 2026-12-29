@@ -1,0 +1,2921 @@
+{
+"stations": [
+{
+"id": "22101",
+"name": "",
+"type": "buoy",
+"lat": 37.23,
+"lon": 126.02,
+"land_km": 37.5,
+"D": [
+3468,
+1801
+],
+"group": "coastal"
+},
+{
+"id": "22102",
+"name": "",
+"type": "buoy",
+"lat": 34.8,
+"lon": 125.77,
+"land_km": 46.1,
+"D": [
+3711,
+1776
+],
+"group": "coastal"
+},
+{
+"id": "22103",
+"name": "",
+"type": "buoy",
+"lat": 34.0,
+"lon": 127.5,
+"land_km": 52.2,
+"D": [
+3791,
+1949
+],
+"group": "between"
+},
+{
+"id": "22104",
+"name": "",
+"type": "buoy",
+"lat": 34.77,
+"lon": 128.9,
+"land_km": 30.7,
+"D": [
+3714,
+2089
+],
+"group": "coastal"
+},
+{
+"id": "22105",
+"name": "",
+"type": "buoy",
+"lat": 37.53,
+"lon": 130.0,
+"land_km": 65.4,
+"D": [
+3438,
+2199
+],
+"group": "between"
+},
+{
+"id": "22106",
+"name": "",
+"type": "buoy",
+"lat": 36.35,
+"lon": 129.78,
+"land_km": 32.0,
+"D": [
+3556,
+2177
+],
+"group": "coastal"
+},
+{
+"id": "22107",
+"name": "",
+"type": "buoy",
+"lat": 33.08,
+"lon": 126.03,
+"land_km": 143.0,
+"D": [
+3883,
+1802
+],
+"group": "offshore"
+},
+{
+"id": "22108",
+"name": "",
+"type": "buoy",
+"lat": 36.25,
+"lon": 125.75,
+"land_km": 56.9,
+"D": [
+3566,
+1774
+],
+"group": "between"
+},
+{
+"id": "28401",
+"name": "Kuroshio Extension Observatory (KEO)",
+"type": "buoy",
+"lat": 32.384,
+"lon": 144.54,
+"land_km": 495.0,
+"D": [
+3953,
+3653
+],
+"group": "offshore"
+},
+{
+"id": "32315",
+"name": "5N 110W",
+"type": "tao",
+"lat": 5.0,
+"lon": -110.0,
+"land_km": 1988.2,
+"D": [
+6691,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "32316",
+"name": "2N 110W",
+"type": "tao",
+"lat": 2.0,
+"lon": -110.0,
+"land_km": 2321.8,
+"D": [
+6991,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "32317",
+"name": "2S 110W",
+"type": "tao",
+"lat": -2.0,
+"lon": -110.0,
+"land_km": 2766.5,
+"D": [
+7391,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "32318",
+"name": "5S 110W",
+"type": "tao",
+"lat": -5.0,
+"lon": -110.0,
+"land_km": 3100.1,
+"D": [
+7691,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "32319",
+"name": "8S 110W",
+"type": "tao",
+"lat": -8.0,
+"lon": -110.0,
+"land_km": 3433.7,
+"D": [
+7991,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "32323",
+"name": "0 110W",
+"type": "tao",
+"lat": 0.0,
+"lon": -110.0,
+"land_km": 2544.1,
+"D": [
+7191,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "43001",
+"name": "8N 110W",
+"type": "tao",
+"lat": 8.0,
+"lon": -110.0,
+"land_km": 1654.6,
+"D": [
+6391,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "43013",
+"name": "10N 110W",
+"type": "tao",
+"lat": 10.0,
+"lon": -110.0,
+"land_km": 1432.2,
+"D": [
+6191,
+14199
+],
+"group": "offshore"
+},
+{
+"id": "45141",
+"name": "Great Slave Lake",
+"type": "buoy",
+"lat": 61.18,
+"lon": -115.31,
+"land_km": 31.9,
+"D": [
+1073,
+13668
+],
+"group": "coastal"
+},
+{
+"id": "45150",
+"name": "Great Slave Lake, North Arm",
+"type": "buoy",
+"lat": 61.98,
+"lon": -114.13,
+"land_km": 23.6,
+"D": [
+993,
+13786
+],
+"group": "coastal"
+},
+{
+"id": "46001",
+"name": "WESTERN GULF OF ALASKA  - 175NM SE of Kodiak, AK",
+"type": "buoy",
+"lat": 56.296,
+"lon": -148.027,
+"land_km": 367.0,
+"D": [
+1561,
+10396
+],
+"group": "offshore"
+},
+{
+"id": "46002",
+"name": "WEST OREGON - 275NM West of Coos Bay, OR",
+"type": "buoy",
+"lat": 42.56,
+"lon": -130.523,
+"land_km": 488.2,
+"A": [
+1136,
+1347
+],
+"D": [
+2935,
+12147
+],
+"group": "offshore"
+},
+{
+"id": "46004",
+"name": "Middle Nomad",
+"type": "buoy",
+"lat": 50.93,
+"lon": -136.1,
+"land_km": 524.7,
+"A": [
+299,
+789
+],
+"D": [
+2098,
+11589
+],
+"group": "offshore"
+},
+{
+"id": "46005",
+"name": "WEST WASHINGTON - 300NM West of Aberdeen, WA",
+"type": "buoy",
+"lat": 46.147,
+"lon": -131.077,
+"land_km": 494.0,
+"A": [
+777,
+1291
+],
+"D": [
+2576,
+12091
+],
+"group": "offshore"
+},
+{
+"id": "46006",
+"name": "SOUTHEAST PAPA - 600NM West of Eureka, CA",
+"type": "buoy",
+"lat": 40.73,
+"lon": -137.42,
+"land_km": 1090.6,
+"A": [
+1319,
+657
+],
+"D": [
+3118,
+11457
+],
+"group": "offshore"
+},
+{
+"id": "46011",
+"name": "SANTA MARIA - 21NM NW of Point Arguello, CA",
+"type": "buoy",
+"lat": 34.937,
+"lon": -120.999,
+"land_km": 30.1,
+"D": [
+3697,
+13099
+],
+"group": "coastal"
+},
+{
+"id": "46012",
+"name": "HALF MOON BAY - 24NM SSW of San Francisco, CA",
+"type": "buoy",
+"lat": 37.356,
+"lon": -122.881,
+"land_km": 37.0,
+"A": [
+1656,
+2111
+],
+"D": [
+3455,
+12911
+],
+"group": "coastal"
+},
+{
+"id": "46013",
+"name": "BODEGA BAY - 48NM NW of San Francisco, CA",
+"type": "buoy",
+"lat": 38.235,
+"lon": -123.317,
+"land_km": 23.1,
+"A": [
+1569,
+2067
+],
+"D": [
+3368,
+12867
+],
+"group": "coastal"
+},
+{
+"id": "46014",
+"name": "PT ARENA - 19NM North of Point Arena, CA",
+"type": "buoy",
+"lat": 39.225,
+"lon": -123.98,
+"land_km": 16.7,
+"A": [
+1469,
+2001
+],
+"D": [
+3268,
+12801
+],
+"group": "coastal"
+},
+{
+"id": "46015",
+"name": "PORT ORFORD - 15 NM West of Port Orford, OR",
+"type": "buoy",
+"lat": 42.754,
+"lon": -124.839,
+"land_km": 24.7,
+"A": [
+1117,
+1915
+],
+"D": [
+2916,
+12715
+],
+"group": "coastal"
+},
+{
+"id": "46022",
+"name": "EEL RIVER - 17NM WSW of Eureka, CA",
+"type": "buoy",
+"lat": 40.716,
+"lon": -124.54,
+"land_km": 20.7,
+"A": [
+1320,
+1945
+],
+"D": [
+3119,
+12745
+],
+"group": "coastal"
+},
+{
+"id": "46025",
+"name": "Santa Monica Basin - 33NM WSW of Santa Monica, CA",
+"type": "buoy",
+"lat": 33.765,
+"lon": -119.077,
+"land_km": 33.5,
+"D": [
+3814,
+13291
+],
+"group": "coastal"
+},
+{
+"id": "46026",
+"name": "SAN FRANCISCO - 18NM West of San Francisco, CA",
+"type": "buoy",
+"lat": 37.75,
+"lon": -122.838,
+"land_km": 20.1,
+"A": [
+1617,
+2115
+],
+"D": [
+3416,
+12915
+],
+"group": "coastal"
+},
+{
+"id": "46027",
+"name": "ST GEORGES - 8 NM NW of Crescent City, CA",
+"type": "buoy",
+"lat": 41.84,
+"lon": -124.382,
+"land_km": 12.6,
+"A": [
+1208,
+1961
+],
+"D": [
+3007,
+12761
+],
+"group": "coastal"
+},
+{
+"id": "46028",
+"name": "CAPE SAN MARTIN - 55NM West NW of Morro Bay, CA",
+"type": "buoy",
+"lat": 35.763,
+"lon": -121.9,
+"land_km": 41.2,
+"D": [
+3615,
+13009
+],
+"group": "coastal"
+},
+{
+"id": "46029",
+"name": "COLUMBIA RIVER BAR - 20NM West of Columbia River Mouth",
+"type": "buoy",
+"lat": 46.148,
+"lon": -124.508,
+"land_km": 35.6,
+"A": [
+777,
+1948
+],
+"D": [
+2576,
+12748
+],
+"group": "coastal"
+},
+{
+"id": "46035",
+"name": "CENTRAL BERING SEA - 310 NM North of Adak, AK",
+"type": "buoy",
+"lat": 57.034,
+"lon": -177.468,
+"land_km": 613.8,
+"D": [
+1488,
+7452
+],
+"group": "offshore"
+},
+{
+"id": "46036",
+"name": "South Nomad",
+"type": "buoy",
+"lat": 48.36,
+"lon": -133.94,
+"land_km": 477.2,
+"A": [
+556,
+1005
+],
+"D": [
+2355,
+11805
+],
+"group": "offshore"
+},
+{
+"id": "46041",
+"name": "CAPE ELIZABETH - 45NM NW of Aberdeen, WA",
+"type": "buoy",
+"lat": 47.351,
+"lon": -124.741,
+"land_km": 31.4,
+"A": [
+657,
+1925
+],
+"D": [
+2456,
+12725
+],
+"group": "coastal"
+},
+{
+"id": "46042",
+"name": "MONTEREY - 27NM WNW of Monterey, CA",
+"type": "buoy",
+"lat": 36.787,
+"lon": -122.408,
+"land_km": 30.9,
+"A": [
+1713,
+2158
+],
+"D": [
+3512,
+12958
+],
+"group": "coastal"
+},
+{
+"id": "46047",
+"name": "TANNER BANK - 121 NM West of San Diego, CA",
+"type": "buoy",
+"lat": 32.418,
+"lon": -119.535,
+"land_km": 181.1,
+"D": [
+3949,
+13246
+],
+"group": "offshore"
+},
+{
+"id": "46050",
+"name": "STONEWALL BANK - 20NM West of Newport, OR",
+"type": "buoy",
+"lat": 44.679,
+"lon": -124.535,
+"land_km": 36.8,
+"A": [
+924,
+1946
+],
+"D": [
+2723,
+12746
+],
+"group": "coastal"
+},
+{
+"id": "46053",
+"name": "EAST SANTA BARBARA  - 12NM Southwest of Santa Barbara, CA",
+"type": "buoy",
+"lat": 34.246,
+"lon": -119.842,
+"land_km": 18.3,
+"D": [
+3766,
+13215
+],
+"group": "coastal"
+},
+{
+"id": "46054",
+"name": "WEST SANTA BARBARA  38 NM West of Santa Barbara, CA",
+"type": "buoy",
+"lat": 34.274,
+"lon": -120.468,
+"land_km": 19.6,
+"D": [
+3764,
+13152
+],
+"group": "coastal"
+},
+{
+"id": "46059",
+"name": "WEST CALIFORNIA - 357NM West of San Francisco, CA",
+"type": "buoy",
+"lat": 38.067,
+"lon": -129.895,
+"land_km": 535.7,
+"A": [
+1585,
+1410
+],
+"D": [
+3384,
+12210
+],
+"group": "offshore"
+},
+{
+"id": "46060",
+"name": "WEST ORCA BAY - 8NM NW of Hinchinbrook Is., AK",
+"type": "buoy",
+"lat": 60.571,
+"lon": -146.795,
+"land_km": 15.1,
+"D": [
+1134,
+10520
+],
+"group": "coastal"
+},
+{
+"id": "46061",
+"name": "Seal Rocks - Between Montague and Hinchinbrook Islands, AK",
+"type": "buoy",
+"lat": 60.231,
+"lon": -146.84,
+"land_km": 52.0,
+"D": [
+1168,
+10515
+],
+"group": "between"
+},
+{
+"id": "46066",
+"name": "SOUTH KODIAK - 310NM SSW of Kodiak, AK",
+"type": "buoy",
+"lat": 52.776,
+"lon": -154.992,
+"land_km": 421.9,
+"D": [
+1913,
+9700
+],
+"group": "offshore"
+},
+{
+"id": "46069",
+"name": "SOUTH SANTA ROSA - 14 NM SW of Santa Rosa Island, CA",
+"type": "buoy",
+"lat": 33.657,
+"lon": -120.227,
+"land_km": 89.6,
+"D": [
+3825,
+13176
+],
+"group": "between"
+},
+{
+"id": "46070",
+"name": "SOUTHWEST BERING SEA - 142NM NNE OF ATTU IS, AK",
+"type": "buoy",
+"lat": 55.048,
+"lon": 175.246,
+"land_km": 616.8,
+"D": [
+1686,
+6724
+],
+"group": "offshore"
+},
+{
+"id": "46071",
+"name": "WESTERN ALEUTIANS - 14NM SOUTH OF AMCHITKA IS, AK ",
+"type": "buoy",
+"lat": 51.035,
+"lon": 179.808,
+"land_km": 1152.5,
+"D": [
+2088,
+7180
+],
+"group": "offshore"
+},
+{
+"id": "46072",
+"name": "CENTRAL ALEUTIANS 230 NM SW Dutch Harbor",
+"type": "buoy",
+"lat": 51.645,
+"lon": -172.145,
+"land_km": 682.3,
+"D": [
+2027,
+7984
+],
+"group": "offshore"
+},
+{
+"id": "46073",
+"name": "SOUTHEAST BERING SEA - 205 NM WNW of Dutch Harbor, AK",
+"type": "buoy",
+"lat": 54.985,
+"lon": -171.874,
+"land_km": 542.3,
+"D": [
+1692,
+8012
+],
+"group": "offshore"
+},
+{
+"id": "46075",
+"name": "SHUMAGIN ISLANDS - 85NM South of Sand Point, AK",
+"type": "buoy",
+"lat": 53.93,
+"lon": -160.763,
+"land_km": 152.3,
+"D": [
+1798,
+9123
+],
+"group": "offshore"
+},
+{
+"id": "46076",
+"name": "CAPE CLEARE - 17 NM South of Montague Is,  AK",
+"type": "buoy",
+"lat": 59.508,
+"lon": -148.005,
+"land_km": 54.6,
+"D": [
+1240,
+10399
+],
+"group": "between"
+},
+{
+"id": "46077",
+"name": "SHELIKOF STRAIT, AK",
+"type": "buoy",
+"lat": 57.869,
+"lon": -154.211,
+"land_km": 25.4,
+"D": [
+1404,
+9778
+],
+"group": "coastal"
+},
+{
+"id": "46078",
+"name": "ALBATROSS BANK - 104NM South of Kodiak Is., AK",
+"type": "buoy",
+"lat": 55.561,
+"lon": -152.599,
+"land_km": 291.0,
+"D": [
+1635,
+9939
+],
+"group": "offshore"
+},
+{
+"id": "46080",
+"name": "PORTLOCK BANK - 76 NM ENE of Kodiak, AK",
+"type": "buoy",
+"lat": 57.91,
+"lon": -150.129,
+"land_km": 151.5,
+"D": [
+1400,
+10186
+],
+"group": "offshore"
+},
+{
+"id": "46081",
+"name": "Western Prince William Sound",
+"type": "buoy",
+"lat": 60.802,
+"lon": -148.283,
+"land_km": 3.2,
+"D": [
+1111,
+10371
+],
+"group": "coastal"
+},
+{
+"id": "46082",
+"name": "Cape Suckling - 35 NM SE of Kayak Is, AK",
+"type": "buoy",
+"lat": 59.67,
+"lon": -143.353,
+"land_km": 42.4,
+"D": [
+1224,
+10864
+],
+"group": "coastal"
+},
+{
+"id": "46083",
+"name": "FAIRWEATHER GROUND - 105 NM West  of Juneau, AK",
+"type": "buoy",
+"lat": 58.276,
+"lon": -138.024,
+"land_km": 42.7,
+"D": [
+1363,
+11397
+],
+"group": "coastal"
+},
+{
+"id": "46084",
+"name": "CAPE EDGECUMBE - 25NM SSW of Cape Edgecumbe, AK",
+"type": "buoy",
+"lat": 56.614,
+"lon": -136.04,
+"land_km": 163.1,
+"D": [
+1530,
+11595
+],
+"group": "offshore"
+},
+{
+"id": "46085",
+"name": "CENTRAL GULF OF ALASKA -  265NM West of Cape Ommaney, AK",
+"type": "buoy",
+"lat": 55.84,
+"lon": -142.895,
+"land_km": 440.8,
+"D": [
+1607,
+10910
+],
+"group": "offshore"
+},
+{
+"id": "46086",
+"name": "SAN CLEMENTE BASIN - 27NM SE Of San Clemente Is, CA",
+"type": "buoy",
+"lat": 32.504,
+"lon": -118.029,
+"land_km": 75.9,
+"D": [
+3941,
+13396
+],
+"group": "between"
+},
+{
+"id": "46087",
+"name": "Neah Bay - 6 NM North of Cape Flattery, WA (Traffic Separation Lighted Buoy)",
+"type": "buoy",
+"lat": 48.493,
+"lon": -124.727,
+"land_km": 10.9,
+"A": [
+543,
+1926
+],
+"D": [
+2342,
+12726
+],
+"group": "coastal"
+},
+{
+"id": "46088",
+"name": "NEW DUNGENESS - 17 NM NE of Port Angeles, WA",
+"type": "buoy",
+"lat": 48.332,
+"lon": -123.179,
+"land_km": 13.3,
+"A": [
+559,
+2081
+],
+"D": [
+2358,
+12881
+],
+"group": "coastal"
+},
+{
+"id": "46089",
+"name": "TILLAMOOK, OR - 85 NM WNW of Tillamook, OR",
+"type": "buoy",
+"lat": 45.928,
+"lon": -125.815,
+"land_km": 139.1,
+"A": [
+799,
+1818
+],
+"D": [
+2598,
+12618
+],
+"group": "offshore"
+},
+{
+"id": "46092",
+"name": "MBM1",
+"type": "buoy",
+"lat": 36.751,
+"lon": -122.029,
+"land_km": 16.1,
+"A": [
+1717,
+2196
+],
+"D": [
+3516,
+12996
+],
+"group": "coastal"
+},
+{
+"id": "46096",
+"name": "Columbia River Entrance - SATURN Station #02 Offshore",
+"type": "buoy",
+"lat": 46.173,
+"lon": -124.127,
+"land_km": 10.4,
+"A": [
+775,
+1986
+],
+"D": [
+2574,
+12786
+],
+"group": "coastal"
+},
+{
+"id": "46097",
+"name": "OOI Newport Shelf",
+"type": "buoy",
+"lat": 44.639,
+"lon": -124.304,
+"land_km": 19.1,
+"A": [
+928,
+1969
+],
+"D": [
+2727,
+12769
+],
+"group": "coastal"
+},
+{
+"id": "46098",
+"name": "OOI Waldport Offshore",
+"type": "buoy",
+"lat": 44.378,
+"lon": -124.947,
+"land_km": 67.1,
+"A": [
+954,
+1904
+],
+"D": [
+2753,
+12704
+],
+"group": "between"
+},
+{
+"id": "46099",
+"name": "OOI Westport Shelf",
+"type": "buoy",
+"lat": 46.988,
+"lon": -124.567,
+"land_km": 30.3,
+"A": [
+693,
+1942
+],
+"D": [
+2492,
+12742
+],
+"group": "coastal"
+},
+{
+"id": "46100",
+"name": "OOI Westport Offshore",
+"type": "buoy",
+"lat": 46.851,
+"lon": -124.964,
+"land_km": 61.0,
+"A": [
+707,
+1903
+],
+"D": [
+2506,
+12703
+],
+"group": "between"
+},
+{
+"id": "46108",
+"name": "Lower Cook Inlet (204)",
+"type": "buoy",
+"lat": 59.598,
+"lon": -151.828,
+"land_km": 10.7,
+"D": [
+1231,
+10016
+],
+"group": "coastal"
+},
+{
+"id": "46116",
+"name": "SATURN Estuary Station #07, Baker Bay, WA",
+"type": "buoy",
+"lat": 46.287,
+"lon": -124.016,
+"land_km": 2.6,
+"A": [
+763,
+1997
+],
+"D": [
+2562,
+12797
+],
+"group": "coastal"
+},
+{
+"id": "46117",
+"name": "SATURN Estuary Station #09, Youngs Bay, OR",
+"type": "buoy",
+"lat": 46.176,
+"lon": -123.869,
+"land_km": 1.5,
+"A": [
+774,
+2012
+],
+"D": [
+2573,
+12812
+],
+"group": "coastal"
+},
+{
+"id": "46118",
+"name": "Se'lhaem Bellingham Bay",
+"type": "buoy",
+"lat": 48.724,
+"lon": -122.576,
+"land_km": 4.7,
+"A": [
+520,
+2141
+],
+"D": [
+2319,
+12941
+],
+"group": "coastal"
+},
+{
+"id": "46119",
+"name": "Cha'Ba La Push",
+"type": "buoy",
+"lat": 47.967,
+"lon": -124.95,
+"land_km": 20.4,
+"A": [
+595,
+1904
+],
+"D": [
+2394,
+12704
+],
+"group": "coastal"
+},
+{
+"id": "46120",
+"name": "Pt Wells, WA (U of Wash)",
+"type": "buoy",
+"lat": 47.761,
+"lon": -122.397,
+"land_km": 1.1,
+"A": [
+616,
+2159
+],
+"D": [
+2415,
+12959
+],
+"group": "coastal"
+},
+{
+"id": "46121",
+"name": "Carr Inlet, WA (U of Wash) ",
+"type": "buoy",
+"lat": 47.28,
+"lon": -122.73,
+"land_km": 1.9,
+"A": [
+664,
+2126
+],
+"D": [
+2463,
+12926
+],
+"group": "coastal"
+},
+{
+"id": "46122",
+"name": "Dabob Bay, WA (U of Wash)",
+"type": "buoy",
+"lat": 47.803,
+"lon": -122.803,
+"land_km": 1.2,
+"A": [
+612,
+2119
+],
+"D": [
+2411,
+12919
+],
+"group": "coastal"
+},
+{
+"id": "46123",
+"name": "Twanoh - Hood Canal, WA (U of Wash)",
+"type": "buoy",
+"lat": 47.375,
+"lon": -123.008,
+"land_km": 0.6,
+"A": [
+655,
+2098
+],
+"D": [
+2454,
+12898
+],
+"group": "coastal"
+},
+{
+"id": "46124",
+"name": "Hoodsport - Hood Canal, WA (U of Wash)",
+"type": "buoy",
+"lat": 47.422,
+"lon": -123.113,
+"land_km": 1.0,
+"A": [
+650,
+2088
+],
+"D": [
+2449,
+12888
+],
+"group": "coastal"
+},
+{
+"id": "46125",
+"name": "Hansville - Hood Canal, WA",
+"type": "buoy",
+"lat": 47.907,
+"lon": -122.627,
+"land_km": 1.9,
+"A": [
+601,
+2136
+],
+"D": [
+2400,
+12936
+],
+"group": "coastal"
+},
+{
+"id": "46128",
+"name": "Buoy CB-06 - West of Coos Bay, OR",
+"type": "buoy",
+"lat": 43.292,
+"lon": -124.538,
+"land_km": 11.3,
+"A": [
+1063,
+1945
+],
+"D": [
+2862,
+12745
+],
+"group": "coastal"
+},
+{
+"id": "46131",
+"name": "Sentry Shoal",
+"type": "buoy",
+"lat": 49.91,
+"lon": -124.98,
+"land_km": 9.7,
+"A": [
+401,
+1901
+],
+"D": [
+2200,
+12701
+],
+"group": "coastal"
+},
+{
+"id": "46132",
+"name": "South Brooks",
+"type": "buoy",
+"lat": 49.78,
+"lon": -127.89,
+"land_km": 33.8,
+"A": [
+414,
+1610
+],
+"D": [
+2213,
+12410
+],
+"group": "coastal"
+},
+{
+"id": "46145",
+"name": "Central Dixon Entrance Buoy",
+"type": "buoy",
+"lat": 54.37,
+"lon": -132.42,
+"land_km": 107.7,
+"D": [
+1754,
+11957
+],
+"group": "offshore"
+},
+{
+"id": "46146",
+"name": "Halibut Bank",
+"type": "buoy",
+"lat": 49.34,
+"lon": -123.73,
+"land_km": 10.6,
+"A": [
+458,
+2026
+],
+"D": [
+2257,
+12826
+],
+"group": "coastal"
+},
+{
+"id": "46147",
+"name": "South Moresby",
+"type": "buoy",
+"lat": 51.83,
+"lon": -131.22,
+"land_km": 199.4,
+"A": [
+209,
+1277
+],
+"D": [
+2008,
+12077
+],
+"group": "offshore"
+},
+{
+"id": "46181",
+"name": "Nanakwa Shoal",
+"type": "buoy",
+"lat": 53.83,
+"lon": -128.83,
+"land_km": 2.3,
+"A": [
+9,
+1516
+],
+"D": [
+1808,
+12316
+],
+"group": "coastal"
+},
+{
+"id": "46183",
+"name": "North Hecate Strait",
+"type": "buoy",
+"lat": 53.62,
+"lon": -131.1,
+"land_km": 74.1,
+"A": [
+30,
+1289
+],
+"D": [
+1829,
+12089
+],
+"group": "between"
+},
+{
+"id": "46184",
+"name": "North Nomad",
+"type": "buoy",
+"lat": 53.92,
+"lon": -138.85,
+"land_km": 466.1,
+"A": [
+0,
+514
+],
+"D": [
+1799,
+11314
+],
+"group": "offshore"
+},
+{
+"id": "46185",
+"name": "South Hecate Strait",
+"type": "buoy",
+"lat": 52.42,
+"lon": -129.79,
+"land_km": 95.5,
+"A": [
+150,
+1420
+],
+"D": [
+1949,
+12220
+],
+"group": "between"
+},
+{
+"id": "46204",
+"name": "West Sea Otter",
+"type": "buoy",
+"lat": 51.38,
+"lon": -128.77,
+"land_km": 68.1,
+"A": [
+254,
+1522
+],
+"D": [
+2053,
+12322
+],
+"group": "between"
+},
+{
+"id": "46205",
+"name": "West Dixon Entrance",
+"type": "buoy",
+"lat": 54.18,
+"lon": -134.32,
+"land_km": 207.4,
+"D": [
+1773,
+11767
+],
+"group": "offshore"
+},
+{
+"id": "46206",
+"name": "La Perouse Bank",
+"type": "buoy",
+"lat": 48.84,
+"lon": -126.0,
+"land_km": 28.6,
+"A": [
+508,
+1799
+],
+"D": [
+2307,
+12599
+],
+"group": "coastal"
+},
+{
+"id": "46207",
+"name": "East Dellwood",
+"type": "buoy",
+"lat": 50.87,
+"lon": -129.92,
+"land_km": 105.1,
+"A": [
+305,
+1407
+],
+"D": [
+2104,
+12207
+],
+"group": "offshore"
+},
+{
+"id": "46208",
+"name": "West Moresby",
+"type": "buoy",
+"lat": 52.52,
+"lon": -132.69,
+"land_km": 231.5,
+"A": [
+140,
+1130
+],
+"D": [
+1939,
+11930
+],
+"group": "offshore"
+},
+{
+"id": "46211",
+"name": "Grays Harbor, WA (036)",
+"type": "buoy",
+"lat": 46.857,
+"lon": -124.243,
+"land_km": 9.5,
+"A": [
+706,
+1975
+],
+"D": [
+2505,
+12775
+],
+"group": "coastal"
+},
+{
+"id": "46213",
+"name": "Cape Mendocino, CA (094)",
+"type": "buoy",
+"lat": 40.291,
+"lon": -124.748,
+"land_km": 32.8,
+"A": [
+1363,
+1924
+],
+"D": [
+3162,
+12724
+],
+"group": "coastal"
+},
+{
+"id": "46214",
+"name": "Point Reyes, CA (029)",
+"type": "buoy",
+"lat": 37.944,
+"lon": -123.466,
+"land_km": 39.6,
+"A": [
+1598,
+2052
+],
+"D": [
+3397,
+12852
+],
+"group": "coastal"
+},
+{
+"id": "46215",
+"name": "Diablo Canyon, CA (076)",
+"type": "buoy",
+"lat": 35.204,
+"lon": -120.859,
+"land_km": 1.1,
+"D": [
+3671,
+13113
+],
+"group": "coastal"
+},
+{
+"id": "46218",
+"name": "Harvest, CA (071)",
+"type": "buoy",
+"lat": 34.452,
+"lon": -120.78,
+"land_km": 18.3,
+"D": [
+3746,
+13121
+],
+"group": "coastal"
+},
+{
+"id": "46219",
+"name": "San Nicolas Island, CA (067)",
+"type": "buoy",
+"lat": 33.226,
+"lon": -119.891,
+"land_km": 120.0,
+"D": [
+3868,
+13210
+],
+"group": "offshore"
+},
+{
+"id": "46221",
+"name": "Santa Monica Bay, CA (028)",
+"type": "buoy",
+"lat": 33.86,
+"lon": -118.641,
+"land_km": 19.9,
+"D": [
+3805,
+13335
+],
+"group": "coastal"
+},
+{
+"id": "46222",
+"name": "San Pedro, CA (092)",
+"type": "buoy",
+"lat": 33.614,
+"lon": -118.314,
+"land_km": 10.8,
+"D": [
+3830,
+13368
+],
+"group": "coastal"
+},
+{
+"id": "46224",
+"name": "Oceanside Offshore, CA (045)",
+"type": "buoy",
+"lat": 33.178,
+"lon": -117.472,
+"land_km": 7.6,
+"D": [
+3873,
+13452
+],
+"group": "coastal"
+},
+{
+"id": "46225",
+"name": "Torrey Pines Outer, CA (100)",
+"type": "buoy",
+"lat": 32.933,
+"lon": -117.391,
+"land_km": 11.7,
+"D": [
+3898,
+13460
+],
+"group": "coastal"
+},
+{
+"id": "46229",
+"name": "UMPQUA OFFSHORE, OR (139)",
+"type": "buoy",
+"lat": 43.772,
+"lon": -124.549,
+"land_km": 29.4,
+"A": [
+1015,
+1944
+],
+"D": [
+2814,
+12744
+],
+"group": "coastal"
+},
+{
+"id": "46232",
+"name": "Point Loma South, CA  (191)",
+"type": "buoy",
+"lat": 32.517,
+"lon": -117.425,
+"land_km": 24.3,
+"D": [
+3939,
+13457
+],
+"group": "coastal"
+},
+{
+"id": "46235",
+"name": "Imperial Beach Nearshore, CA (155)",
+"type": "buoy",
+"lat": 32.57,
+"lon": -117.169,
+"land_km": 3.7,
+"D": [
+3934,
+13482
+],
+"group": "coastal"
+},
+{
+"id": "46236",
+"name": "Monterey Canyon Outer, CA  (156)",
+"type": "buoy",
+"lat": 36.759,
+"lon": -121.95,
+"land_km": 13.4,
+"A": [
+1716,
+2204
+],
+"D": [
+3515,
+13004
+],
+"group": "coastal"
+},
+{
+"id": "46237",
+"name": "San Francisco Bar, CA  (142)",
+"type": "buoy",
+"lat": 37.788,
+"lon": -122.634,
+"land_km": 9.3,
+"A": [
+1613,
+2136
+],
+"D": [
+3412,
+12936
+],
+"group": "coastal"
+},
+{
+"id": "46239",
+"name": "Point Sur, CA (157)",
+"type": "buoy",
+"lat": 36.342,
+"lon": -122.11,
+"land_km": 18.8,
+"A": [
+1758,
+2188
+],
+"D": [
+3557,
+12988
+],
+"group": "coastal"
+},
+{
+"id": "46243",
+"name": "Clatsop Spit, OR (162)",
+"type": "buoy",
+"lat": 46.215,
+"lon": -124.129,
+"land_km": 7.2,
+"A": [
+771,
+1986
+],
+"D": [
+2570,
+12786
+],
+"group": "coastal"
+},
+{
+"id": "46244",
+"name": "Humboldt Bay, North Spit, CA (168)",
+"type": "buoy",
+"lat": 40.896,
+"lon": -124.358,
+"land_km": 16.2,
+"A": [
+1302,
+1963
+],
+"D": [
+3101,
+12763
+],
+"group": "coastal"
+},
+{
+"id": "46246",
+"name": "Ocean Station PAPA  (166)",
+"type": "buoy",
+"lat": 49.903,
+"lon": -145.246,
+"land_km": 1078.7,
+"D": [
+2201,
+10674
+],
+"group": "offshore"
+},
+{
+"id": "46248",
+"name": "Astoria Canyon, OR  (179)",
+"type": "buoy",
+"lat": 46.133,
+"lon": -124.64,
+"land_km": 45.7,
+"A": [
+779,
+1935
+],
+"D": [
+2578,
+12735
+],
+"group": "coastal"
+},
+{
+"id": "46251",
+"name": "Santa Cruz Basin, CA (203)",
+"type": "buoy",
+"lat": 33.769,
+"lon": -119.565,
+"land_km": 53.0,
+"D": [
+3814,
+13243
+],
+"group": "between"
+},
+{
+"id": "46253",
+"name": "San Pedro South, CA (213)",
+"type": "buoy",
+"lat": 33.576,
+"lon": -118.182,
+"land_km": 17.9,
+"D": [
+3833,
+13381
+],
+"group": "coastal"
+},
+{
+"id": "46254",
+"name": "SCRIPPS Nearshore, CA (201)",
+"type": "buoy",
+"lat": 32.868,
+"lon": -117.267,
+"land_km": 1.6,
+"D": [
+3904,
+13472
+],
+"group": "coastal"
+},
+{
+"id": "46256",
+"name": "Long Beach Channel, CA (215)",
+"type": "buoy",
+"lat": 33.7,
+"lon": -118.201,
+"land_km": 4.4,
+"D": [
+3821,
+13379
+],
+"group": "coastal"
+},
+{
+"id": "46258",
+"name": "Mission Bay West, CA (220)",
+"type": "buoy",
+"lat": 32.749,
+"lon": -117.502,
+"land_km": 22.6,
+"D": [
+3916,
+13449
+],
+"group": "coastal"
+},
+{
+"id": "46259",
+"name": "Santa Lucia Escarpment, CA (222)",
+"type": "buoy",
+"lat": 34.774,
+"lon": -121.491,
+"land_km": 75.2,
+"D": [
+3714,
+13050
+],
+"group": "between"
+},
+{
+"id": "46265",
+"name": "Nome, AK (241)",
+"type": "buoy",
+"lat": 64.474,
+"lon": -165.479,
+"land_km": 3.4,
+"D": [
+744,
+8651
+],
+"group": "coastal"
+},
+{
+"id": "46266",
+"name": "Del Mar Nearshore, CA (153)",
+"type": "buoy",
+"lat": 32.957,
+"lon": -117.279,
+"land_km": 0.9,
+"D": [
+3895,
+13471
+],
+"group": "coastal"
+},
+{
+"id": "46267",
+"name": "Angeles Point, WA (248)",
+"type": "buoy",
+"lat": 48.171,
+"lon": -123.6,
+"land_km": 3.8,
+"A": [
+575,
+2039
+],
+"D": [
+2374,
+12839
+],
+"group": "coastal"
+},
+{
+"id": "46268",
+"name": "Topanga Nearshore, CA (103)",
+"type": "buoy",
+"lat": 34.022,
+"lon": -118.578,
+"land_km": 2.0,
+"D": [
+3789,
+13341
+],
+"group": "coastal"
+},
+{
+"id": "46273",
+"name": "Torrey Pines Inner, CA (101)",
+"type": "buoy",
+"lat": 32.93,
+"lon": -117.274,
+"land_km": 1.3,
+"D": [
+3898,
+13472
+],
+"group": "coastal"
+},
+{
+"id": "46274",
+"name": "Leucadia Nearshore, CA (262)",
+"type": "buoy",
+"lat": 33.062,
+"lon": -117.314,
+"land_km": 1.0,
+"D": [
+3885,
+13468
+],
+"group": "coastal"
+},
+{
+"id": "46275",
+"name": "Red Beach Nearshore, CA (264)",
+"type": "buoy",
+"lat": 33.291,
+"lon": -117.501,
+"land_km": 2.9,
+"D": [
+3862,
+13449
+],
+"group": "coastal"
+},
+{
+"id": "46277",
+"name": "Green Beach Offshore, CA (271)",
+"type": "buoy",
+"lat": 33.336,
+"lon": -117.659,
+"land_km": 8.1,
+"D": [
+3857,
+13433
+],
+"group": "coastal"
+},
+{
+"id": "46278",
+"name": "Tillamook Bay South Jetty, OR (270)",
+"type": "buoy",
+"lat": 45.559,
+"lon": -123.991,
+"land_km": 3.4,
+"A": [
+836,
+2000
+],
+"D": [
+2635,
+12800
+],
+"group": "coastal"
+},
+{
+"id": "46280",
+"name": "Newport PWS North (277)",
+"type": "buoy",
+"lat": 44.575,
+"lon": -124.234,
+"land_km": 13.0,
+"A": [
+935,
+1976
+],
+"D": [
+2734,
+12776
+],
+"group": "coastal"
+},
+{
+"id": "46281",
+"name": "Newport PWS South, OR (278)",
+"type": "buoy",
+"lat": 44.559,
+"lon": -124.233,
+"land_km": 12.9,
+"A": [
+936,
+1976
+],
+"D": [
+2735,
+12776
+],
+"group": "coastal"
+},
+{
+"id": "46283",
+"name": "Yaquina Channel SW, OR (280)",
+"type": "buoy",
+"lat": 44.567,
+"lon": -124.237,
+"land_km": 13.2,
+"A": [
+935,
+1975
+],
+"D": [
+2734,
+12775
+],
+"group": "coastal"
+},
+{
+"id": "46285",
+"name": "Capistrano Beach Nearshore, CA (284)",
+"type": "buoy",
+"lat": 33.445,
+"lon": -117.68,
+"land_km": 1.7,
+"D": [
+3846,
+13431
+],
+"group": "coastal"
+},
+{
+"id": "46286",
+"name": "Avila Beach Nearshore, CA (285)",
+"type": "buoy",
+"lat": 35.164,
+"lon": -120.737,
+"land_km": 1.8,
+"D": [
+3675,
+13125
+],
+"group": "coastal"
+},
+{
+"id": "46303",
+"name": "Southern Georgia Strait",
+"type": "buoy",
+"lat": 49.02,
+"lon": -123.43,
+"land_km": 19.7,
+"A": [
+490,
+2056
+],
+"D": [
+2289,
+12856
+],
+"group": "coastal"
+},
+{
+"id": "46304",
+"name": "Entrance To English Bay",
+"type": "buoy",
+"lat": 49.3,
+"lon": -123.36,
+"land_km": 7.9,
+"A": [
+462,
+2063
+],
+"D": [
+2261,
+12863
+],
+"group": "coastal"
+},
+{
+"id": "48400",
+"name": "Ocean Climate Station Papa",
+"type": "buoy",
+"lat": 50.055,
+"lon": -144.873,
+"land_km": 1049.2,
+"D": [
+2186,
+10712
+],
+"group": "offshore"
+},
+{
+"id": "51000",
+"name": "NORTHERN HAWAII ONE - 245NM NE of Honolulu HI",
+"type": "buoy",
+"lat": 23.534,
+"lon": -153.752,
+"land_km": 420.3,
+"D": [
+4838,
+9824
+],
+"group": "offshore"
+},
+{
+"id": "51001",
+"name": "NORTHWESTERN HAWAII ONE - 188 NM NW of Kauai Island, HI",
+"type": "buoy",
+"lat": 24.475,
+"lon": -162.03,
+"land_km": 786.8,
+"D": [
+4744,
+8996
+],
+"group": "offshore"
+},
+{
+"id": "51002",
+"name": "SOUTHWEST HAWAII - 215NM SSW of Hilo, HI",
+"type": "buoy",
+"lat": 17.07,
+"lon": -157.755,
+"land_km": 295.4,
+"D": [
+5484,
+9424
+],
+"group": "offshore"
+},
+{
+"id": "51003",
+"name": "WESTERN  HAWAII - 205 NM SW of Honolulu, HI",
+"type": "buoy",
+"lat": 19.151,
+"lon": -160.617,
+"land_km": 482.1,
+"D": [
+5276,
+9137
+],
+"group": "offshore"
+},
+{
+"id": "51004",
+"name": "SOUTHEAST HAWAII - 205 NM Southeast of Hilo, HI",
+"type": "buoy",
+"lat": 17.504,
+"lon": -152.197,
+"land_km": 353.2,
+"D": [
+5441,
+9979
+],
+"group": "offshore"
+},
+{
+"id": "51006",
+"name": "9N 140W",
+"type": "tao",
+"lat": 9.0,
+"lon": -140.0,
+"land_km": 1974.8,
+"D": [
+6291,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51007",
+"name": "5N 140W",
+"type": "tao",
+"lat": 5.0,
+"lon": -140.0,
+"land_km": 2273.7,
+"D": [
+6691,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51008",
+"name": "2N 140W",
+"type": "tao",
+"lat": 2.0,
+"lon": -140.0,
+"land_km": 2524.7,
+"D": [
+6991,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51009",
+"name": "2S 140W",
+"type": "tao",
+"lat": -2.0,
+"lon": -140.0,
+"land_km": 2883.3,
+"D": [
+7391,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51010",
+"name": "0 170W",
+"type": "tao",
+"lat": 0.0,
+"lon": -170.0,
+"land_km": 2318.4,
+"D": [
+7191,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51011",
+"name": "0 125W",
+"type": "tao",
+"lat": 0.0,
+"lon": -125.0,
+"land_km": 3018.3,
+"D": [
+7191,
+12699
+],
+"group": "offshore"
+},
+{
+"id": "51014",
+"name": "5S 140W",
+"type": "tao",
+"lat": -5.0,
+"lon": -140.0,
+"land_km": 3165.3,
+"D": [
+7691,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51016",
+"name": "2N 125W",
+"type": "tao",
+"lat": 2.0,
+"lon": -125.0,
+"land_km": 2830.8,
+"D": [
+6991,
+12699
+],
+"group": "offshore"
+},
+{
+"id": "51017",
+"name": "2S 125W",
+"type": "tao",
+"lat": -2.0,
+"lon": -125.0,
+"land_km": 3209.8,
+"D": [
+7391,
+12699
+],
+"group": "offshore"
+},
+{
+"id": "51021",
+"name": "2N 155W",
+"type": "tao",
+"lat": 2.0,
+"lon": -155.0,
+"land_km": 1882.8,
+"D": [
+6991,
+9699
+],
+"group": "offshore"
+},
+{
+"id": "51022",
+"name": "2S 155W",
+"type": "tao",
+"lat": -2.0,
+"lon": -155.0,
+"land_km": 2327.4,
+"D": [
+7391,
+9699
+],
+"group": "offshore"
+},
+{
+"id": "51023",
+"name": "0 155W",
+"type": "tao",
+"lat": 0.0,
+"lon": -155.0,
+"land_km": 2105.1,
+"D": [
+7191,
+9699
+],
+"group": "offshore"
+},
+{
+"id": "51024",
+"name": "1N 140W",
+"type": "tao",
+"lat": 1.0,
+"lon": -140.0,
+"land_km": 2612.3,
+"D": [
+7091,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51025",
+"name": "1S 140W",
+"type": "tao",
+"lat": -1.0,
+"lon": -140.0,
+"land_km": 2791.6,
+"D": [
+7291,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51045",
+"name": "Hilo Bay, HI",
+"type": "buoy",
+"lat": 19.734,
+"lon": -155.082,
+"land_km": 0.9,
+"D": [
+5218,
+9691
+],
+"group": "coastal"
+},
+{
+"id": "51046",
+"name": "Kawaihai, HI",
+"type": "buoy",
+"lat": 20.024,
+"lon": -155.828,
+"land_km": 0.9,
+"D": [
+5189,
+9616
+],
+"group": "coastal"
+},
+{
+"id": "51101",
+"name": "NORTHWESTERN HAWAII TWO - 186 NM NW of Kauai Is., HI   ",
+"type": "buoy",
+"lat": 24.34,
+"lon": -162.073,
+"land_km": 781.8,
+"D": [
+4757,
+8992
+],
+"group": "offshore"
+},
+{
+"id": "51201",
+"name": "Waimea Bay, HI (106)",
+"type": "buoy",
+"lat": 21.671,
+"lon": -158.118,
+"land_km": 280.1,
+"D": [
+5024,
+9387
+],
+"group": "offshore"
+},
+{
+"id": "51202",
+"name": "Mokapu Point, HI (098)",
+"type": "buoy",
+"lat": 21.414,
+"lon": -157.681,
+"land_km": 226.7,
+"D": [
+5050,
+9431
+],
+"group": "offshore"
+},
+{
+"id": "51205",
+"name": "Pauwela, Maui, HI (187)",
+"type": "buoy",
+"lat": 21.018,
+"lon": -156.421,
+"land_km": 101.4,
+"D": [
+5089,
+9557
+],
+"group": "offshore"
+},
+{
+"id": "51206",
+"name": "Hilo, Hawaii, HI (188)",
+"type": "buoy",
+"lat": 19.779,
+"lon": -154.97,
+"land_km": 6.3,
+"D": [
+5213,
+9702
+],
+"group": "coastal"
+},
+{
+"id": "51207",
+"name": "Kaneohe Bay, HI (198)",
+"type": "buoy",
+"lat": 21.477,
+"lon": -157.752,
+"land_km": 236.7,
+"D": [
+5043,
+9424
+],
+"group": "offshore"
+},
+{
+"id": "51208",
+"name": "Hanalei, Kauai, HI (202)",
+"type": "buoy",
+"lat": 22.285,
+"lon": -159.574,
+"land_km": 443.7,
+"D": [
+4963,
+9242
+],
+"group": "offshore"
+},
+{
+"id": "51209",
+"name": "Aunuu, American Samoa (189)",
+"type": "buoy",
+"lat": -14.273,
+"lon": -170.501,
+"land_km": 1224.9,
+"D": [
+8618,
+8149
+],
+"group": "offshore"
+},
+{
+"id": "51210",
+"name": "Kaneohe Bay, WETS, HI (225)",
+"type": "buoy",
+"lat": 21.477,
+"lon": -157.757,
+"land_km": 237.2,
+"D": [
+5043,
+9423
+],
+"group": "offshore"
+},
+{
+"id": "51211",
+"name": "Pearl Harbor Entrance, HI (233)",
+"type": "buoy",
+"lat": 21.297,
+"lon": -157.959,
+"land_km": 244.6,
+"D": [
+5061,
+9403
+],
+"group": "offshore"
+},
+{
+"id": "51212",
+"name": "Barbers Point, Kalaeloa, HI (238)",
+"type": "buoy",
+"lat": 21.323,
+"lon": -158.149,
+"land_km": 263.4,
+"D": [
+5059,
+9384
+],
+"group": "offshore"
+},
+{
+"id": "51213",
+"name": "Kaumalapau Southwest, Lanai, HI (239)",
+"type": "buoy",
+"lat": 20.75,
+"lon": -157.002,
+"land_km": 128.5,
+"D": [
+5116,
+9499
+],
+"group": "offshore"
+},
+{
+"id": "51214",
+"name": "King-Poloa, American Samoa (273)",
+"type": "buoy",
+"lat": -14.296,
+"lon": -170.875,
+"land_km": 1186.1,
+"D": [
+8621,
+8112
+],
+"group": "offshore"
+},
+{
+"id": "51303",
+"name": "5N 170W",
+"type": "tao",
+"lat": 5.0,
+"lon": -170.0,
+"land_km": 2186.7,
+"D": [
+6691,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51304",
+"name": "5S 170W",
+"type": "tao",
+"lat": -5.0,
+"lon": -170.0,
+"land_km": 1875.8,
+"D": [
+7691,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51305",
+"name": "2N 170W",
+"type": "tao",
+"lat": 2.0,
+"lon": -170.0,
+"land_km": 2439.9,
+"D": [
+6991,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51306",
+"name": "2S 170W",
+"type": "tao",
+"lat": -2.0,
+"lon": -170.0,
+"land_km": 2135.7,
+"D": [
+7391,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51309",
+"name": "8N 170W",
+"type": "tao",
+"lat": 8.0,
+"lon": -170.0,
+"land_km": 1956.6,
+"D": [
+6391,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51310",
+"name": "8S 170W",
+"type": "tao",
+"lat": -8.0,
+"lon": -170.0,
+"land_km": 1636.3,
+"D": [
+7991,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51311",
+"name": "0 140W",
+"type": "tao",
+"lat": 0.0,
+"lon": -140.0,
+"land_km": 2701.3,
+"D": [
+7191,
+11199
+],
+"group": "offshore"
+},
+{
+"id": "51312",
+"name": "10N 170W",
+"type": "tao",
+"lat": 10.0,
+"lon": -170.0,
+"land_km": 1820.5,
+"D": [
+6191,
+8199
+],
+"group": "offshore"
+},
+{
+"id": "51wh0",
+"name": "WHOTS - Woods Hole Ocean Time-series",
+"type": "buoy",
+"lat": 22.0,
+"lon": -157.0,
+"land_km": 225.7,
+"D": [
+4991,
+9499
+],
+"group": "offshore"
+},
+{
+"id": "52001",
+"name": "2N 165E",
+"type": "tao",
+"lat": 2.0,
+"lon": 165.0,
+"land_km": 1567.0,
+"D": [
+6991,
+5699
+],
+"group": "offshore"
+},
+{
+"id": "52002",
+"name": "2S 165E",
+"type": "tao",
+"lat": -2.0,
+"lon": 165.0,
+"land_km": 1422.6,
+"D": [
+7391,
+5699
+],
+"group": "offshore"
+},
+{
+"id": "52003",
+"name": "5N 165E",
+"type": "tao",
+"lat": 5.0,
+"lon": 165.0,
+"land_km": 1742.1,
+"D": [
+6691,
+5699
+],
+"group": "offshore"
+},
+{
+"id": "52004",
+"name": "5S 165E",
+"type": "tao",
+"lat": -5.0,
+"lon": 165.0,
+"land_km": 1398.3,
+"D": [
+7691,
+5699
+],
+"group": "offshore"
+},
+{
+"id": "52006",
+"name": "8N 165E",
+"type": "tao",
+"lat": 8.0,
+"lon": 165.0,
+"land_km": 1957.8,
+"D": [
+6391,
+5699
+],
+"group": "offshore"
+},
+{
+"id": "52007",
+"name": "8S 165E",
+"type": "tao",
+"lat": -8.0,
+"lon": 165.0,
+"land_km": 1347.5,
+"D": [
+7991,
+5699
+],
+"group": "offshore"
+},
+{
+"id": "52013",
+"name": "10N 165E",
+"type": "tao",
+"lat": 10.0,
+"lon": 165.0,
+"land_km": 2118.2,
+"D": [
+6191,
+5699
+],
+"group": "offshore"
+},
+{
+"id": "52200",
+"name": "Ipan, Guam (121)",
+"type": "buoy",
+"lat": 13.354,
+"lon": 144.788,
+"land_km": 1814.0,
+"D": [
+5856,
+3678
+],
+"group": "offshore"
+},
+{
+"id": "52201",
+"name": "Kalo, Majuro, Marshall Islands (163)",
+"type": "buoy",
+"lat": 7.078,
+"lon": 171.384,
+"land_km": 2459.2,
+"D": [
+6483,
+6337
+],
+"group": "offshore"
+},
+{
+"id": "52202",
+"name": "Ritidian Point, Guam (196)",
+"type": "buoy",
+"lat": 13.682,
+"lon": 144.811,
+"land_km": 1848.1,
+"D": [
+5823,
+3680
+],
+"group": "offshore"
+},
+{
+"id": "52211",
+"name": "Tanapag, Saipan, NMI (197)",
+"type": "buoy",
+"lat": 15.269,
+"lon": 145.664,
+"land_km": 2046.9,
+"D": [
+5664,
+3765
+],
+"group": "offshore"
+},
+{
+"id": "52212",
+"name": "Ngaraard, Babeldaob, Palau (219)",
+"type": "buoy",
+"lat": 7.63,
+"lon": 134.671,
+"land_km": 890.6,
+"D": [
+6428,
+2666
+],
+"group": "offshore"
+},
+{
+"id": "52213",
+"name": "North Point, Pohnpei, Micronesia (178)",
+"type": "buoy",
+"lat": 7.081,
+"lon": 158.244,
+"land_km": 1418.2,
+"D": [
+6483,
+5023
+],
+"group": "offshore"
+},
+{
+"id": "52214",
+"name": "Rumung, Yap, Micronesia (272)",
+"type": "buoy",
+"lat": 9.678,
+"lon": 138.176,
+"land_km": 1239.9,
+"D": [
+6223,
+3017
+],
+"group": "offshore"
+},
+{
+"id": "52215",
+"name": "UTWE, KOSRAE, MICRONESIA (276)",
+"type": "buoy",
+"lat": 5.241,
+"lon": 163.001,
+"land_km": 1587.1,
+"D": [
+6667,
+5499
+],
+"group": "offshore"
+},
+{
+"id": "52216",
+"name": "Pikareej, Arno, Marshall Islands (282)",
+"type": "buoy",
+"lat": 7.323,
+"lon": 171.641,
+"land_km": 2497.5,
+"D": [
+6459,
+6363
+],
+"group": "offshore"
+},
+{
+"id": "52310",
+"name": "2N 180W",
+"type": "tao",
+"lat": 2.0,
+"lon": 180.0,
+"land_km": 2157.2,
+"D": [
+6991,
+7199
+],
+"group": "offshore"
+},
+{
+"id": "52311",
+"name": "0 180W",
+"type": "tao",
+"lat": 0.0,
+"lon": 180.0,
+"land_km": 1935.8,
+"D": [
+7191,
+7199
+],
+"group": "offshore"
+},
+{
+"id": "52312",
+"name": "2S 180W",
+"type": "tao",
+"lat": -2.0,
+"lon": 180.0,
+"land_km": 1714.7,
+"D": [
+7391,
+7199
+],
+"group": "offshore"
+},
+{
+"id": "52321",
+"name": "0 165E",
+"type": "tao",
+"lat": 0.0,
+"lon": 165.0,
+"land_km": 1480.2,
+"D": [
+7191,
+5699
+],
+"group": "offshore"
+}
+],
+"dropped": []
+}

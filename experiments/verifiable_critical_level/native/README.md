@@ -12,6 +12,12 @@ cl /O2 /std:c++17 /EHsc vcl_native.cpp                     # MSVC: no __int128, 
 
 The exact ring geometry uses 128-bit integers where the compiler has them and 64-bit integers otherwise (or with `-DVCL_NO_INT128`). Both are exact for grids up to 65,536 cells a side, which the loader enforces.
 
+`per_layer_trees.cpp` is a design alternative used only for a comparison (Section S7 of the supplementary results): one Merkle quadtree per layer instead of one joint tree. It includes `vcl_native.cpp` unchanged.
+
+```
+g++ -O2 -std=c++17 -o per_layer_trees per_layer_trees.cpp
+```
+
 ## Commands
 
 ```
@@ -19,6 +25,7 @@ vcl_native bench  <rows> <cols> <b> <cell|tile|block|cap> <field> <pairs.txt> <l
 vcl_native prove  <rows> <cols> <b> <cap> <field> sr sc ur uc <manifest.out> <cert.out> <layer.i16>...
 vcl_native verify <manifest> <cert> <field> sr sc ur uc          # prints "ACCEPT B" or "REJECT reason"
 krt_baseline      <rows> <cols> <q> <pairs.txt> <field.i16>
+per_layer_trees   <rows> <cols> <b> <field> <pairs.txt> <flips> <layer.i16>...
 ```
 
 - `b`: bucket level (leaves hold 2^b × 2^b raw values per layer). `cap`: the largest block level used (`cell` = 0, `tile` = b, `block` = L), so one code path gives all three formats.

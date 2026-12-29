@@ -1,0 +1,923 @@
+{
+ "unit": "0.001 deg C",
+ "days": {
+  "20140601": {
+   "level": -828,
+   "offshore": -392,
+   "shelf": -828,
+   "bytes": 7844
+  },
+  "20140602": {
+   "level": -770,
+   "offshore": -588,
+   "shelf": -770,
+   "bytes": 11989
+  },
+  "20140603": {
+   "level": -1198,
+   "offshore": -952,
+   "shelf": -1198,
+   "bytes": 9917
+  },
+  "20140604": {
+   "level": -2200,
+   "offshore": -1998,
+   "shelf": -2200,
+   "bytes": 4899
+  },
+  "20140605": {
+   "level": -2713,
+   "offshore": -1969,
+   "shelf": -2713,
+   "bytes": 3841
+  },
+  "20140606": {
+   "level": -2952,
+   "offshore": -2947,
+   "shelf": -2952,
+   "bytes": 4155
+  },
+  "20140607": {
+   "level": -2506,
+   "offshore": -1108,
+   "shelf": -2506,
+   "bytes": 5856
+  },
+  "20140608": {
+   "level": -2258,
+   "offshore": -1168,
+   "shelf": -2258,
+   "bytes": 4622
+  },
+  "20140609": {
+   "level": -2804,
+   "offshore": -1302,
+   "shelf": -2804,
+   "bytes": 4612
+  },
+  "20140610": {
+   "level": -3222,
+   "offshore": -3056,
+   "shelf": -3222,
+   "bytes": 3391
+  },
+  "20140611": {
+   "level": -2939,
+   "offshore": -2263,
+   "shelf": -2939,
+   "bytes": 3841
+  },
+  "20140612": {
+   "level": -2702,
+   "offshore": -2141,
+   "shelf": -2702,
+   "bytes": 4315
+  },
+  "20140613": {
+   "level": -2286,
+   "offshore": -1863,
+   "shelf": -2286,
+   "bytes": 3726
+  },
+  "20140614": {
+   "level": -1338,
+   "offshore": -741,
+   "shelf": -1338,
+   "bytes": 5064
+  },
+  "20140615": {
+   "level": -1041,
+   "offshore": -865,
+   "shelf": -1033,
+   "bytes": 15098
+  },
+  "20140616": {
+   "level": -739,
+   "offshore": -75,
+   "shelf": -739,
+   "bytes": 12142
+  },
+  "20140617": {
+   "level": -1327,
+   "offshore": -921,
+   "shelf": -1327,
+   "bytes": 8294
+  },
+  "20140618": {
+   "level": -1455,
+   "offshore": -783,
+   "shelf": -1455,
+   "bytes": 8300
+  },
+  "20140619": {
+   "level": -1313,
+   "offshore": -892,
+   "shelf": -1313,
+   "bytes": 7862
+  },
+  "20140620": {
+   "level": -1463,
+   "offshore": -840,
+   "shelf": -1463,
+   "bytes": 7118
+  },
+  "20140621": {
+   "level": -1420,
+   "offshore": -639,
+   "shelf": -1420,
+   "bytes": 7536
+  },
+  "20140622": {
+   "level": -1275,
+   "offshore": -1269,
+   "shelf": -1275,
+   "bytes": 12674
+  },
+  "20140623": {
+   "level": -1427,
+   "offshore": -1296,
+   "shelf": -1427,
+   "bytes": 9256
+  },
+  "20140624": {
+   "level": -1272,
+   "offshore": -1167,
+   "shelf": -1272,
+   "bytes": 11072
+  },
+  "20140625": {
+   "level": -1202,
+   "offshore": -1149,
+   "shelf": -1202,
+   "bytes": 15203
+  },
+  "20140626": {
+   "level": -1243,
+   "offshore": -970,
+   "shelf": -1177,
+   "bytes": 19319
+  },
+  "20140627": {
+   "level": -848,
+   "offshore": -704,
+   "shelf": -740,
+   "bytes": 26362
+  },
+  "20140628": {
+   "level": -952,
+   "offshore": -950,
+   "shelf": -884,
+   "bytes": 70801
+  },
+  "20140629": {
+   "level": -954,
+   "offshore": -704,
+   "shelf": -894,
+   "bytes": 62073
+  },
+  "20140630": {
+   "level": -965,
+   "offshore": -802,
+   "shelf": -910,
+   "bytes": 51902
+  },
+  "20140701": {
+   "level": -945,
+   "offshore": -733,
+   "shelf": -903,
+   "bytes": 51648
+  },
+  "20140702": {
+   "level": -1269,
+   "offshore": -1181,
+   "shelf": -1008,
+   "bytes": 45038
+  },
+  "20140703": {
+   "level": -3970,
+   "offshore": -3970,
+   "shelf": -2498,
+   "bytes": 3541
+  },
+  "20140704": {
+   "level": -4242,
+   "offshore": -4242,
+   "shelf": -1656,
+   "bytes": 2788
+  },
+  "20140705": {
+   "level": -4127,
+   "offshore": -4127,
+   "shelf": -1801,
+   "bytes": 2778
+  },
+  "20140706": {
+   "level": -782,
+   "offshore": -669,
+   "shelf": -444,
+   "bytes": 27275
+  },
+  "20140707": {
+   "level": -991,
+   "offshore": -991,
+   "shelf": -556,
+   "bytes": 12006
+  },
+  "20140708": {
+   "level": -721,
+   "offshore": -635,
+   "shelf": -676,
+   "bytes": 20905
+  },
+  "20140709": {
+   "level": -2872,
+   "offshore": -1755,
+   "shelf": -2872,
+   "bytes": 4285
+  },
+  "20140710": {
+   "level": -3492,
+   "offshore": -3286,
+   "shelf": -3492,
+   "bytes": 4022
+  },
+  "20140711": {
+   "level": -3772,
+   "offshore": -3361,
+   "shelf": -3772,
+   "bytes": 4022
+  },
+  "20140712": {
+   "level": -3519,
+   "offshore": -3495,
+   "shelf": -3519,
+   "bytes": 4992
+  },
+  "20140713": {
+   "level": -3916,
+   "offshore": -3158,
+   "shelf": -3916,
+   "bytes": 4837
+  },
+  "20140714": {
+   "level": -4166,
+   "offshore": -3289,
+   "shelf": -4152,
+   "bytes": 6913
+  },
+  "20140715": {
+   "level": -4760,
+   "offshore": -3661,
+   "shelf": -4760,
+   "bytes": 3264
+  },
+  "20140716": {
+   "level": -4753,
+   "offshore": -4057,
+   "shelf": -4753,
+   "bytes": 4014
+  },
+  "20140717": {
+   "level": -4401,
+   "offshore": -3222,
+   "shelf": -4401,
+   "bytes": 3868
+  },
+  "20140718": {
+   "level": -4422,
+   "offshore": -3582,
+   "shelf": -4422,
+   "bytes": 3718
+  },
+  "20140719": {
+   "level": -3632,
+   "offshore": -3587,
+   "shelf": -3632,
+   "bytes": 4308
+  },
+  "20140720": {
+   "level": -3173,
+   "offshore": -1742,
+   "shelf": -3173,
+   "bytes": 4452
+  },
+  "20140721": {
+   "level": -2400,
+   "offshore": -1529,
+   "shelf": -2400,
+   "bytes": 5203
+  },
+  "20140722": {
+   "level": -2051,
+   "offshore": -1449,
+   "shelf": -2051,
+   "bytes": 6437
+  },
+  "20140723": {
+   "level": -1019,
+   "offshore": -827,
+   "shelf": -1019,
+   "bytes": 14968
+  },
+  "20140724": {
+   "level": -998,
+   "offshore": -994,
+   "shelf": -998,
+   "bytes": 18537
+  },
+  "20140725": {
+   "level": -1200,
+   "offshore": -1068,
+   "shelf": -1200,
+   "bytes": 11944
+  },
+  "20140726": {
+   "level": -1159,
+   "offshore": -1060,
+   "shelf": -1159,
+   "bytes": 11827
+  },
+  "20140727": {
+   "level": -1226,
+   "offshore": -1160,
+   "shelf": -1169,
+   "bytes": 22462
+  },
+  "20140728": {
+   "level": -1502,
+   "offshore": -1500,
+   "shelf": -1099,
+   "bytes": 23975
+  },
+  "20140729": {
+   "level": -1409,
+   "offshore": -1363,
+   "shelf": -1355,
+   "bytes": 22427
+  },
+  "20140730": {
+   "level": -2334,
+   "offshore": -1530,
+   "shelf": -2330,
+   "bytes": 23212
+  },
+  "20140731": {
+   "level": -2770,
+   "offshore": -2386,
+   "shelf": -2770,
+   "bytes": 6478
+  },
+  "20140801": {
+   "level": -2981,
+   "offshore": -2860,
+   "shelf": -2981,
+   "bytes": 5828
+  },
+  "20140802": {
+   "level": -2623,
+   "offshore": -2359,
+   "shelf": -2623,
+   "bytes": 6285
+  },
+  "20140803": {
+   "level": -2675,
+   "offshore": -2618,
+   "shelf": -2675,
+   "bytes": 6296
+  },
+  "20140804": {
+   "level": -2381,
+   "offshore": -2242,
+   "shelf": -2381,
+   "bytes": 6122
+  },
+  "20140805": {
+   "level": -1715,
+   "offshore": -1706,
+   "shelf": -1619,
+   "bytes": 23381
+  },
+  "20140806": {
+   "level": -1458,
+   "offshore": -1458,
+   "shelf": -1290,
+   "bytes": 13385
+  },
+  "20140807": {
+   "level": -1424,
+   "offshore": -1407,
+   "shelf": -1424,
+   "bytes": 11238
+  },
+  "20140808": {
+   "level": -2114,
+   "offshore": -2020,
+   "shelf": -2114,
+   "bytes": 5976
+  },
+  "20140809": {
+   "level": -2663,
+   "offshore": -2056,
+   "shelf": -2663,
+   "bytes": 5520
+  },
+  "20140810": {
+   "level": -2722,
+   "offshore": -2704,
+   "shelf": -2722,
+   "bytes": 5654
+  },
+  "20140811": {
+   "level": -2854,
+   "offshore": -2732,
+   "shelf": -2854,
+   "bytes": 5076
+  },
+  "20140812": {
+   "level": -2849,
+   "offshore": -2301,
+   "shelf": -2849,
+   "bytes": 5951
+  },
+  "20140813": {
+   "level": -3271,
+   "offshore": -2934,
+   "shelf": -3271,
+   "bytes": 5714
+  },
+  "20140814": {
+   "level": -1706,
+   "offshore": -1055,
+   "shelf": -1706,
+   "bytes": 6851
+  },
+  "20140815": {
+   "level": -1063,
+   "offshore": -602,
+   "shelf": -1063,
+   "bytes": 9979
+  },
+  "20140816": {
+   "level": -1016,
+   "offshore": -986,
+   "shelf": -1016,
+   "bytes": 11341
+  },
+  "20140817": {
+   "level": -652,
+   "offshore": -410,
+   "shelf": -633,
+   "bytes": 29583
+  },
+  "20140818": {
+   "level": -541,
+   "offshore": -296,
+   "shelf": -532,
+   "bytes": 20516
+  },
+  "20140819": {
+   "level": -1499,
+   "offshore": -1216,
+   "shelf": -1428,
+   "bytes": 12709
+  },
+  "20140820": {
+   "level": -1424,
+   "offshore": -1073,
+   "shelf": -1409,
+   "bytes": 9701
+  },
+  "20140821": {
+   "level": -1133,
+   "offshore": -1133,
+   "shelf": -1133,
+   "bytes": 19886
+  },
+  "20140822": {
+   "level": -957,
+   "offshore": -957,
+   "shelf": -700,
+   "bytes": 13789
+  },
+  "20140823": {
+   "level": -533,
+   "offshore": -381,
+   "shelf": -529,
+   "bytes": 21260
+  },
+  "20140824": {
+   "level": -1996,
+   "offshore": -1242,
+   "shelf": -1996,
+   "bytes": 6792
+  },
+  "20140825": {
+   "level": -2119,
+   "offshore": -956,
+   "shelf": -2093,
+   "bytes": 16176
+  },
+  "20140826": {
+   "level": -2165,
+   "offshore": -2145,
+   "shelf": -2165,
+   "bytes": 8867
+  },
+  "20140827": {
+   "level": -2327,
+   "offshore": -2095,
+   "shelf": -2273,
+   "bytes": 18272
+  },
+  "20140828": {
+   "level": -2292,
+   "offshore": -1943,
+   "shelf": -2292,
+   "bytes": 11757
+  },
+  "20140829": {
+   "level": -2185,
+   "offshore": -573,
+   "shelf": -2185,
+   "bytes": 3679
+  },
+  "20140830": {
+   "level": -1434,
+   "offshore": -680,
+   "shelf": -1434,
+   "bytes": 3979
+  },
+  "20140831": {
+   "level": -1497,
+   "offshore": -665,
+   "shelf": -1497,
+   "bytes": 4283
+  },
+  "20140901": {
+   "level": -1581,
+   "offshore": -573,
+   "shelf": -1581,
+   "bytes": 4462
+  },
+  "20140902": {
+   "level": -1060,
+   "offshore": -149,
+   "shelf": -1060,
+   "bytes": 5929
+  },
+  "20140903": {
+   "level": -1478,
+   "offshore": -1164,
+   "shelf": -1478,
+   "bytes": 5221
+  },
+  "20140904": {
+   "level": -1815,
+   "offshore": -716,
+   "shelf": -1815,
+   "bytes": 4137
+  },
+  "20140905": {
+   "level": -1307,
+   "offshore": -31,
+   "shelf": -1235,
+   "bytes": 10003
+  },
+  "20140906": {
+   "level": -1426,
+   "offshore": -262,
+   "shelf": -1426,
+   "bytes": 6180
+  },
+  "20140907": {
+   "level": -1149,
+   "offshore": -327,
+   "shelf": -1149,
+   "bytes": 7219
+  },
+  "20140908": {
+   "level": -1360,
+   "offshore": -521,
+   "shelf": -1360,
+   "bytes": 5202
+  },
+  "20140909": {
+   "level": -1093,
+   "offshore": -448,
+   "shelf": -1093,
+   "bytes": 5802
+  },
+  "20140910": {
+   "level": -1255,
+   "offshore": -952,
+   "shelf": -1255,
+   "bytes": 5378
+  },
+  "20140911": {
+   "level": -981,
+   "offshore": -162,
+   "shelf": -981,
+   "bytes": 7324
+  },
+  "20140912": {
+   "level": -1283,
+   "offshore": -1198,
+   "shelf": -1283,
+   "bytes": 4793
+  },
+  "20140913": {
+   "level": -974,
+   "offshore": -236,
+   "shelf": -974,
+   "bytes": 5970
+  },
+  "20140914": {
+   "level": -363,
+   "offshore": -205,
+   "shelf": -363,
+   "bytes": 14243
+  },
+  "20140915": {
+   "level": -270,
+   "offshore": -115,
+   "shelf": -175,
+   "bytes": 42136
+  },
+  "20140916": {
+   "level": -173,
+   "offshore": 153,
+   "shelf": 68,
+   "bytes": 35141
+  },
+  "20140917": {
+   "level": -94,
+   "offshore": -31,
+   "shelf": -21,
+   "bytes": 43515
+  },
+  "20140918": {
+   "level": 160,
+   "offshore": 205,
+   "shelf": 574,
+   "bytes": 26332
+  },
+  "20140919": {
+   "level": 79,
+   "offshore": 1164,
+   "shelf": 748,
+   "bytes": 40353
+  },
+  "20140920": {
+   "level": 188,
+   "offshore": 470,
+   "shelf": 605,
+   "bytes": 27021
+  },
+  "20140921": {
+   "level": 455,
+   "offshore": 551,
+   "shelf": 470,
+   "bytes": 36559
+  },
+  "20140922": {
+   "level": 323,
+   "offshore": 595,
+   "shelf": 913,
+   "bytes": 31777
+  },
+  "20140923": {
+   "level": 363,
+   "offshore": 394,
+   "shelf": 693,
+   "bytes": 39197
+  },
+  "20140924": {
+   "level": -393,
+   "offshore": -137,
+   "shelf": 362,
+   "bytes": 31033
+  },
+  "20140925": {
+   "level": -453,
+   "offshore": -256,
+   "shelf": 152,
+   "bytes": 36629
+  },
+  "20140926": {
+   "level": -290,
+   "offshore": -141,
+   "shelf": 307,
+   "bytes": 46704
+  },
+  "20140927": {
+   "level": -344,
+   "offshore": -344,
+   "shelf": 597,
+   "bytes": 11922
+  },
+  "20140928": {
+   "level": -320,
+   "offshore": -289,
+   "shelf": 421,
+   "bytes": 24116
+  },
+  "20140929": {
+   "level": -478,
+   "offshore": -430,
+   "shelf": -8,
+   "bytes": 31080
+  },
+  "20140930": {
+   "level": -250,
+   "offshore": -1,
+   "shelf": -9,
+   "bytes": 19778
+  },
+  "20141001": {
+   "level": -155,
+   "offshore": 15,
+   "shelf": 339,
+   "bytes": 21832
+  },
+  "20141002": {
+   "level": -196,
+   "offshore": -193,
+   "shelf": 467,
+   "bytes": 17471
+  },
+  "20141003": {
+   "level": -5,
+   "offshore": -5,
+   "shelf": 953,
+   "bytes": 16679
+  },
+  "20141004": {
+   "level": -110,
+   "offshore": -65,
+   "shelf": 1285,
+   "bytes": 61259
+  },
+  "20141005": {
+   "level": -64,
+   "offshore": 23,
+   "shelf": 139,
+   "bytes": 22364
+  },
+  "20141006": {
+   "level": 6,
+   "offshore": 90,
+   "shelf": 416,
+   "bytes": 27362
+  },
+  "20141007": {
+   "level": 38,
+   "offshore": 38,
+   "shelf": 250,
+   "bytes": 14173
+  },
+  "20141008": {
+   "level": -39,
+   "offshore": -6,
+   "shelf": 1382,
+   "bytes": 17791
+  },
+  "20141009": {
+   "level": -310,
+   "offshore": -285,
+   "shelf": -122,
+   "bytes": 20183
+  },
+  "20141010": {
+   "level": -262,
+   "offshore": -112,
+   "shelf": 62,
+   "bytes": 33694
+  },
+  "20141011": {
+   "level": 102,
+   "offshore": 188,
+   "shelf": 666,
+   "bytes": 27499
+  },
+  "20141012": {
+   "level": 53,
+   "offshore": 135,
+   "shelf": 546,
+   "bytes": 27392
+  },
+  "20141013": {
+   "level": -384,
+   "offshore": -245,
+   "shelf": -256,
+   "bytes": 22187
+  },
+  "20141014": {
+   "level": -481,
+   "offshore": -430,
+   "shelf": 188,
+   "bytes": 23182
+  },
+  "20141015": {
+   "level": -631,
+   "offshore": -315,
+   "shelf": 675,
+   "bytes": 18639
+  },
+  "20141016": {
+   "level": -289,
+   "offshore": -261,
+   "shelf": 205,
+   "bytes": 15633
+  },
+  "20141017": {
+   "level": -508,
+   "offshore": -380,
+   "shelf": 243,
+   "bytes": 16703
+  },
+  "20141018": {
+   "level": -568,
+   "offshore": -397,
+   "shelf": 202,
+   "bytes": 18849
+  },
+  "20141019": {
+   "level": -715,
+   "offshore": -528,
+   "shelf": 235,
+   "bytes": 16129
+  },
+  "20141020": {
+   "level": -1009,
+   "offshore": -981,
+   "shelf": 328,
+   "bytes": 20453
+  },
+  "20141021": {
+   "level": -903,
+   "offshore": -646,
+   "shelf": 314,
+   "bytes": 14024
+  },
+  "20141022": {
+   "level": -1068,
+   "offshore": -848,
+   "shelf": 301,
+   "bytes": 15925
+  },
+  "20141023": {
+   "level": -1070,
+   "offshore": -1040,
+   "shelf": 251,
+   "bytes": 15099
+  },
+  "20141024": {
+   "level": -1013,
+   "offshore": -951,
+   "shelf": -246,
+   "bytes": 21155
+  },
+  "20141025": {
+   "level": -947,
+   "offshore": -922,
+   "shelf": -589,
+   "bytes": 19364
+  },
+  "20141026": {
+   "level": -1070,
+   "offshore": -1044,
+   "shelf": -767,
+   "bytes": 13652
+  },
+  "20141027": {
+   "level": -1378,
+   "offshore": -1224,
+   "shelf": -608,
+   "bytes": 13967
+  },
+  "20141028": {
+   "level": -1252,
+   "offshore": -1068,
+   "shelf": -514,
+   "bytes": 19334
+  },
+  "20141029": {
+   "level": -1317,
+   "offshore": -1077,
+   "shelf": -757,
+   "bytes": 22472
+  },
+  "20141030": {
+   "level": -1361,
+   "offshore": -1069,
+   "shelf": -392,
+   "bytes": 18581
+  },
+  "20141031": {
+   "level": -1276,
+   "offshore": -1226,
+   "shelf": -704,
+   "bytes": 18750
+  }
+ }
+}

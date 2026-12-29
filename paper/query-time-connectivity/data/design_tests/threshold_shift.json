@@ -1,0 +1,141 @@
+{
+ "main": [
+  {
+   "shift": -0.4,
+   "arrival": "20140914",
+   "joined": 29,
+   "joined_before_0914": 0,
+   "supported": true
+  },
+  {
+   "shift": -0.3,
+   "arrival": "20140915",
+   "joined": 23,
+   "joined_before_0914": 0,
+   "supported": true
+  },
+  {
+   "shift": -0.2,
+   "arrival": "20140916",
+   "joined": 18,
+   "joined_before_0914": 0,
+   "supported": true
+  },
+  {
+   "shift": -0.1,
+   "arrival": "20140917",
+   "joined": 14,
+   "joined_before_0914": 0,
+   "supported": true
+  },
+  {
+   "shift": 0.0,
+   "arrival": "20140918",
+   "joined": 10,
+   "joined_before_0914": 0,
+   "supported": false
+  },
+  {
+   "shift": 0.1,
+   "arrival": null,
+   "joined": 6,
+   "joined_before_0914": 0,
+   "supported": false
+  },
+  {
+   "shift": 0.2,
+   "arrival": null,
+   "joined": 3,
+   "joined_before_0914": 0,
+   "supported": false
+  },
+  {
+   "shift": 0.3,
+   "arrival": null,
+   "joined": 3,
+   "joined_before_0914": 0,
+   "supported": false
+  },
+  {
+   "shift": 0.4,
+   "arrival": null,
+   "joined": 1,
+   "joined_before_0914": 0,
+   "supported": false
+  }
+ ],
+ "changes": [
+  {
+   "shift": -0.5,
+   "arrival": "20140914"
+  },
+  {
+   "shift": -0.363,
+   "arrival": "20140915"
+  },
+  {
+   "shift": -0.27,
+   "arrival": "20140916"
+  },
+  {
+   "shift": -0.173,
+   "arrival": "20140917"
+  },
+  {
+   "shift": -0.094,
+   "arrival": "20140918"
+  },
+  {
+   "shift": 0.079,
+   "arrival": null
+  }
+ ],
+ "pairs": 27,
+ "pair_arrivals": {
+  "-0.4": {
+   "20140914": 18,
+   "20140916": 9
+  },
+  "-0.3": {
+   "20140914": 9,
+   "20140915": 9,
+   "20140916": 9
+  },
+  "-0.2": {
+   "20140916": 27
+  },
+  "-0.1": {
+   "20140917": 27
+  },
+  "0.0": {
+   "20140918": 27
+  },
+  "0.1": {
+   "20140927": 3,
+   "20140928": 6,
+   "20141006": 3,
+   "20141007": 3,
+   "None": 12
+  },
+  "0.2": {
+   "20140927": 3,
+   "20141005": 3,
+   "20141006": 3,
+   "20141007": 3,
+   "20141008": 3,
+   "None": 12
+  },
+  "0.3": {
+   "20140927": 3,
+   "20141005": 3,
+   "20141007": 6,
+   "None": 15
+  },
+  "0.4": {
+   "20140928": 3,
+   "20141005": 3,
+   "20141008": 6,
+   "None": 15
+  }
+ }
+}

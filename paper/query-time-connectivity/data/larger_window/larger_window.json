@@ -1,0 +1,232 @@
+{
+ "A": {
+  "rows": 1799,
+  "cols": 3600,
+  "cells": 6476400,
+  "valid_share": 0.5385539806065098,
+  "engine_exit": 0,
+  "n": 50,
+  "n_done": 50,
+  "n_verified": 50,
+  "n_level_agrees": 50,
+  "ring_share": 0.4,
+  "root": "b6689d710a0fdfaad47c7c1908b32b26dd8101a161fbc28e7757acbbc7f33a9f",
+  "owner_ms": 591.8000000000001,
+  "hash_bytes": 13981000,
+  "raster_bytes": 25905600,
+  "peak_bytes": 383180800,
+  "bytes_p50": 11987.5,
+  "bytes_p50_ci": [
+   9647.0,
+   18324.0
+  ],
+  "bytes_p95": 37437.35,
+  "bytes_max": 39461.0,
+  "prove_ms_p50": 282.76,
+  "prove_ms_p95": 1783.2219999999993,
+  "prove_ms_max": 3229.68,
+  "verify_ms_p50": 0.17,
+  "verify_ms_p95": 0.52275,
+  "verify_ms_max": 0.593,
+  "download": {
+   "lz4": 8467600,
+   "zstd9_bitshuffle": 6809920
+  },
+  "download_s_50mbit": {
+   "lz4": 1.354816,
+   "zstd9_bitshuffle": 1.0895872
+  },
+  "cert_ms_50mbit": 1.918,
+  "lz4_over_cert": 708.5332216492596,
+  "lz4_over_cert_ci": [
+   462.10434402968787,
+   878.6991709701933
+  ],
+  "best_over_cert": 569.8255180657715,
+  "bbox_over_cert": 72.03961426060678
+ },
+ "B": {
+  "rows": 3598,
+  "cols": 7200,
+  "cells": 25905600,
+  "valid_share": 0.8539482582916436,
+  "engine_exit": 0,
+  "n": 50,
+  "n_done": 50,
+  "n_verified": 50,
+  "n_level_agrees": 50,
+  "ring_share": 0.48,
+  "root": "8231ec1dc21d19a3cc5b75a2190ba779f5ebb036c43da2538c324d6485f7342b",
+  "owner_ms": 2349.6,
+  "hash_bytes": 55924040,
+  "raster_bytes": 103622400,
+  "peak_bytes": 1510268928,
+  "bytes_p50": 16227.5,
+  "bytes_p50_ci": [
+   12223.0,
+   20745.5
+  ],
+  "bytes_p95": 53347.35,
+  "bytes_max": 66110.0,
+  "prove_ms_p50": 2025.92,
+  "prove_ms_p95": 6443.272999999998,
+  "prove_ms_max": 10009.91,
+  "verify_ms_p50": 0.2375,
+  "verify_ms_p95": 0.77225,
+  "verify_ms_max": 0.875,
+  "download": {
+   "lz4": 52676353,
+   "zstd9_bitshuffle": 41939389
+  },
+  "download_s_50mbit": {
+   "lz4": 8.42821648,
+   "zstd9_bitshuffle": 6.71030224
+  },
+  "cert_ms_50mbit": 2.5964,
+  "lz4_over_cert": 3256.986991406266,
+  "lz4_over_cert_ci": [
+   2541.5550545185615,
+   4309.609179415856
+  ],
+  "best_over_cert": 2593.1188592446224,
+  "bbox_over_cert": 203.4610479009473
+ },
+ "C": {
+  "rows": 7196,
+  "cols": 14400,
+  "cells": 103622400,
+  "valid_share": 0.871286121533568,
+  "engine_exit": 0,
+  "n": 50,
+  "n_done": 50,
+  "n_verified": 50,
+  "n_level_agrees": 50,
+  "ring_share": 0.4,
+  "root": "60fe49eef332c7b6e422410550c09d437f53db34c2b42db0338d08d6e665d877",
+  "owner_ms": 9740.9,
+  "hash_bytes": 223696200,
+  "raster_bytes": 414489600,
+  "peak_bytes": 5928099840,
+  "bytes_p50": 14190.0,
+  "bytes_p50_ci": [
+   9975.0,
+   24321.0
+  ],
+  "bytes_p95": 74214.04999999997,
+  "bytes_max": 86655.0,
+  "prove_ms_p50": 13068.154999999999,
+  "prove_ms_p95": 32434.378999999997,
+  "prove_ms_max": 81396.3,
+  "verify_ms_p50": 0.2215,
+  "verify_ms_p95": 1.0512999999999995,
+  "verify_ms_max": 1.229,
+  "download": {
+   "lz4": 216228042,
+   "zstd9_bitshuffle": 173087686
+  },
+  "download_s_50mbit": {
+   "lz4": 34.59648672,
+   "zstd9_bitshuffle": 27.69402976
+  },
+  "cert_ms_50mbit": 2.2704,
+  "lz4_over_cert": 15238.377670831225,
+  "lz4_over_cert_ci": [
+   8890.590107314667,
+   21824.119063343038
+  ],
+  "best_over_cert": 12198.11965664586,
+  "bbox_over_cert": 1083.2301682307907
+ },
+ "D": {
+  "rows": 14392,
+  "cols": 14400,
+  "cells": 207244800,
+  "valid_share": 0.80845956569236,
+  "engine_exit": 0,
+  "n": 50,
+  "n_done": 50,
+  "n_verified": 50,
+  "n_level_agrees": 50,
+  "ring_share": 0.6,
+  "root": "1a08e4840dc4f4b66a2ed52db6d0ea8e4891f2e027e2f12b6ca54721aeb017f7",
+  "owner_ms": 9706.5,
+  "hash_bytes": 223696200,
+  "raster_bytes": 828979200,
+  "peak_bytes": 6561673216,
+  "bytes_p50": 34577.5,
+  "bytes_p50_ci": [
+   26994.0,
+   70419.0
+  ],
+  "bytes_p95": 203409.95,
+  "bytes_max": 214540.0,
+  "prove_ms_p50": 26814.055,
+  "prove_ms_p95": 275224.64949999994,
+  "prove_ms_max": 498813.51,
+  "verify_ms_p50": 0.523,
+  "verify_ms_p95": 2.7664,
+  "verify_ms_max": 2.99,
+  "download": {
+   "lz4": 381289226,
+   "zstd9_bitshuffle": 301378354
+  },
+  "download_s_50mbit": {
+   "lz4": 61.00627616,
+   "zstd9_bitshuffle": 48.22053664
+  },
+  "cert_ms_50mbit": 5.5324,
+  "lz4_over_cert": 11029.038319971169,
+  "lz4_over_cert_ci": [
+   5414.578821056817,
+   14124.962065644217
+  ],
+  "best_over_cert": 8717.564484960916,
+  "bbox_over_cert": 839.2687238140467
+ },
+ "D_fixed": {
+  "rows": 14392,
+  "cols": 14400,
+  "cells": 207244800,
+  "valid_share": 0.80845956569236,
+  "engine_exit": 0,
+  "n": 50,
+  "n_done": 50,
+  "n_verified": 50,
+  "n_level_agrees": 50,
+  "ring_share": 0.4,
+  "root": "1a08e4840dc4f4b66a2ed52db6d0ea8e4891f2e027e2f12b6ca54721aeb017f7",
+  "owner_ms": 9796.800000000001,
+  "hash_bytes": 223696200,
+  "raster_bytes": 828979200,
+  "peak_bytes": 6587387904,
+  "bytes_p50": 12667.0,
+  "bytes_p50_ci": [
+   10313.5,
+   19226.0
+  ],
+  "bytes_p95": 51780.99999999999,
+  "bytes_max": 56157.0,
+  "prove_ms_p50": 6658.255,
+  "prove_ms_p95": 62148.65999999995,
+  "prove_ms_max": 134798.33,
+  "verify_ms_p50": 0.163,
+  "verify_ms_p95": 0.7511499999999999,
+  "verify_ms_max": 0.795,
+  "download": {
+   "lz4": 381289226,
+   "zstd9_bitshuffle": 301378354
+  },
+  "download_s_50mbit": {
+   "lz4": 61.00627616,
+   "zstd9_bitshuffle": 48.22053664
+  },
+  "cert_ms_50mbit": 2.02672,
+  "lz4_over_cert": 30111.264610180966,
+  "lz4_over_cert_ci": [
+   19831.958077603245,
+   37028.57697614454
+  ],
+  "best_over_cert": 23800.523975662487,
+  "bbox_over_cert": 57.18494513874869
+ }
+}

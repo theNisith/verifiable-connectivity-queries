@@ -969,6 +969,28 @@ double ms_since(std::chrono::steady_clock::time_point t) {
 
 }  // namespace vcl
 
+namespace vcl {
+// Block lists of a certificate as JSON, for figures and for zk_wrap: [level, i, j], exterior = [-1].
+void dump_blocks(const std::string& path, const Cert& C, size_t bytes) {
+  FILE* df = fopen(path.c_str(), "w");
+  if (!df) throw Fail("cannot write the block list");
+  auto list = [&](const std::vector<uint64_t>& v) {
+    fprintf(df, "[");
+    for (size_t q = 0; q < v.size(); ++q) {
+      if (v[q] == EXT) fprintf(df, "%s[-1]", q ? "," : "");
+      else fprintf(df, "%s[%d,%llu,%llu]", q ? "," : "", klev(v[q]), (unsigned long long)ki(v[q]), (unsigned long long)kj(v[q]));
+    }
+    fprintf(df, "]");
+  };
+  fprintf(df, "{\"B\":%d,\"kind\":%d,\"bytes\":%zu,\"corridor\":", C.B, C.kind, bytes);
+  list(C.corridor);
+  fprintf(df, ",\"ring\":");
+  list(C.ring);
+  fprintf(df, "}\n");
+  fclose(df);
+}
+}  // namespace vcl
+
 int main(int argc, char** argv) {
   using namespace vcl;
   try {
@@ -1021,23 +1043,7 @@ int main(int argc, char** argv) {
       fwrite(bytes.data(), 1, bytes.size(), cf);
       fclose(cf);
       printf("B %d kind %d bytes %zu corridor %zu ring %zu\n", C.B, C.kind, bytes.size(), C.corridor.size(), C.ring.size());
-      if (const char* dump = std::getenv("VCL_DUMP")) {  // block lists for figures: [level, i, j], exterior = [-1]
-        FILE* df = fopen(dump, "w");
-        auto list = [&](const std::vector<uint64_t>& v) {
-          fprintf(df, "[");
-          for (size_t q = 0; q < v.size(); ++q) {
-            if (v[q] == EXT) fprintf(df, "%s[-1]", q ? "," : "");
-            else fprintf(df, "%s[%d,%llu,%llu]", q ? "," : "", klev(v[q]), (unsigned long long)ki(v[q]), (unsigned long long)kj(v[q]));
-          }
-          fprintf(df, "]");
-        };
-        fprintf(df, "{\"B\":%d,\"kind\":%d,\"bytes\":%zu,\"corridor\":", C.B, C.kind, bytes.size());
-        list(C.corridor);
-        fprintf(df, ",\"ring\":");
-        list(C.ring);
-        fprintf(df, "}\n");
-        fclose(df);
-      }
+      if (const char* dump = std::getenv("VCL_DUMP")) dump_blocks(dump, C, bytes.size());
       return 0;
     }
     printf("{\"header\":true,\"rows\":%d,\"cols\":%d,\"L\":%d,\"b\":%d,\"m\":%d,\"cap\":%d,\"load_ms\":%.1f,\"pyramid_ms\":%.1f,"
@@ -1045,8 +1051,9 @@ int main(int argc, char** argv) {
            rows, cols, R.L, b, R.m, cap, t_load, t_pyr, t_tree, hash_nodes, hash_nodes * (32 + 4 * size_t(R.m)),
            size_t(rows) * cols * 2 * R.m, hex(M.root).c_str());
     std::ifstream pf(argv[7]);
-    int sr, sc, ur, uc;
+    int sr, sc, ur, uc, nth = 0;
     while (pf >> sr >> sc >> ur >> uc) {
+      ++nth;
       Prover pr{R, P, T, F, cap};
       auto t1 = std::chrono::steady_clock::now();
       std::string err;
@@ -1067,6 +1074,7 @@ int main(int argc, char** argv) {
              sr, sc, ur, uc, C.B, C.kind, C.corridor.size(), C.ring.size(), C.raw.size(), C.sums.size(), C.sibs.size(),
              bytes.size(), tp, tv, v.ok && v.B == C.B ? "true" : "false", v.why.c_str());
       fflush(stdout);
+      if (const char* dir = std::getenv("VCL_DUMP")) dump_blocks(std::string(dir) + "/" + std::to_string(nth) + ".json", C, bytes.size());
     }
     return 0;
   } catch (const std::exception& e) {
