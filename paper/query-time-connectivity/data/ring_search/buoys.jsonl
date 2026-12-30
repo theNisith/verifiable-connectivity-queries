@@ -1,0 +1,550 @@
+{"pair": 0, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [84.0, 3.2, 547.7], "path_scans_per_cell": 0.0}
+{"pair": 1, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [77.8, 3.2, 521.1], "path_scans_per_cell": 0.0}
+{"pair": 2, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [67.7, 3.1, 563.3], "path_scans_per_cell": 0.0}
+{"pair": 3, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [10.9, 3.1, 289.3], "path_scans_per_cell": 0.0}
+{"pair": 4, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [6.3, 3.1, 290.7], "path_scans_per_cell": 0.0}
+{"pair": 5, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [81.3, 3.3, 539.9], "path_scans_per_cell": 0.0}
+{"pair": 6, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [36.3, 3.2, 491.2], "path_scans_per_cell": 0.0}
+{"pair": 7, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [37.5, 3.2, 472.8], "path_scans_per_cell": 0.0}
+{"pair": 8, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [9.9, 4.4, 270.7], "path_scans_per_cell": 0.001}
+{"pair": 9, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [91.1, 3.4, 584.7], "path_scans_per_cell": 0.0}
+{"pair": 10, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [31.6, 3.3, 449.2], "path_scans_per_cell": 0.0}
+{"pair": 11, "needs_ring": false}
+{"pair": 12, "needs_ring": false}
+{"pair": 13, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [105.1, 3.3, 563.5], "path_scans_per_cell": 0.0}
+{"pair": 14, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [77.2, 3.3, 537.3], "path_scans_per_cell": 0.0}
+{"pair": 15, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [63.6, 3.3, 489.1], "path_scans_per_cell": 0.0}
+{"pair": 16, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [7.6, 3.4, 288.8], "path_scans_per_cell": 0.0}
+{"pair": 17, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [82.6, 3.4, 594.9], "path_scans_per_cell": 0.0}
+{"pair": 18, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [86.7, 3.3, 566.2], "path_scans_per_cell": 0.0}
+{"pair": 19, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [136.4, 71.4, 208.2], "path_scans_per_cell": 0.008}
+{"pair": 20, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [7.2, 5.3, 257.4], "path_scans_per_cell": 0.001}
+{"pair": 21, "needs_ring": false}
+{"pair": 22, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [91.1, 84.3, 177.8], "path_scans_per_cell": 0.117}
+{"pair": 23, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [168.3, 93.0, 274.3], "path_scans_per_cell": 0.017}
+{"pair": 24, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [102.9, 96.3, 180.4], "path_scans_per_cell": 0.194}
+{"pair": 25, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [159.2, 84.8, 277.5], "path_scans_per_cell": 0.017}
+{"pair": 26, "needs_ring": false}
+{"pair": 27, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [27.0, 3.2, 412.0], "path_scans_per_cell": 0.0}
+{"pair": 28, "needs_ring": false}
+{"pair": 29, "needs_ring": false}
+{"pair": 30, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [186.6, 89.5, 230.6], "path_scans_per_cell": 0.021}
+{"pair": 31, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [179.5, 39.6, 285.7], "path_scans_per_cell": 0.008}
+{"pair": 32, "needs_ring": false}
+{"pair": 33, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [67.2, 3.2, 520.9], "path_scans_per_cell": 0.0}
+{"pair": 34, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [10.5, 3.2, 295.5], "path_scans_per_cell": 0.0}
+{"pair": 35, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [72.7, 3.2, 520.6], "path_scans_per_cell": 0.0}
+{"pair": 36, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [20.9, 3.2, 307.5], "path_scans_per_cell": 0.0}
+{"pair": 37, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [109.5, 3.3, 566.7], "path_scans_per_cell": 0.0}
+{"pair": 38, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [81.0, 3.3, 544.1], "path_scans_per_cell": 0.0}
+{"pair": 39, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [106.0, 3.3, 584.3], "path_scans_per_cell": 0.0}
+{"pair": 40, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [71.6, 3.0, 534.2], "path_scans_per_cell": 0.0}
+{"pair": 41, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [37.8, 3.1, 522.7], "path_scans_per_cell": 0.0}
+{"pair": 42, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [6.5, 3.2, 296.1], "path_scans_per_cell": 0.0}
+{"pair": 43, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [229.4, 126.7, 302.9], "path_scans_per_cell": 0.027}
+{"pair": 44, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [91.0, 3.3, 528.5], "path_scans_per_cell": 0.0}
+{"pair": 45, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [66.6, 3.1, 506.0], "path_scans_per_cell": 0.0}
+{"pair": 46, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [69.4, 3.1, 495.3], "path_scans_per_cell": 0.0}
+{"pair": 47, "needs_ring": true, "ring": [14, 14, 14], "ok": true, "ring_ms": [66.6, 3.1, 501.9], "path_scans_per_cell": 0.0}
+{"pair": 48, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [192.7, 87.7, 226.4], "path_scans_per_cell": 0.021}
+{"pair": 49, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [199.1, 87.3, 215.3], "path_scans_per_cell": 0.021}
+{"pair": 50, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3084.4, 283.8, 583.2], "path_scans_per_cell": 0.081}
+{"pair": 51, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2653.7, 295.8, 599.3], "path_scans_per_cell": 0.081}
+{"pair": 52, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2980.2, 303.0, 533.7], "path_scans_per_cell": 0.081}
+{"pair": 53, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2949.2, 292.4, 585.6], "path_scans_per_cell": 0.081}
+{"pair": 54, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2521.4, 308.6, 561.5], "path_scans_per_cell": 0.081}
+{"pair": 55, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3052.2, 300.4, 465.7], "path_scans_per_cell": 0.081}
+{"pair": 56, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2685.8, 304.7, 608.1], "path_scans_per_cell": 0.081}
+{"pair": 57, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2543.8, 290.7, 560.5], "path_scans_per_cell": 0.081}
+{"pair": 58, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2585.6, 304.8, 597.7], "path_scans_per_cell": 0.081}
+{"pair": 59, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3035.8, 299.6, 522.0], "path_scans_per_cell": 0.081}
+{"pair": 60, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2534.5, 295.6, 562.3], "path_scans_per_cell": 0.081}
+{"pair": 61, "needs_ring": false}
+{"pair": 62, "needs_ring": false}
+{"pair": 63, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2747.4, 343.7, 618.5], "path_scans_per_cell": 0.081}
+{"pair": 64, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2523.1, 332.9, 640.9], "path_scans_per_cell": 0.122}
+{"pair": 65, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2475.2, 292.3, 568.3], "path_scans_per_cell": 0.081}
+{"pair": 66, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3352.8, 410.0, 668.9], "path_scans_per_cell": 0.081}
+{"pair": 67, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2843.5, 310.0, 630.2], "path_scans_per_cell": 0.122}
+{"pair": 68, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3215.2, 313.8, 632.8], "path_scans_per_cell": 0.122}
+{"pair": 69, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [474.7, 80.9, 254.1], "path_scans_per_cell": 0.008}
+{"pair": 70, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3149.1, 304.3, 632.7], "path_scans_per_cell": 0.122}
+{"pair": 71, "needs_ring": false}
+{"pair": 72, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [294.9, 296.5, 211.1], "path_scans_per_cell": 1.598}
+{"pair": 73, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [965.9, 96.7, 361.5], "path_scans_per_cell": 0.017}
+{"pair": 74, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [250.9, 246.1, 209.6], "path_scans_per_cell": 1.276}
+{"pair": 75, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [972.1, 89.4, 360.3], "path_scans_per_cell": 0.017}
+{"pair": 76, "needs_ring": false}
+{"pair": 77, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2612.3, 311.8, 571.9], "path_scans_per_cell": 0.081}
+{"pair": 78, "needs_ring": false}
+{"pair": 79, "needs_ring": false}
+{"pair": 80, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [552.7, 90.2, 252.9], "path_scans_per_cell": 0.021}
+{"pair": 81, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [187.8, 39.7, 319.5], "path_scans_per_cell": 0.008}
+{"pair": 82, "needs_ring": false}
+{"pair": 83, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2626.7, 318.3, 599.8], "path_scans_per_cell": 0.122}
+{"pair": 84, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2644.1, 312.9, 557.2], "path_scans_per_cell": 0.081}
+{"pair": 85, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2874.8, 316.8, 614.8], "path_scans_per_cell": 0.081}
+{"pair": 86, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2749.7, 322.1, 581.3], "path_scans_per_cell": 0.081}
+{"pair": 87, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2667.7, 299.3, 593.9], "path_scans_per_cell": 0.081}
+{"pair": 88, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3329.3, 298.4, 545.2], "path_scans_per_cell": 0.081}
+{"pair": 89, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2780.8, 311.8, 599.2], "path_scans_per_cell": 0.081}
+{"pair": 90, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2578.1, 307.7, 576.2], "path_scans_per_cell": 0.122}
+{"pair": 91, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2714.6, 298.8, 600.2], "path_scans_per_cell": 0.081}
+{"pair": 92, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2756.4, 296.6, 587.2], "path_scans_per_cell": 0.081}
+{"pair": 93, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [1188.8, 118.0, 336.0], "path_scans_per_cell": 0.027}
+{"pair": 94, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3099.6, 308.0, 602.4], "path_scans_per_cell": 0.122}
+{"pair": 95, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2557.1, 269.2, 550.3], "path_scans_per_cell": 0.081}
+{"pair": 96, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2573.6, 272.6, 556.2], "path_scans_per_cell": 0.081}
+{"pair": 97, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2583.4, 306.5, 573.2], "path_scans_per_cell": 0.081}
+{"pair": 98, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [492.2, 85.9, 243.6], "path_scans_per_cell": 0.021}
+{"pair": 99, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [494.7, 86.0, 249.5], "path_scans_per_cell": 0.021}
+{"pair": 100, "needs_ring": false}
+{"pair": 101, "needs_ring": false}
+{"pair": 102, "needs_ring": false}
+{"pair": 103, "needs_ring": false}
+{"pair": 104, "needs_ring": false}
+{"pair": 105, "needs_ring": false}
+{"pair": 106, "needs_ring": false}
+{"pair": 107, "needs_ring": false}
+{"pair": 108, "needs_ring": false}
+{"pair": 109, "needs_ring": false}
+{"pair": 110, "needs_ring": false}
+{"pair": 111, "needs_ring": false}
+{"pair": 112, "needs_ring": false}
+{"pair": 113, "needs_ring": false}
+{"pair": 114, "needs_ring": false}
+{"pair": 115, "needs_ring": false}
+{"pair": 116, "needs_ring": false}
+{"pair": 117, "needs_ring": false}
+{"pair": 118, "needs_ring": false}
+{"pair": 119, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [168.8, 69.7, 218.2], "path_scans_per_cell": 0.008}
+{"pair": 120, "needs_ring": false}
+{"pair": 121, "needs_ring": false}
+{"pair": 122, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [109.4, 113.8, 187.6], "path_scans_per_cell": 0.281}
+{"pair": 123, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [203.7, 88.8, 296.4], "path_scans_per_cell": 0.017}
+{"pair": 124, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [115.1, 120.2, 191.8], "path_scans_per_cell": 0.341}
+{"pair": 125, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [198.4, 85.8, 281.0], "path_scans_per_cell": 0.017}
+{"pair": 126, "needs_ring": false}
+{"pair": 127, "needs_ring": false}
+{"pair": 128, "needs_ring": false}
+{"pair": 129, "needs_ring": false}
+{"pair": 130, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [223.8, 85.8, 226.8], "path_scans_per_cell": 0.021}
+{"pair": 131, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [190.5, 38.9, 292.9], "path_scans_per_cell": 0.008}
+{"pair": 132, "needs_ring": false}
+{"pair": 133, "needs_ring": false}
+{"pair": 134, "needs_ring": false}
+{"pair": 135, "needs_ring": false}
+{"pair": 136, "needs_ring": false}
+{"pair": 137, "needs_ring": false}
+{"pair": 138, "needs_ring": false}
+{"pair": 139, "needs_ring": false}
+{"pair": 140, "needs_ring": false}
+{"pair": 141, "needs_ring": false}
+{"pair": 142, "needs_ring": false}
+{"pair": 143, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [255.9, 122.9, 309.6], "path_scans_per_cell": 0.027}
+{"pair": 144, "needs_ring": false}
+{"pair": 145, "needs_ring": false}
+{"pair": 146, "needs_ring": false}
+{"pair": 147, "needs_ring": false}
+{"pair": 148, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [243.6, 88.5, 228.6], "path_scans_per_cell": 0.021}
+{"pair": 149, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [248.3, 88.3, 229.7], "path_scans_per_cell": 0.021}
+{"pair": 150, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1278.8, 304.0, 598.4], "path_scans_per_cell": 0.081}
+{"pair": 151, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1156.8, 297.1, 545.3], "path_scans_per_cell": 0.081}
+{"pair": 152, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1119.8, 282.8, 545.9], "path_scans_per_cell": 0.081}
+{"pair": 153, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1049.7, 310.3, 583.5], "path_scans_per_cell": 0.081}
+{"pair": 154, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1047.8, 288.3, 578.7], "path_scans_per_cell": 0.081}
+{"pair": 155, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1192.5, 292.6, 600.4], "path_scans_per_cell": 0.081}
+{"pair": 156, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1036.6, 290.2, 555.5], "path_scans_per_cell": 0.081}
+{"pair": 157, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1159.5, 304.5, 533.1], "path_scans_per_cell": 0.081}
+{"pair": 158, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1058.0, 293.9, 555.0], "path_scans_per_cell": 0.081}
+{"pair": 159, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1367.6, 292.9, 580.6], "path_scans_per_cell": 0.081}
+{"pair": 160, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1094.9, 289.1, 527.9], "path_scans_per_cell": 0.081}
+{"pair": 161, "needs_ring": false}
+{"pair": 162, "needs_ring": false}
+{"pair": 163, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1416.3, 297.8, 566.0], "path_scans_per_cell": 0.081}
+{"pair": 164, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1414.2, 304.5, 561.2], "path_scans_per_cell": 0.081}
+{"pair": 165, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1130.7, 286.3, 547.8], "path_scans_per_cell": 0.081}
+{"pair": 166, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1066.7, 298.6, 507.8], "path_scans_per_cell": 0.081}
+{"pair": 167, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1390.8, 288.8, 563.2], "path_scans_per_cell": 0.081}
+{"pair": 168, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1377.5, 290.9, 552.0], "path_scans_per_cell": 0.081}
+{"pair": 169, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [156.7, 71.8, 215.5], "path_scans_per_cell": 0.008}
+{"pair": 170, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1082.5, 305.6, 567.2], "path_scans_per_cell": 0.081}
+{"pair": 171, "needs_ring": false}
+{"pair": 172, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [100.0, 99.8, 190.1], "path_scans_per_cell": 0.201}
+{"pair": 173, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [195.3, 88.4, 269.0], "path_scans_per_cell": 0.017}
+{"pair": 174, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [111.1, 107.4, 190.5], "path_scans_per_cell": 0.26}
+{"pair": 175, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [197.0, 88.1, 242.1], "path_scans_per_cell": 0.017}
+{"pair": 176, "needs_ring": false}
+{"pair": 177, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1082.3, 308.9, 561.3], "path_scans_per_cell": 0.081}
+{"pair": 178, "needs_ring": false}
+{"pair": 179, "needs_ring": false}
+{"pair": 180, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [216.1, 87.5, 227.8], "path_scans_per_cell": 0.021}
+{"pair": 181, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [758.9, 39.5, 361.2], "path_scans_per_cell": 0.008}
+{"pair": 182, "needs_ring": false}
+{"pair": 183, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1252.1, 293.1, 555.0], "path_scans_per_cell": 0.081}
+{"pair": 184, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1045.8, 286.0, 560.2], "path_scans_per_cell": 0.081}
+{"pair": 185, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1141.7, 286.8, 541.4], "path_scans_per_cell": 0.081}
+{"pair": 186, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1052.7, 289.4, 553.9], "path_scans_per_cell": 0.081}
+{"pair": 187, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1394.0, 295.5, 554.7], "path_scans_per_cell": 0.081}
+{"pair": 188, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1187.2, 297.1, 571.4], "path_scans_per_cell": 0.081}
+{"pair": 189, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1462.8, 289.2, 547.7], "path_scans_per_cell": 0.081}
+{"pair": 190, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1401.5, 287.9, 566.9], "path_scans_per_cell": 0.081}
+{"pair": 191, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1053.0, 298.4, 565.2], "path_scans_per_cell": 0.081}
+{"pair": 192, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1052.3, 292.5, 572.5], "path_scans_per_cell": 0.081}
+{"pair": 193, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [345.7, 118.5, 244.3], "path_scans_per_cell": 0.027}
+{"pair": 194, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1469.2, 288.5, 569.9], "path_scans_per_cell": 0.081}
+{"pair": 195, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1343.7, 293.0, 584.1], "path_scans_per_cell": 0.081}
+{"pair": 196, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1302.0, 295.5, 578.7], "path_scans_per_cell": 0.081}
+{"pair": 197, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1259.5, 296.0, 566.6], "path_scans_per_cell": 0.081}
+{"pair": 198, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [214.8, 87.7, 227.1], "path_scans_per_cell": 0.021}
+{"pair": 199, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [222.3, 87.6, 215.5], "path_scans_per_cell": 0.021}
+{"pair": 200, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1871.8, 294.9, 576.3], "path_scans_per_cell": 0.081}
+{"pair": 201, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1346.0, 287.8, 515.1], "path_scans_per_cell": 0.081}
+{"pair": 202, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1144.4, 305.6, 504.4], "path_scans_per_cell": 0.081}
+{"pair": 203, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [585.6, 291.4, 478.9], "path_scans_per_cell": 0.081}
+{"pair": 204, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [782.4, 287.2, 477.9], "path_scans_per_cell": 0.081}
+{"pair": 205, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1814.8, 301.1, 559.2], "path_scans_per_cell": 0.081}
+{"pair": 206, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [952.2, 297.6, 550.8], "path_scans_per_cell": 0.081}
+{"pair": 207, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [776.2, 296.6, 484.5], "path_scans_per_cell": 0.081}
+{"pair": 208, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [623.7, 307.4, 462.8], "path_scans_per_cell": 0.081}
+{"pair": 209, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2077.1, 312.5, 562.1], "path_scans_per_cell": 0.081}
+{"pair": 210, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [793.6, 294.4, 524.8], "path_scans_per_cell": 0.081}
+{"pair": 211, "needs_ring": false}
+{"pair": 212, "needs_ring": false}
+{"pair": 213, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1583.9, 297.6, 534.9], "path_scans_per_cell": 0.081}
+{"pair": 214, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [824.4, 293.0, 399.4], "path_scans_per_cell": 0.081}
+{"pair": 215, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [806.7, 295.6, 521.5], "path_scans_per_cell": 0.081}
+{"pair": 216, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [709.1, 281.1, 442.3], "path_scans_per_cell": 0.081}
+{"pair": 217, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [918.5, 295.8, 542.9], "path_scans_per_cell": 0.081}
+{"pair": 218, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1085.2, 296.3, 541.2], "path_scans_per_cell": 0.081}
+{"pair": 219, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [149.1, 71.1, 215.2], "path_scans_per_cell": 0.008}
+{"pair": 220, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [577.8, 295.6, 446.7], "path_scans_per_cell": 0.081}
+{"pair": 221, "needs_ring": false}
+{"pair": 222, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [135.8, 137.9, 184.0], "path_scans_per_cell": 0.431}
+{"pair": 223, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [405.3, 86.6, 290.7], "path_scans_per_cell": 0.017}
+{"pair": 224, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [113.5, 108.5, 180.9], "path_scans_per_cell": 0.244}
+{"pair": 225, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [362.3, 86.6, 300.7], "path_scans_per_cell": 0.017}
+{"pair": 226, "needs_ring": false}
+{"pair": 227, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [747.2, 290.0, 465.5], "path_scans_per_cell": 0.081}
+{"pair": 228, "needs_ring": false}
+{"pair": 229, "needs_ring": false}
+{"pair": 230, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [156.2, 90.0, 212.9], "path_scans_per_cell": 0.021}
+{"pair": 231, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [190.6, 39.0, 286.4], "path_scans_per_cell": 0.008}
+{"pair": 232, "needs_ring": false}
+{"pair": 233, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [844.6, 288.0, 412.3], "path_scans_per_cell": 0.081}
+{"pair": 234, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [650.1, 300.8, 442.6], "path_scans_per_cell": 0.081}
+{"pair": 235, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1314.1, 309.0, 531.9], "path_scans_per_cell": 0.081}
+{"pair": 236, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [737.4, 289.9, 478.9], "path_scans_per_cell": 0.081}
+{"pair": 237, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1634.1, 294.6, 540.2], "path_scans_per_cell": 0.081}
+{"pair": 238, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1805.3, 304.4, 538.1], "path_scans_per_cell": 0.081}
+{"pair": 239, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1734.3, 284.2, 527.8], "path_scans_per_cell": 0.081}
+{"pair": 240, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [823.4, 295.4, 409.6], "path_scans_per_cell": 0.081}
+{"pair": 241, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [986.6, 287.8, 559.9], "path_scans_per_cell": 0.081}
+{"pair": 242, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [750.8, 301.2, 444.3], "path_scans_per_cell": 0.081}
+{"pair": 243, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [406.3, 116.1, 280.6], "path_scans_per_cell": 0.027}
+{"pair": 244, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [1004.1, 309.4, 448.8], "path_scans_per_cell": 0.081}
+{"pair": 245, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [848.5, 282.5, 485.3], "path_scans_per_cell": 0.081}
+{"pair": 246, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [865.5, 303.6, 490.3], "path_scans_per_cell": 0.081}
+{"pair": 247, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [849.4, 305.4, 417.3], "path_scans_per_cell": 0.081}
+{"pair": 248, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [218.7, 85.9, 210.2], "path_scans_per_cell": 0.021}
+{"pair": 249, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [217.0, 86.0, 208.2], "path_scans_per_cell": 0.021}
+{"pair": 250, "needs_ring": false}
+{"pair": 251, "needs_ring": false}
+{"pair": 252, "needs_ring": false}
+{"pair": 253, "needs_ring": false}
+{"pair": 254, "needs_ring": false}
+{"pair": 255, "needs_ring": false}
+{"pair": 256, "needs_ring": false}
+{"pair": 257, "needs_ring": false}
+{"pair": 258, "needs_ring": false}
+{"pair": 259, "needs_ring": false}
+{"pair": 260, "needs_ring": false}
+{"pair": 261, "needs_ring": false}
+{"pair": 262, "needs_ring": false}
+{"pair": 263, "needs_ring": false}
+{"pair": 264, "needs_ring": false}
+{"pair": 265, "needs_ring": false}
+{"pair": 266, "needs_ring": false}
+{"pair": 267, "needs_ring": false}
+{"pair": 268, "needs_ring": false}
+{"pair": 269, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [174.5, 72.3, 227.6], "path_scans_per_cell": 0.008}
+{"pair": 270, "needs_ring": false}
+{"pair": 271, "needs_ring": false}
+{"pair": 272, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [116.4, 116.9, 192.8], "path_scans_per_cell": 0.317}
+{"pair": 273, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [238.0, 91.6, 322.1], "path_scans_per_cell": 0.017}
+{"pair": 274, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [119.6, 119.6, 199.8], "path_scans_per_cell": 0.328}
+{"pair": 275, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [220.4, 87.1, 289.2], "path_scans_per_cell": 0.017}
+{"pair": 276, "needs_ring": false}
+{"pair": 277, "needs_ring": false}
+{"pair": 278, "needs_ring": false}
+{"pair": 279, "needs_ring": false}
+{"pair": 280, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [250.4, 88.6, 204.0], "path_scans_per_cell": 0.021}
+{"pair": 281, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [195.6, 39.6, 302.8], "path_scans_per_cell": 0.008}
+{"pair": 282, "needs_ring": false}
+{"pair": 283, "needs_ring": false}
+{"pair": 284, "needs_ring": false}
+{"pair": 285, "needs_ring": false}
+{"pair": 286, "needs_ring": false}
+{"pair": 287, "needs_ring": false}
+{"pair": 288, "needs_ring": false}
+{"pair": 289, "needs_ring": false}
+{"pair": 290, "needs_ring": false}
+{"pair": 291, "needs_ring": false}
+{"pair": 292, "needs_ring": false}
+{"pair": 293, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [284.0, 118.5, 318.2], "path_scans_per_cell": 0.027}
+{"pair": 294, "needs_ring": false}
+{"pair": 295, "needs_ring": false}
+{"pair": 296, "needs_ring": false}
+{"pair": 297, "needs_ring": false}
+{"pair": 298, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [234.0, 95.0, 216.5], "path_scans_per_cell": 0.021}
+{"pair": 299, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [238.6, 85.1, 193.4], "path_scans_per_cell": 0.021}
+{"pair": 300, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [971.5, 367.7, 605.8], "path_scans_per_cell": 0.135}
+{"pair": 301, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [806.2, 338.4, 590.7], "path_scans_per_cell": 0.135}
+{"pair": 302, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [879.2, 356.0, 699.6], "path_scans_per_cell": 0.135}
+{"pair": 303, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [1313.2, 328.7, 686.1], "path_scans_per_cell": 0.09}
+{"pair": 304, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [807.7, 339.9, 625.4], "path_scans_per_cell": 0.135}
+{"pair": 305, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [860.3, 333.5, 649.8], "path_scans_per_cell": 0.135}
+{"pair": 306, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [991.4, 332.9, 710.7], "path_scans_per_cell": 0.09}
+{"pair": 307, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [622.3, 332.4, 606.1], "path_scans_per_cell": 0.067}
+{"pair": 308, "needs_ring": false}
+{"pair": 309, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [1091.2, 335.9, 675.1], "path_scans_per_cell": 0.135}
+{"pair": 310, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [643.6, 316.7, 591.9], "path_scans_per_cell": 0.067}
+{"pair": 311, "needs_ring": false}
+{"pair": 312, "needs_ring": false}
+{"pair": 313, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [1121.3, 335.0, 653.9], "path_scans_per_cell": 0.135}
+{"pair": 314, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [613.2, 325.1, 582.8], "path_scans_per_cell": 0.067}
+{"pair": 315, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [620.1, 303.6, 596.9], "path_scans_per_cell": 0.067}
+{"pair": 316, "needs_ring": false}
+{"pair": 317, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [640.6, 327.5, 598.9], "path_scans_per_cell": 0.067}
+{"pair": 318, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [721.7, 317.8, 631.7], "path_scans_per_cell": 0.067}
+{"pair": 319, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [148.2, 70.9, 214.1], "path_scans_per_cell": 0.008}
+{"pair": 320, "needs_ring": false}
+{"pair": 321, "needs_ring": false}
+{"pair": 322, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [97.9, 95.8, 178.5], "path_scans_per_cell": 0.184}
+{"pair": 323, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [172.8, 85.2, 265.2], "path_scans_per_cell": 0.017}
+{"pair": 324, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [104.6, 102.1, 182.2], "path_scans_per_cell": 0.245}
+{"pair": 325, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [174.0, 86.4, 260.5], "path_scans_per_cell": 0.017}
+{"pair": 326, "needs_ring": false}
+{"pair": 327, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [775.5, 330.5, 601.7], "path_scans_per_cell": 0.09}
+{"pair": 328, "needs_ring": false}
+{"pair": 329, "needs_ring": false}
+{"pair": 330, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [188.8, 88.1, 217.7], "path_scans_per_cell": 0.021}
+{"pair": 331, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [184.2, 39.2, 284.6], "path_scans_per_cell": 0.008}
+{"pair": 332, "needs_ring": false}
+{"pair": 333, "needs_ring": false}
+{"pair": 334, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [1015.9, 325.9, 561.4], "path_scans_per_cell": 0.135}
+{"pair": 335, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [772.1, 339.5, 601.9], "path_scans_per_cell": 0.135}
+{"pair": 336, "needs_ring": false}
+{"pair": 337, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [1137.8, 333.2, 649.8], "path_scans_per_cell": 0.135}
+{"pair": 338, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [821.6, 328.2, 630.6], "path_scans_per_cell": 0.135}
+{"pair": 339, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [1245.8, 324.0, 645.5], "path_scans_per_cell": 0.135}
+{"pair": 340, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [645.0, 319.4, 623.1], "path_scans_per_cell": 0.067}
+{"pair": 341, "needs_ring": true, "ring": [113, 113, 113], "ok": true, "ring_ms": [968.1, 349.5, 665.4], "path_scans_per_cell": 0.091}
+{"pair": 342, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [603.8, 310.8, 614.9], "path_scans_per_cell": 0.067}
+{"pair": 343, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [229.2, 115.9, 280.1], "path_scans_per_cell": 0.027}
+{"pair": 344, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [636.3, 325.8, 607.1], "path_scans_per_cell": 0.067}
+{"pair": 345, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [597.8, 313.9, 587.4], "path_scans_per_cell": 0.067}
+{"pair": 346, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [617.6, 320.9, 598.2], "path_scans_per_cell": 0.067}
+{"pair": 347, "needs_ring": true, "ring": [73, 73, 73], "ok": true, "ring_ms": [594.7, 308.1, 596.7], "path_scans_per_cell": 0.067}
+{"pair": 348, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [211.6, 87.1, 216.9], "path_scans_per_cell": 0.021}
+{"pair": 349, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [213.6, 82.3, 214.5], "path_scans_per_cell": 0.021}
+{"pair": 350, "needs_ring": false}
+{"pair": 351, "needs_ring": false}
+{"pair": 352, "needs_ring": false}
+{"pair": 353, "needs_ring": false}
+{"pair": 354, "needs_ring": false}
+{"pair": 355, "needs_ring": false}
+{"pair": 356, "needs_ring": false}
+{"pair": 357, "needs_ring": false}
+{"pair": 358, "needs_ring": false}
+{"pair": 359, "needs_ring": false}
+{"pair": 360, "needs_ring": false}
+{"pair": 361, "needs_ring": false}
+{"pair": 362, "needs_ring": false}
+{"pair": 363, "needs_ring": false}
+{"pair": 364, "needs_ring": false}
+{"pair": 365, "needs_ring": false}
+{"pair": 366, "needs_ring": false}
+{"pair": 367, "needs_ring": false}
+{"pair": 368, "needs_ring": false}
+{"pair": 369, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [161.5, 68.3, 213.9], "path_scans_per_cell": 0.008}
+{"pair": 370, "needs_ring": false}
+{"pair": 371, "needs_ring": false}
+{"pair": 372, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [185.0, 183.2, 207.8], "path_scans_per_cell": 0.779}
+{"pair": 373, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [336.6, 82.1, 311.5], "path_scans_per_cell": 0.017}
+{"pair": 374, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [141.9, 136.2, 207.2], "path_scans_per_cell": 0.476}
+{"pair": 375, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [362.7, 89.1, 315.2], "path_scans_per_cell": 0.017}
+{"pair": 376, "needs_ring": false}
+{"pair": 377, "needs_ring": false}
+{"pair": 378, "needs_ring": false}
+{"pair": 379, "needs_ring": false}
+{"pair": 380, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [188.7, 85.8, 229.3], "path_scans_per_cell": 0.021}
+{"pair": 381, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [189.2, 39.4, 293.0], "path_scans_per_cell": 0.008}
+{"pair": 382, "needs_ring": false}
+{"pair": 383, "needs_ring": false}
+{"pair": 384, "needs_ring": false}
+{"pair": 385, "needs_ring": false}
+{"pair": 386, "needs_ring": false}
+{"pair": 387, "needs_ring": false}
+{"pair": 388, "needs_ring": false}
+{"pair": 389, "needs_ring": false}
+{"pair": 390, "needs_ring": false}
+{"pair": 391, "needs_ring": false}
+{"pair": 392, "needs_ring": false}
+{"pair": 393, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [549.3, 118.6, 335.5], "path_scans_per_cell": 0.027}
+{"pair": 394, "needs_ring": false}
+{"pair": 395, "needs_ring": false}
+{"pair": 396, "needs_ring": false}
+{"pair": 397, "needs_ring": false}
+{"pair": 398, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [142.4, 86.1, 217.5], "path_scans_per_cell": 0.021}
+{"pair": 399, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [149.9, 86.2, 220.3], "path_scans_per_cell": 0.021}
+{"pair": 400, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1874.5, 267.5, 644.9], "path_scans_per_cell": 0.046}
+{"pair": 401, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1588.1, 262.5, 635.8], "path_scans_per_cell": 0.046}
+{"pair": 402, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1797.2, 253.9, 656.4], "path_scans_per_cell": 0.046}
+{"pair": 403, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1759.5, 265.0, 504.8], "path_scans_per_cell": 0.046}
+{"pair": 404, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1463.6, 253.7, 572.8], "path_scans_per_cell": 0.046}
+{"pair": 405, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1809.0, 263.7, 643.6], "path_scans_per_cell": 0.046}
+{"pair": 406, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1568.7, 246.9, 664.6], "path_scans_per_cell": 0.046}
+{"pair": 407, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1481.0, 262.0, 560.5], "path_scans_per_cell": 0.046}
+{"pair": 408, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1460.6, 252.1, 640.1], "path_scans_per_cell": 0.046}
+{"pair": 409, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1833.4, 255.7, 632.6], "path_scans_per_cell": 0.046}
+{"pair": 410, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1491.4, 256.4, 587.6], "path_scans_per_cell": 0.046}
+{"pair": 411, "needs_ring": false}
+{"pair": 412, "needs_ring": false}
+{"pair": 413, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1532.8, 251.4, 604.6], "path_scans_per_cell": 0.046}
+{"pair": 414, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1593.4, 262.1, 646.7], "path_scans_per_cell": 0.046}
+{"pair": 415, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1511.1, 259.3, 619.5], "path_scans_per_cell": 0.046}
+{"pair": 416, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1444.4, 246.8, 639.1], "path_scans_per_cell": 0.046}
+{"pair": 417, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1740.8, 253.3, 653.8], "path_scans_per_cell": 0.046}
+{"pair": 418, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1845.3, 259.5, 669.0], "path_scans_per_cell": 0.046}
+{"pair": 419, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [209.7, 72.0, 199.5], "path_scans_per_cell": 0.008}
+{"pair": 420, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1788.8, 253.1, 633.1], "path_scans_per_cell": 0.046}
+{"pair": 421, "needs_ring": false}
+{"pair": 422, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [222.4, 221.3, 200.7], "path_scans_per_cell": 1.126}
+{"pair": 423, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [558.0, 88.2, 306.0], "path_scans_per_cell": 0.017}
+{"pair": 424, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [183.8, 183.2, 197.2], "path_scans_per_cell": 0.846}
+{"pair": 425, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [578.5, 86.4, 314.4], "path_scans_per_cell": 0.017}
+{"pair": 426, "needs_ring": false}
+{"pair": 427, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1465.5, 265.3, 422.6], "path_scans_per_cell": 0.046}
+{"pair": 428, "needs_ring": false}
+{"pair": 429, "needs_ring": false}
+{"pair": 430, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [255.6, 86.5, 220.2], "path_scans_per_cell": 0.021}
+{"pair": 431, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [197.7, 39.7, 314.7], "path_scans_per_cell": 0.008}
+{"pair": 432, "needs_ring": false}
+{"pair": 433, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1583.4, 257.1, 639.2], "path_scans_per_cell": 0.046}
+{"pair": 434, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1484.5, 260.6, 563.5], "path_scans_per_cell": 0.046}
+{"pair": 435, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1715.3, 248.6, 631.6], "path_scans_per_cell": 0.046}
+{"pair": 436, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1553.3, 259.4, 591.6], "path_scans_per_cell": 0.046}
+{"pair": 437, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1569.3, 269.6, 636.4], "path_scans_per_cell": 0.046}
+{"pair": 438, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1966.1, 249.6, 662.6], "path_scans_per_cell": 0.046}
+{"pair": 439, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1605.0, 254.2, 614.5], "path_scans_per_cell": 0.046}
+{"pair": 440, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1591.4, 259.8, 640.8], "path_scans_per_cell": 0.046}
+{"pair": 441, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1610.9, 269.8, 677.4], "path_scans_per_cell": 0.046}
+{"pair": 442, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1588.8, 260.4, 647.3], "path_scans_per_cell": 0.046}
+{"pair": 443, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [873.7, 120.6, 336.6], "path_scans_per_cell": 0.027}
+{"pair": 444, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1921.5, 256.0, 649.6], "path_scans_per_cell": 0.046}
+{"pair": 445, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1626.3, 269.3, 677.7], "path_scans_per_cell": 0.046}
+{"pair": 446, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1625.5, 267.0, 674.7], "path_scans_per_cell": 0.046}
+{"pair": 447, "needs_ring": true, "ring": [64, 64, 64], "ok": true, "ring_ms": [1595.7, 258.6, 667.7], "path_scans_per_cell": 0.046}
+{"pair": 448, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [206.6, 85.4, 205.3], "path_scans_per_cell": 0.021}
+{"pair": 449, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [215.7, 89.6, 208.8], "path_scans_per_cell": 0.021}
+{"pair": 450, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3074.5, 303.0, 619.9], "path_scans_per_cell": 0.122}
+{"pair": 451, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2597.4, 316.6, 636.2], "path_scans_per_cell": 0.081}
+{"pair": 452, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2869.7, 281.7, 625.3], "path_scans_per_cell": 0.081}
+{"pair": 453, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2768.7, 308.3, 613.8], "path_scans_per_cell": 0.081}
+{"pair": 454, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2441.3, 306.4, 625.2], "path_scans_per_cell": 0.081}
+{"pair": 455, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2935.0, 296.1, 595.1], "path_scans_per_cell": 0.081}
+{"pair": 456, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2530.1, 293.5, 632.2], "path_scans_per_cell": 0.081}
+{"pair": 457, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2374.8, 270.5, 570.1], "path_scans_per_cell": 0.081}
+{"pair": 458, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2485.2, 296.3, 648.5], "path_scans_per_cell": 0.081}
+{"pair": 459, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2933.1, 278.7, 603.6], "path_scans_per_cell": 0.122}
+{"pair": 460, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2469.2, 299.9, 636.9], "path_scans_per_cell": 0.081}
+{"pair": 461, "needs_ring": false}
+{"pair": 462, "needs_ring": false}
+{"pair": 463, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2511.5, 311.6, 637.0], "path_scans_per_cell": 0.122}
+{"pair": 464, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2410.0, 296.1, 602.0], "path_scans_per_cell": 0.081}
+{"pair": 465, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2419.5, 302.9, 595.0], "path_scans_per_cell": 0.081}
+{"pair": 466, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2358.1, 304.9, 620.8], "path_scans_per_cell": 0.081}
+{"pair": 467, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2675.4, 300.4, 624.8], "path_scans_per_cell": 0.081}
+{"pair": 468, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2940.2, 299.0, 625.2], "path_scans_per_cell": 0.081}
+{"pair": 469, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [480.1, 77.0, 248.1], "path_scans_per_cell": 0.008}
+{"pair": 470, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2795.4, 316.0, 654.1], "path_scans_per_cell": 0.081}
+{"pair": 471, "needs_ring": false}
+{"pair": 472, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [308.9, 307.2, 206.1], "path_scans_per_cell": 1.723}
+{"pair": 473, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [941.0, 86.4, 352.0], "path_scans_per_cell": 0.017}
+{"pair": 474, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [269.0, 267.3, 202.4], "path_scans_per_cell": 1.4}
+{"pair": 475, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [960.1, 90.8, 352.5], "path_scans_per_cell": 0.017}
+{"pair": 476, "needs_ring": false}
+{"pair": 477, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2372.8, 317.5, 616.9], "path_scans_per_cell": 0.081}
+{"pair": 478, "needs_ring": false}
+{"pair": 479, "needs_ring": false}
+{"pair": 480, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [516.6, 87.7, 239.1], "path_scans_per_cell": 0.021}
+{"pair": 481, "needs_ring": true, "ring": [13, 13, 13], "ok": true, "ring_ms": [199.5, 40.2, 321.1], "path_scans_per_cell": 0.008}
+{"pair": 482, "needs_ring": false}
+{"pair": 483, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2492.1, 307.3, 581.6], "path_scans_per_cell": 0.081}
+{"pair": 484, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2482.0, 304.8, 589.3], "path_scans_per_cell": 0.081}
+{"pair": 485, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2768.0, 312.8, 641.0], "path_scans_per_cell": 0.081}
+{"pair": 486, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2578.1, 308.2, 634.7], "path_scans_per_cell": 0.081}
+{"pair": 487, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2547.5, 298.9, 595.8], "path_scans_per_cell": 0.122}
+{"pair": 488, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [3245.6, 302.8, 612.8], "path_scans_per_cell": 0.081}
+{"pair": 489, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2624.0, 300.9, 643.3], "path_scans_per_cell": 0.122}
+{"pair": 490, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2431.5, 304.0, 612.1], "path_scans_per_cell": 0.081}
+{"pair": 491, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2621.9, 288.1, 618.4], "path_scans_per_cell": 0.081}
+{"pair": 492, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2649.3, 304.9, 623.1], "path_scans_per_cell": 0.081}
+{"pair": 493, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [1140.0, 116.3, 337.9], "path_scans_per_cell": 0.027}
+{"pair": 494, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2945.2, 303.9, 635.0], "path_scans_per_cell": 0.081}
+{"pair": 495, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2475.1, 289.4, 594.7], "path_scans_per_cell": 0.081}
+{"pair": 496, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2534.9, 306.9, 609.4], "path_scans_per_cell": 0.081}
+{"pair": 497, "needs_ring": true, "ring": [134, 134, 134], "ok": true, "ring_ms": [2450.8, 287.8, 587.9], "path_scans_per_cell": 0.081}
+{"pair": 498, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [487.8, 85.7, 237.1], "path_scans_per_cell": 0.021}
+{"pair": 499, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [488.8, 83.1, 232.4], "path_scans_per_cell": 0.021}
+{"pair": 500, "needs_ring": false}
+{"pair": 501, "needs_ring": false}
+{"pair": 502, "needs_ring": false}
+{"pair": 503, "needs_ring": false}
+{"pair": 504, "needs_ring": false}
+{"pair": 505, "needs_ring": false}
+{"pair": 506, "needs_ring": false}
+{"pair": 507, "needs_ring": false}
+{"pair": 508, "needs_ring": false}
+{"pair": 509, "needs_ring": false}
+{"pair": 510, "needs_ring": false}
+{"pair": 511, "needs_ring": false}
+{"pair": 512, "needs_ring": false}
+{"pair": 513, "needs_ring": false}
+{"pair": 514, "needs_ring": false}
+{"pair": 515, "needs_ring": false}
+{"pair": 516, "needs_ring": false}
+{"pair": 517, "needs_ring": false}
+{"pair": 518, "needs_ring": false}
+{"pair": 519, "needs_ring": true, "ring": [22, 22, 22], "ok": true, "ring_ms": [239.1, 74.5, 226.7], "path_scans_per_cell": 0.008}
+{"pair": 520, "needs_ring": false}
+{"pair": 521, "needs_ring": false}
+{"pair": 522, "needs_ring": true, "ring": [26, 26, 26], "ok": true, "ring_ms": [255.3, 256.3, 208.8], "path_scans_per_cell": 1.322}
+{"pair": 523, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [463.7, 87.4, 312.1], "path_scans_per_cell": 0.017}
+{"pair": 524, "needs_ring": true, "ring": [12, 12, 12], "ok": true, "ring_ms": [213.0, 207.4, 203.9], "path_scans_per_cell": 1.022}
+{"pair": 525, "needs_ring": true, "ring": [29, 29, 29], "ok": true, "ring_ms": [492.4, 87.3, 323.3], "path_scans_per_cell": 0.017}
+{"pair": 526, "needs_ring": false}
+{"pair": 527, "needs_ring": false}
+{"pair": 528, "needs_ring": false}
+{"pair": 529, "needs_ring": false}
+{"pair": 530, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [285.5, 87.0, 231.7], "path_scans_per_cell": 0.021}
+{"pair": 531, "needs_ring": false}
+{"pair": 532, "needs_ring": false}
+{"pair": 533, "needs_ring": false}
+{"pair": 534, "needs_ring": false}
+{"pair": 535, "needs_ring": false}
+{"pair": 536, "needs_ring": false}
+{"pair": 537, "needs_ring": false}
+{"pair": 538, "needs_ring": false}
+{"pair": 539, "needs_ring": false}
+{"pair": 540, "needs_ring": false}
+{"pair": 541, "needs_ring": false}
+{"pair": 542, "needs_ring": false}
+{"pair": 543, "needs_ring": true, "ring": [39, 39, 39], "ok": true, "ring_ms": [692.3, 115.2, 333.5], "path_scans_per_cell": 0.027}
+{"pair": 544, "needs_ring": false}
+{"pair": 545, "needs_ring": false}
+{"pair": 546, "needs_ring": false}
+{"pair": 547, "needs_ring": false}
+{"pair": 548, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [252.2, 91.6, 233.0], "path_scans_per_cell": 0.021}
+{"pair": 549, "needs_ring": true, "ring": [84, 84, 84], "ok": true, "ring_ms": [246.9, 92.2, 228.7], "path_scans_per_cell": 0.021}

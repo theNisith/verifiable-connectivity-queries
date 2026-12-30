@@ -5,7 +5,8 @@ Rasters".
 
 - `experiments/verifiable_critical_level/native/`: the dependency-free C++17 prover and verifier (`vcl_native.cpp`) and the
   owner-precomputed ordering baseline with serialized proofs (`krt_baseline.cpp`), and the variant with one tree per
-  layer (`per_layer_trees.cpp`); build commands in its README.
+  layer (`per_layer_trees.cpp`); build commands in its README. `ring_planar.h` is an optional ring search with a better
+  worst case, off by default, and `ring_search.cpp` compares it with the two other ring searches.
 - `experiments/verifiable_critical_level/tests/`: exhaustive and tamper tests (`python -m unittest discover -s tests`).
 - `experiments/verifiable_critical_level/tools/`: experiment runners, data preparation (`tools/data/`, with sources),
   the independent ordering-proof checker (`verify_krt_proofs.py`).
@@ -25,6 +26,7 @@ These parts were added after release 1.0.0 and are not in the archived release b
 questions between real buoys, the test of a published claim (one manifest and 153 certificates, checked in seconds and without any
 raster by `python tools/verify_published_claim.py`), the comparison with general-purpose proof systems, the Groth16 proof of a
 certificate, and the design tests with the sensitivity checks. Each has its plan in `preregistration/` or next to its code.
+The planar ring search and its tests (Section S10 of `Supplementary_Results.pdf`) were added last, without a plan.
 
 All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04), NOAA OISST v2.1 (doi:10.25921/RE9P-PT57) and two elevation
 tiles of the Terrain Tiles dataset (Registry of Open Data on AWS), which merges SRTM with other sources.

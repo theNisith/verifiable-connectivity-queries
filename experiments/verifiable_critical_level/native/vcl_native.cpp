@@ -612,6 +612,9 @@ Verdict verify(const Manifest& M, const Field& F, const std::vector<uint8_t>& by
 }
 
 // ---------------------------------------------------------------- prover
+}
+#include "ring_planar.h"
+namespace vcl {
 struct Prover {
   const Raster& R;
   const Pyramid& P;
@@ -716,7 +719,13 @@ struct Prover {
   }
 
   // minimum odd-crossing closed walk of low blocks (exact BFS in the parity-doubled graph)
+  // Optional: with VCL_RING_BUDGET=1 the ring search hands over to the planar divide and conquer (ring_planar.h) after
+  // 1 * (padded cells) edge scans, so its worst case is O(V log V). 0 hands over at once, unset or negative never.
+  const double ring_budget = [] { const char* e = std::getenv("VCL_RING_BUDGET"); return e ? std::atof(e) : -1.0; }();
+  mutable double scans = 0; mutable bool switched = false;
   std::vector<uint64_t> ring(int sr, int sc, int ur, int uc) const {
+    scans = 0; switched = false;
+    if (ring_budget == 0) { switched = true; return ring_planar(sr, sc, ur, uc); }
     Gamma g(sr, sc, ur, uc);
     int64_t N = int64_t(R.n) * S;
     std::unordered_map<uint64_t, std::vector<std::pair<uint64_t, int>>> adj;
@@ -828,6 +837,8 @@ struct Prover {
         size_t d = size_t(dist[px][x]);
         if (d + 1 >= best) break;
         const auto& ax = adjacency(x);
+        scans += double(ax.size());
+        if (ring_budget > 0 && scans > ring_budget * double(R.n) * double(R.n)) { switched = true; return ring_planar(sr, sc, ur, uc); }
         for (size_t e = 0; e < ax.size(); ++e) {
           auto [y, p] = ax[e];
           if (skip_done && excluded[y]) continue;
@@ -856,6 +867,14 @@ struct Prover {
     }
     if (best_walk.empty()) throw Fail("prover: no separating ring found");
     return best_walk;
+  }
+
+  std::vector<uint64_t> ring_planar(int sr, int sc, int ur, int uc, PlanarRing* out = nullptr) const {
+    PlanarRing own;
+    PlanarRing& R2 = out ? *out : own;
+    R2.build_and_solve(R.n, R.L, cap, [&](int l, uint64_t i, uint64_t j) { return F.hi(P.get(l, i, j)) <= B; }, Gamma(sr, sc, ur, uc));
+    if (R2.best_ring.empty()) throw Fail("prover: no separating ring found");
+    return R2.best_ring;
   }
 
   Cert prove(int sr, int sc, int ur, int uc) {

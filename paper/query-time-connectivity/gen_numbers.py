@@ -848,5 +848,28 @@ lines.append("\n\\addlinespace\n".join(f"{a} & {b} & {c} \\\\" for a, b, c in fu
 lines += [r"\bottomrule", r"\end{tabular}", r"\end{table*}"]
 (OUT / "tab_further.tex").write_text("\n".join(lines) + "\n")
 
+# planar ring search (Corollary 2, Section S10)
+RS = {k: [json.loads(l) for l in open(D / "ring_search" / f"{k}.jsonl")] for k in ("random", "hard", "dev200", "buoys")}
+m("RsRings", fint(sum(x["rings"] for x in RS["random"]))); m("RsCerts", fint(sum(x["certificates"] for x in RS["random"])))
+m("RsHanded", fint(sum(x["handed_over"] for x in RS["random"])))
+assert all(x["max_level_over_nodes"] <= 4 for x in RS["random"]) and all(x["ok"] for x in RS["hard"])
+for k, pre, size in (("dev200", "RsDev", 200), ("buoys", "RsSt", 550)):
+    q = [x for x in RS[k] if x["needs_ring"]]
+    assert len(RS[k]) == size and all(x["ok"] and len(set(x["ring"])) == 1 for x in q)
+    m(pre + "N", str(len(q))); m(pre + "Scan", fmt(max(x["path_scans_per_cell"] for x in q), 2))
+    if k == "dev200":
+        m("RsDevPath", fmt(np.median([x["ring_ms"][1] for x in q]) / 1e3, 2)); m("RsDevPlanar", fmt(np.median([x["ring_ms"][2] for x in q]) / 1e3, 2))
+        assert all(x["path_scans_per_cell"] <= 1 for x in q)
+    else:
+        m("RsStOver", str(sum(x["path_scans_per_cell"] > 1 for x in q)))
+hard = {(x["family"], x["n"], x["search"]): x for x in RS["hard"]}
+assert all(x["ring"] == hard[f, n_, "default"]["ring"] for (f, n_, _), x in hard.items())
+for f, pre in (("checker", "RsCk"), ("winding", "RsWd")):
+    a_, b_ = hard[f, 1024, "default"], hard[f, 1024, "handover"]
+    m(pre + "Base", fint(a_["ring_ms"] / 1e3)); m(pre + "Fast", fmt(b_["ring_ms"] / 1e3, 1))
+    m(pre + "BaseMem", fint(a_["peak_mb"])); m(pre + "FastMem", fint(b_["peak_mb"]))
+m("RsMemX", fmt(max(hard[f, 1024, "handover"]["peak_mb"] / hard[f, 1024, "default"]["peak_mb"] for f in ("checker", "winding")), 1))
+m("RsWdPath", fint(hard["winding", 256, "path"]["ring_ms"] / 1e3)); m("RsWdSmall", fmt(hard["winding", 256, "handover"]["ring_ms"] / 1e3, 1))
+
 (OUT / "numbers.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in macros.items()))
 print(f"{len(macros)} macros written")

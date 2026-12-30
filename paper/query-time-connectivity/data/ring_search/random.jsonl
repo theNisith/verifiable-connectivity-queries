@@ -1,0 +1,4 @@
+{"seed": 1, "grids": 9377, "rings": 60000, "through_exterior": 34306, "split": 50479, "max_depth": 7, "longest": 204, "max_level_over_nodes": 2.18, "certificates": 7500, "handed_over": 6631}
+{"seed": 2, "grids": 9382, "rings": 60000, "through_exterior": 34328, "split": 50819, "max_depth": 7, "longest": 204, "max_level_over_nodes": 2.11, "certificates": 7500, "handed_over": 6574}
+{"seed": 3, "grids": 9477, "rings": 60000, "through_exterior": 34375, "split": 50531, "max_depth": 7, "longest": 220, "max_level_over_nodes": 2.14, "certificates": 7500, "handed_over": 6510}
+{"seed": 4, "grids": 9241, "rings": 60000, "through_exterior": 33995, "split": 50825, "max_depth": 6, "longest": 188, "max_level_over_nodes": 2.38, "certificates": 7500, "handed_over": 6590}

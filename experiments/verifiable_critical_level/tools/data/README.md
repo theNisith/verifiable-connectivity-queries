@@ -54,6 +54,7 @@ SHA-256 of the files (fetched on 24 December 2026; they reproduce the commitment
 | Tables 5 and S6 (Groth16 proof of a certificate) | `zk_wrap` (see `zk_wrap/README.md`) |
 | Table 2 and Section VI-D (buoy questions) | `tools/run_station_queries.py` (see below) |
 | Figs. 1 and 2, Section VI-F (published claim) | `tools/run_published_claim.py` then `tools/pack_published_claim.py` (see below) |
+| Section S10 (planar ring search) | `tools/run_ring_search.py` (see below) |
 | Table S5, Section S7 (design alternatives), sensitivity checks of Section VI-F | see below |
 
 The per-query results behind every table are in `paper/query-time-connectivity/data/`, and
@@ -101,6 +102,16 @@ The size of the 550 certificates sent together (`data/station_queries/batch.json
     python tools/measure_station_batch.py <layers15>/20150815_sst.i16 <layers15>/20150815_p90.i16 <data>/S_pairs.txt <data>/S_block.jsonl <data>/S_path.jsonl <data>/batch.json
 
 `<layers15>` is the folder written by the `mur_season.py build` command in `REPRODUCE_LAYERS.md`, and `<data>` is `data/station_queries`.
+
+## Planar ring search (Section S10, added last, no plan)
+
+    python tools/run_ring_search.py random ../../paper/query-time-connectivity/data/ring_search
+    python tools/run_ring_search.py hard   ../../paper/query-time-connectivity/data/ring_search
+    python tools/run_ring_search.py real   ../../paper/query-time-connectivity/data/ring_search dev200 <data>/heatwave_dev200_pairs.txt 1 1799 3600 1,-1 <sst> <p90>
+    python tools/run_ring_search.py real   ../../paper/query-time-connectivity/data/ring_search buoys <data>/station_queries/S_pairs.txt 4 1799 3600 1,-1 <sst> <p90>
+
+`<sst>` and `<p90>` are the layers of `REPRODUCE_LAYERS.md`, and `<data>` is `paper/query-time-connectivity/data`. The buoy run uses four
+processes at once, so only its ring lengths and scan counts are used, not its times.
 
 ## Design alternatives and robustness (Q12 and the sensitivity checks of Q11, added tests)
 
