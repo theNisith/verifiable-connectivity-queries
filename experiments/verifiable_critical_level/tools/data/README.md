@@ -96,6 +96,12 @@ named `A_sst.i16`, `A_p90.i16`, `D_sst.i16` and `D_p90.i16`. The steps are `stat
 
     python tools/run_station_queries.py <layers> <work> ../../paper/query-time-connectivity/data/station_queries <step>
 
+The size of the 550 certificates sent together (`data/station_queries/batch.json`) comes from an added measurement:
+
+    python tools/measure_station_batch.py <layers15>/20150815_sst.i16 <layers15>/20150815_p90.i16 <data>/S_pairs.txt <data>/S_block.jsonl <data>/S_path.jsonl <data>/batch.json
+
+`<layers15>` is the folder written by the `mur_season.py build` command in `REPRODUCE_LAYERS.md`, and `<data>` is `data/station_queries`.
+
 ## Design alternatives and robustness (Q12 and the sensitivity checks of Q11, added tests)
 
 Plan: `preregistration/design_tests_2026.md`. Results: `paper/query-time-connectivity/data/design_tests/`. The part `oisst` downloads

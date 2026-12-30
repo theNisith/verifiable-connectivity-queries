@@ -754,7 +754,7 @@ m("SuSetupS", fint(sum(x["setup_ms"] + x["compile_ms"] for x in su_set) / 1e3));
 m("SuOverKrt", fint(np.median([json.loads(l)["bytes"] for l in list(open(D / "heatwave_dev200_krt.jsonl"))[1:]]) / 196))
 m("SuFullX", fint(round(zx["prove_s"] / s4["total"][0], -1)))
 lines = [r"\begin{table}[t]", r"\centering",
-         r"\caption{Against general-purpose proof systems on the full $1799\times3600$ grid (medians). Whole statement: 30 queries, proof systems on four cores, ours on one. Certificate in Groth16: \BigN{} queries, with the search for the certificate included. Owner: one-time work per raster. The setup of the last two rows serves every raster of this size.}",
+         r"\caption{Against general-purpose proof systems on the full $1799\times3600$ grid (medians). Whole statement: 30 queries, proof systems on four cores, ours on one. Certificate in Groth16: the \SuDevFit{} of \BigN{} queries that the circuits cover, with the search for the certificate included. Owner: one-time work per raster. The setup of the last two rows serves every raster of this size.}",
          r"\label{tab:zk}", r"\footnotesize", r"\setlength{\tabcolsep}{2.5pt}", r"\begin{tabular}{lrrrrr}", r"\toprule",
          r" &  & {\bfseries Verify} & {\bfseries Proof} &  &  \\",
          r"{\bfseries Method} & {\bfseries Prove} & {\bfseries (ms)} & {\bfseries (kB)} & {\bfseries Memory} & {\bfseries Owner} \\", r"\midrule",
@@ -815,6 +815,9 @@ m("StOneKB", fint(st["one_offshore_bytes"][1] / 1e3)); m("StPathPP", fmt(st["pat
 m("RaJoined", str(ra_["classes"][0])); m("RdJoined", str(rd_["classes"][0])); m("RdN", str(rd_["n"]))
 m("StOneMB", fmt(st["one_offshore_bytes"][1] / 1e6, 1)); m("StCutKB", fmt(st["class_bytes"][2] / 1e3, 1)); m("StProveMax", fmt(st["prove_max"] / 1e3, 1)); m("StTileLo", fmt(st["tile_over_ci"][0], 2)); m("StTileHi", fmt(st["tile_over_ci"][1], 2))
 m("StDownMB", fmt(st["download"] / 1e6, 1)); m("LgDownX", fint(lg["down_over"])); m("LgProvePS", fint(lg["prove_p50"] / 1e3)); m("LgProvePPS", fint(lg["prove_p95"] / 1e3)); m("LgSumMB", fmt(lg["bytes_sum"] / 1e6, 1))
+ba = json.load(open(D / "station_queries" / "batch.json"))   # added measurement: all certificates of set S sent together
+assert ba["n"] == st["n"] and ba["bytes_one_by_one"] == st["bytes_sum"]
+m("StBatchMB", fmt(ba["bytes_xz"] / 1e6, 2)); m("StLayersXzMB", fmt(ba["bytes_layers_xz"] / 1e6, 1)); m("StBatchMin", fint(ba["prove_s_default"] / 60)); m("StBatchMinFast", fint(ba["prove_s_faster"] / 60))
 big = int(macros["SuStBig"])
 m("SuStBigText", "none was" if big == 0 else f"{big} {'was' if big == 1 else 'were'}")
 m("SuStSentence", f"Of the {st['n']} buoy certificates of Section~\\ref{{sec:stations}}, {b1['fit']} fitted into the same three circuits. " + (f"{big} were too large, and " if big else "The other ") + f"{none['stations_t1']} belong to places that are joined at no level, which the circuit does not cover.")

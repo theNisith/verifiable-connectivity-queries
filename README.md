@@ -14,7 +14,8 @@ Rasters".
 - `experiments/verifiable_critical_level/zk_wrap/`: a Groth16 proof, 196 bytes long, that a certificate is valid (gnark).
 - `experiments/verifiable_critical_level/zk_microbench/`: an earlier hashing micro-benchmark (gnark), no longer cited.
 - `experiments/verifiable_critical_level/preregistration/` and `preregistration_history.txt`: the held-out
-  pre-registration, the commit history showing it predates the held-out results, and the plans of the later tests.
+  pre-registration, an excerpt of the authors' private commit log that lists it before the held-out results (no third party has
+  confirmed the times), and the plans of the later tests.
 - `paper/query-time-connectivity/data/`: per-query results behind every table and figure; `gen_numbers.py` regenerates the
   numbers and tables of the article.
 

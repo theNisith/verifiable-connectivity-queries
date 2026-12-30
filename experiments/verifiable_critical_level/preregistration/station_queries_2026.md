@@ -55,3 +55,9 @@ ordering is better. No station, pair, seed or setting is changed after looking a
   the second process has ended. Program and settings are the same throughout, and the outputs are joined in the order of the list.
 - The independent check first had no case for pairs that are joined at no level (22 pairs of set S, whose coastal cell lies in a water
   body that the grid separates from the ocean). It now checks for them that no path of defined cells exists. Changed before the check ran.
+
+## Added on 30 December 2026, after the results
+
+- The article compares the certificates of all 550 questions, sent one by one, with the download. `tools/measure_station_batch.py`
+  also measures them joined in the order of the list and compressed together. This measurement was not planned. It proves the same
+  pairs again, and every level and size equals the stored run.

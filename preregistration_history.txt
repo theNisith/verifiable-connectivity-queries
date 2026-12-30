@@ -1,10 +1,13 @@
 Commits that wrote a plan, changed it, or added its results, newest first (short hash, time, message).
 
-The two oldest commits (15 December) are the pre-registration of the held-out run and its results. They are in the public
-repository and in the archived release. The other tests were added later, each with its own plan.
+The two oldest commits (15 December) are the pre-registration of the held-out run and its results. Their files are in the
+public repository and in the archived release, but these commits, like all others listed here, are in the authors' private
+repository. This list is an excerpt of its log. No third party has confirmed the times. The other tests were added later,
+each with its own plan.
 The commits of 28 December at 15:03 and 18:50 UTC were copied from a work copy in one step, so their times do not show the
 order of the work. For the design tests, 4c46465 is the original commit of the plan.
 
+412377a 2026-12-30 05:08:46 +0000 Version 81: what the public archive shows about the pre-registration, 550 certificates sent together, wording and table corrections
 da50198 2026-12-29 09:48:32 +0000 A second verifier without shared code, exact wording on forgeries and the faster search
 789763c 2026-12-29 09:29:03 +0000 Version 80, after a further review: the 2014 date on a larger map, deliberate forgeries, the circuit's history and security level, both proving times
 38c339e 2026-12-29 09:16:14 +0000 Plan: the Oregon question on a wider map (post hoc)
