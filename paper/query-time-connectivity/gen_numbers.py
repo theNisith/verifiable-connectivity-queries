@@ -867,7 +867,7 @@ assert all(x["ring"] == hard[f, n_, "default"]["ring"] for (f, n_, _), x in hard
 for f, pre in (("checker", "RsCk"), ("winding", "RsWd")):
     a_, b_ = hard[f, 1024, "default"], hard[f, 1024, "handover"]
     m(pre + "Base", fint(a_["ring_ms"] / 1e3)); m(pre + "Fast", fmt(b_["ring_ms"] / 1e3, 1))
-    m(pre + "BaseMem", fint(a_["peak_mb"])); m(pre + "FastMem", fint(b_["peak_mb"]))
+    m(pre + "BaseMem", fint(a_["peak_mb"] * 1.048576)); m(pre + "FastMem", fint(b_["peak_mb"] * 1.048576))  # peak_mb holds MiB
 m("RsMemX", fmt(max(hard[f, 1024, "handover"]["peak_mb"] / hard[f, 1024, "default"]["peak_mb"] for f in ("checker", "winding")), 1))
 m("RsWdPath", fint(hard["winding", 256, "path"]["ring_ms"] / 1e3)); m("RsWdSmall", fmt(hard["winding", 256, "handover"]["ring_ms"] / 1e3, 1))
 

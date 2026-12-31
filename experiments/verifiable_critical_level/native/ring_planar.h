@@ -50,11 +50,11 @@ struct PlanarRing {
       std::vector<int> path;                                 // doubled nodes from (x,0) to (x,1)
       for (int a = 2 * x + 1; a != 2 * x; a = prv[a]) path.push_back(a);
       path.push_back(2 * x); std::reverse(path.begin(), path.end());
-      std::unordered_map<int, int> at;
+      std::vector<int> at(n, -1);                            // first position of a node on the path
       for (int i = 0; i < int(path.size()); ++i) {
-        auto it = at.find(path[i] >> 1);
-        if (it != at.end()) { cyc.clear(); for (int j = it->second + 1; j <= i; ++j) cyc.push_back(prvh[path[j]]); break; }
-        at[path[i] >> 1] = i;
+        int& f = at[path[i] >> 1];
+        if (f >= 0) { cyc.clear(); for (int j = f + 1; j <= i; ++j) cyc.push_back(prvh[path[j]]); break; }
+        f = i;
       }
       if (cyc.empty()) throw Fail("planar ring: no simple cycle");
       size_t len = cyc.size();                               // even: blocks and contacts alternate
@@ -144,6 +144,8 @@ struct PlanarRing {
     }
     { std::vector<int>().swap(G.off); std::vector<Edge>().swap(G.e); std::vector<int>().swap(G.name); std::vector<uint8_t>().swap(G.bd); C.clear(); C.shrink_to_fit(); }
     { std::vector<int>().swap(next); std::vector<int>().swap(in); std::vector<uint8_t>().swap(side); std::vector<uint8_t>().swap(hs); }
+    // The search and split arrays must go too: held by every open call, they would add up to O(M log n) (Section S10).
+    { std::vector<int>().swap(q); std::vector<int>().swap(cyc); std::vector<int>().swap(cr); std::vector<int>().swap(st); std::vector<uint8_t>().swap(dead); }
     // A side whose two boundary cycles share a node needs one BFS only: finish it first, so that the parts left waiting
     // are never of this kind and together hold O(M) nodes.
     auto pinched = [&](int z) { return std::find(sub[z].bd.begin(), sub[z].bd.end(), uint8_t(3)) != sub[z].bd.end(); };

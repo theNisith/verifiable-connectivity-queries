@@ -38,10 +38,11 @@ class RingSearchTests(unittest.TestCase):
         self.assertLessEqual(d["max_level_over_nodes"], 4)   # the bound in the proof of Section S10
 
     def test_same_ring_length_on_hard_grids(self):
-        for family in ("checker", "winding"):
+        for family in ("checker", "winding", "nested"):
             res = {m: self.run_json("hard", family, 64, m) for m in ("default", "path", "handover", "planar")}
             self.assertEqual(len({d["ring"] for d in res.values()}), 1, family)
-            self.assertTrue(res["handover"]["handed_over"], family)
+            if family != "nested":   # there, the search of Corollary 1 stays below its budget
+                self.assertTrue(res["handover"]["handed_over"], family)
 
 
 if __name__ == "__main__":

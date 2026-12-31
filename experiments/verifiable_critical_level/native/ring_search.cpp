@@ -4,7 +4,7 @@
 //
 //   ring_search random <seed> <rings>          random and structured grids of 3 to 64 cells a side; every eighth query also builds
 //                                              and verifies a certificate with the option to hand over
-//   ring_search hard <checker|winding> <n> <default|path|handover|planar>          grids on which the earlier searches are slow
+//   ring_search hard <checker|winding|nested> <n> <default|path|handover|planar>          grids on which the earlier searches are slow
 //   ring_search real <rows> <cols> <field> <pairs.txt> <parts> <part> <layer.i16>...     all three searches on real layers
 #define main vcl_native_main
 #include "vcl_native.cpp"
@@ -124,6 +124,13 @@ static int hard_grid(const std::string& family, int n, const std::string& mode) 
     for (int r = 1; r < n - 1; r += 2) at(r, (r / 2) % 2 ? 1 : n - 1) = 9;
     for (int c = 0; c < n; ++c) at(0, c) = at(n - 2, c) = 9;
     sr = 0; sc = n / 2; ur = n - 2; uc = n / 2;
+  } else if (family == "nested") {   // closed low frames around s and a large low square inside them: one part stays large at every depth
+    sr = sc = ur = n / 2; uc = n - 2;
+    for (int r = 0; r < n; ++r) for (int c = 0; c < n; ++c) {
+      int y = r - n / 2, z = c - n / 2, d = std::max(std::abs(y), std::abs(z));
+      bool low = (d >= n / 4 && d <= n / 2 - 4 && (d - n / 4) % 4 == 0) || (std::min(y, z) >= 3 && std::max(y, z) <= n / 4 - 4) || (z == 4 && y >= 0 && y <= 3);
+      at(r, c) = low ? 5 : 9;
+    }
   } else throw Fail("unknown family");
   Raster R = raster(n, {x});
   Pyramid P = build_pyramid(R);
