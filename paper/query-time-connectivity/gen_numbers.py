@@ -859,7 +859,8 @@ for k, pre, size in (("dev200", "RsDev", 200), ("buoys", "RsSt", 550)):
     m(pre + "N", str(len(q))); m(pre + "Scan", fmt(max(x["path_scans_per_cell"] for x in q), 2))
     if k == "dev200":
         m("RsDevPath", fmt(np.median([x["ring_ms"][1] for x in q]) / 1e3, 2)); m("RsDevPlanar", fmt(np.median([x["ring_ms"][2] for x in q]) / 1e3, 2))
-        assert all(x["path_scans_per_cell"] <= 1 for x in q)
+        m("RsDevBase", fmt(np.median([x["ring_ms"][0] for x in q]) / 1e3, 2))
+        assert all(x["path_scans_per_cell"] <= 1 and x["ring_ms"][2] > x["ring_ms"][1] for x in q)
     else:
         m("RsStOver", str(sum(x["path_scans_per_cell"] > 1 for x in q)))
 hard = {(x["family"], x["n"], x["search"]): x for x in RS["hard"]}
