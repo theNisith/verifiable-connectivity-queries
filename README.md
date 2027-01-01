@@ -25,7 +25,8 @@ Rasters".
 These parts were added after release 1.0.0 and are not in the archived release below: the edge-case tests, the larger maps, the
 questions between real buoys, the test of a published claim (one manifest and 153 certificates, checked in seconds and without any
 raster by `python tools/verify_published_claim.py`), the comparison with general-purpose proof systems, the Groth16 proof of a
-certificate, and the design tests with the sensitivity checks. Each has its plan in `preregistration/` or next to its code.
+certificate, the design tests with the sensitivity checks, and the forgery tests with a second verifier. The plans are in
+`preregistration/` or next to the code. The correctness tests and a few later measurements have no plan.
 The planar ring search and its tests (Section S10 of `Supplementary_Results.pdf`) were added last, without a plan.
 
 All inputs are public: MUR SST v4.1 (doi:10.5067/GHGMR-4FJ04), NOAA OISST v2.1 (doi:10.25921/RE9P-PT57) and two elevation

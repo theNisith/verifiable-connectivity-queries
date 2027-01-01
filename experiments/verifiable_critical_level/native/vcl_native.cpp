@@ -1,32 +1,33 @@
 // Native prover and verifier for resolution-independent critical-level certificates.
 //
 // Data model
-//   A raster of int16 values (VOID = -32768 is never active) is padded with VOID to an n x n square,
-//   n = 2^L. A cell is active at threshold t iff value >= t (t > VOID). Connectivity is 4-neighbour.
+//   One to four int16 layers (VOID = -32768) on one grid are padded with VOID to an n x n square, n = 2^L. A query
+//   names a field f: integer weights over the layers, an offset, and an optional mask layer (struct Field). A cell is
+//   active at threshold t iff f is defined there and f >= t. Connectivity is 4-neighbour.
 //   The critical level B of a query (s, u) is the largest t at which s and u are connected.
 //
 // Authenticated min/max Merkle quadtree (leaves = k x k buckets, k = 2^b)
-//   leaf     D = SHA256(0x10 || raw bucket, int16 LE row-major)
+//   leaf     D = SHA256(0x10 || raw bucket, int16 LE, layer by layer, row-major)
 //   internal D = SHA256(0x11 || h(c00) || h(c01) || h(c10) || h(c11))
-//   node     h = SHA256(tag || level u8 || i u32 || j u32 || min i16 || max i16 || D), tag 0 leaf / 1 internal
-//   The client trusts a manifest (rows, cols, L, b, root hash).
+//   node     h = SHA256(tag || level u8 || m u8 || i u32 || j u32 || (min i16, max i16) per layer || D), tag 0 leaf / 1 internal
+//   The client trusts a manifest (rows, cols, L, b, number of layers m, root hash).
 //
 // Certificate for (s, u) with answer B
-//   corridor: quadtree blocks with min >= B, consecutive blocks share an edge, s in first, u in last
+//   corridor: quadtree blocks with lower bound of f >= B, consecutive blocks share an edge, s in first, u in last
 //             -> s and u are connected at every t <= B.
-//   witness at B+1: either one block with max <= B containing s or u (endpoint case), or a closed walk
-//             of blocks with max <= B (8-adjacent, may pass through the exterior of the grid) whose
+//   witness at B+1: either one block with upper bound of f <= B containing s or u (endpoint case), or a closed walk
+//             of blocks with upper bound <= B (8-adjacent, may pass through the exterior of the grid) whose
 //             polyline crosses the reference walk Gamma(s -> u) an odd number of times
 //             -> s and u are disconnected at every t > B.
 //   Blocks are maximal quadtree nodes satisfying the predicate, capped at level `cap`:
 //   cap = 0 gives cell certificates, cap = b gives tile certificates, cap = L gives block certificates.
 //
 // Usage
-//   vcl_native bench <raster.i16> <rows> <cols> <b> <cap|tile|block|cell> <pairs.txt>
+//   vcl_native bench <rows> <cols> <b> <cap|tile|block|cell> <field> <pairs.txt> <layer.i16>...
 //       builds the tree, then for each line "sr sc ur uc" proves, serialises, verifies and prints
 //       one JSON line. Also prints a JSON header with build statistics.
-//   vcl_native prove <raster.i16> <rows> <cols> <b> <cap> <sr> <sc> <ur> <uc> <manifest.out> <cert.out>
-//   vcl_native verify <manifest> <cert> <sr> <sc> <ur> <uc>      prints "ACCEPT B" or "REJECT reason"
+//   vcl_native prove <rows> <cols> <b> <cap> <field> <sr> <sc> <ur> <uc> <manifest.out> <cert.out> <layer.i16>...
+//   vcl_native verify <manifest> <cert> <field> <sr> <sc> <ur> <uc>      prints "ACCEPT B" or "REJECT reason"
 #include <algorithm>
 #include <chrono>
 #include <cinttypes>
@@ -175,7 +176,7 @@ struct Stats {  // per-layer (min, max) of a block; VOID counts as the smallest 
   int16_t mn[MAXL], mx[MAXL];
 };
 
-// f = sum_k w[k] * layer_k + c, defined where every used layer is valid and the mask (if any) is non-zero.
+// f = sum_k w[k] * layer_k + c, defined where every used layer is valid and the mask (if any) is positive.
 struct Field {
   int m = 1;
   int32_t w[MAXL] = {1, 0, 0, 0};
@@ -894,8 +895,8 @@ struct Prover {
       try {
         C.ring = ring(sr, sc, ur, uc);
       } catch (const Fail&) {
-        // Every odd ring of blocks may need a step through a vertex of Gamma (rejected as degenerate).
-        // Cell-level steps never pass through one, so the cell ring always exists (Theorem 3).
+        // A defensive fallback to the cell ring. By Theorem 3 and Lemma 2 of the paper, a ring of maximal blocks always exists and
+        // passes the verifier's checks, so this is never needed.
         int saved = cap;
         cap = 0;
         C.ring = ring(sr, sc, ur, uc);

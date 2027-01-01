@@ -93,9 +93,9 @@ Fig. 2 uses the layers of 17 and 18 September and the block lists that the prove
 
 Plan and record: `preregistration/station_queries_2026.md`. The places come from the active-station list of the National Data Buoy Center
 (`data/station_queries/ndbc_activestations_2026-12-29.xml`). The layers are the first and the fourth window of the larger-window test,
-named `A_sst.i16`, `A_p90.i16`, `D_sst.i16` and `D_p90.i16`. The steps are `stations`, `S`, `L`, `check` and `summary`:
+named `A_sst.i16`, `A_p90.i16`, `D_sst.i16` and `D_p90.i16`. The steps are `stations`, `S`, `L`, `check` and `summary` (`<stations.xml>` is the station list named above):
 
-    python tools/run_station_queries.py <layers> <work> ../../paper/query-time-connectivity/data/station_queries <step>
+    python tools/run_station_queries.py <layers> <stations.xml> ../../paper/query-time-connectivity/data/station_queries <step>
 
 The size of the 550 certificates sent together (`data/station_queries/batch.json`) comes from an added measurement:
 

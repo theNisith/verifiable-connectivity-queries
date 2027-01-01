@@ -839,7 +839,7 @@ further = [
     ("Up to four layers and a mask", "S4", f"Certificates of {M['MultiKrtLo']} to {M['MultiKrtHi']} times the ordering's proofs. \\textbf{{Bad case:}} for the difference of two consecutive days, {M['DayKB']}~kB, {M['DayOverKrt']} times the ordering's proof, with {M['DayProvePPS']}~s of proving at the 95th percentile. Commit such a field as its own layer."),
     ("Storage and traffic, five fields", "S4", f"One commitment with its layers takes {M['CatOursMB']}~MB, and five orderings take {M['CatOrdMB']}~MB. At about {M['CatCrossFive']} queries per field, the orderings' smaller proofs have repaid the difference."),
     ("Fixed or recent climatology", "S5", f"On one Pacific window, replacing the 1982--2011 baseline with 1994--2023 disconnected {M['BlLostPct']}\\% of the connected pairs in which both cells stayed warm. \\textbf{{Bad case:}} for {M['BlDownZKB']}~kB of layers, a client with several questions should download."),
-    ("Grids built to be hard", "S6", f"\\textbf{{Bad case:}} a one-cell-wide serpentine channel needs a certificate {M['WcSerpX']} times the raster. On the grids of Proposition~\\ref{{prop:switch}}, one commitment proves $D+A$ with {M['SwSumB']}~bytes and $D-A$ only with more than the layers themselves."),
+    ("Grids built to be hard", "S6", f"\\textbf{{Bad case:}} a one-cell-wide serpentine channel needs a certificate {M['WcSerpX']} times the raster. On a $1024\\times1024$ grid of Proposition~\\ref{{prop:switch}}, one commitment proves $D+A$ with {M['SwSumB']}~bytes and $D-A$ only with more than the layers themselves."),
     ("One tree per layer", "S7", f"Certificates {M['TrX']} times as large as with one joint tree, larger in every query. In exchange, the owner could add a layer without touching the others."),
 ]
 lines = [r"\begin{table*}[t]", r"\centering", r"\caption{Further tests in one line each. Section numbers refer to the supplementary material.}", r"\label{tab:further}", r"\small",
@@ -870,6 +870,13 @@ for f, pre in (("checker", "RsCk"), ("winding", "RsWd")):
     m(pre + "Base", fint(a_["ring_ms"] / 1e3)); m(pre + "Fast", fmt(b_["ring_ms"] / 1e3, 1))
     m(pre + "BaseMem", fint(a_["peak_mb"] * 1.048576)); m(pre + "FastMem", fint(b_["peak_mb"] * 1.048576))  # peak_mb holds MiB
 m("RsMemX", fmt(max(hard[f, 1024, "handover"]["peak_mb"] / hard[f, 1024, "default"]["peak_mb"] for f in ("checker", "winding")), 1))
+m("RsWdDef", fmt(hard["winding", 256, "default"]["ring_ms"] / 1e3, 1))
+# wording of Sections IV-E and VII: the search of Corollary 1 is slower than the default on the hard grids, and faster on the ten slowest
+# queries of every real map
+assert all(hard[f, n_, "path"]["ring_ms"] > hard[f, n_, "default"]["ring_ms"] for f, n_, z in hard if z == "path")
+for a_, b_ in ((rb_, rp_), (lwq["D"], pr), *([[json.loads(l) for l in open(D / "station_queries" / f"S_{k}.jsonl")] for k in ("block", "path")],)):
+    a_, b_ = ([x for x in v if "prove_ms" in x] for v in (a_, b_))
+    assert len(a_) == len(b_) and all(y["prove_ms"] < x["prove_ms"] for x, y in sorted(zip(a_, b_), key=lambda z: -z[0]["prove_ms"])[:10])
 m("RsWdPath", fint(hard["winding", 256, "path"]["ring_ms"] / 1e3)); m("RsWdSmall", fmt(hard["winding", 256, "handover"]["ring_ms"] / 1e3, 1))
 
 (OUT / "numbers.tex").write_text("".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in macros.items()))
